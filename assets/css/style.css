@@ -2121,3 +2121,96 @@ body .guide-cta-card p {
 body .guide-cta-card .btn {
   color: #FFFFFF !important;
 }
+\n
+/* ==========================================================================
+   PROGRAM KAPSAMI VE YASAL UYGUNLUK NOTU (LEAD QUALIFICATION)
+   ========================================================================== */
+.kapsam-bilgi-banner {
+  background: #F8FAFC !important;
+  border: 1.5px solid #CBD5E1 !important;
+  border-left: 5px solid #2563EB !important;
+  border-radius: 12px !important;
+  padding: 1.15rem 1.35rem !important;
+  margin-bottom: 1.5rem !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 1rem !important;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04) !important;
+}
+
+.kapsam-bilgi-banner .kb-icon {
+  font-size: 1.6rem !important;
+  line-height: 1 !important;
+  flex-shrink: 0 !important;
+  margin-top: 0.15rem !important;
+}
+
+.kapsam-bilgi-banner .kb-content {
+  flex: 1 !important;
+  font-size: 0.9rem !important;
+  line-height: 1.55 !important;
+  color: #334155 !important;
+}
+
+.kapsam-bilgi-banner .kb-title {
+  font-size: 0.95rem !important;
+  font-weight: 700 !important;
+  color: #0F172A !important;
+  margin-bottom: 0.35rem !important;
+}
+
+.kapsam-bilgi-banner .kb-text {
+  margin: 0 0 0.65rem 0 !important;
+  color: #475569 !important;
+}
+
+.kapsam-bilgi-banner .kb-badges {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 0.5rem !important;
+}
+
+.kapsam-bilgi-banner .kb-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  font-size: 0.8rem !important;
+  font-weight: 600 !important;
+  padding: 0.25rem 0.6rem !important;
+  border-radius: 6px !important;
+  line-height: 1.3 !important;
+}
+
+.kapsam-bilgi-banner .kb-badge-warn {
+  background: #FEF2F2 !important;
+  color: #991B1B !important;
+  border: 1px solid #FECACA !important;
+}
+
+.kapsam-bilgi-banner .kb-badge-check {
+  background: #F0FDF4 !important;
+  color: #166534 !important;
+  border: 1px solid #BBF7D0 !important;
+}
+
+.sidebar-kapsam-notu, .hero-form-kapsam-notu {
+  background: #FFFBEB !important;
+  border: 1px solid #FDE68A !important;
+  border-left: 4px solid #D97706 !important;
+  color: #92400E !important;
+  padding: 0.65rem 0.85rem !important;
+  border-radius: 8px !important;
+  font-size: 0.8125rem !important;
+  line-height: 1.45 !important;
+  margin-bottom: 1rem !important;
+}
+
+@media (max-width: 640px) {
+  .kapsam-bilgi-banner {
+    padding: 1rem !important;
+    gap: 0.75rem !important;
+  }
+  .kapsam-bilgi-banner .kb-badges {
+    flex-direction: column !important;
+    gap: 0.35rem !important;
+  }
+}
