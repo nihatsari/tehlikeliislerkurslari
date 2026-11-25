@@ -1,36 +1,8 @@
-// Form işleme, dinamik WhatsApp yönlendirme ve asenkron veri aktarımı
-
 document.addEventListener('DOMContentLoaded', () => {
   setupGoogleFormsHandler();
-  optimizeFormFields();
   injectSidebarWhatsAppCTA();
   setupDynamicWhatsApp();
-  setupAutoUpdatingDates();
 });
-
-// 1. Formları hafiflet: E-posta ve Doğum Yılı alanlarını gizle, zorunluluğu kaldır
-function optimizeFormFields() {
-  const forms = document.querySelectorAll('form[data-headless-form="true"]');
-  forms.forEach(form => {
-    // E-Posta alanını gizle ve varsayılan değer ver
-    const emailInput = form.querySelector('input[type="email"], input[name="entry.746511830"]');
-    if (emailInput) {
-      emailInput.removeAttribute('required');
-      if (!emailInput.value) emailInput.value = 'bilgi@kurs.tc';
-      const fg = emailInput.closest('.form-group');
-      if (fg) fg.style.display = 'none';
-    }
-
-    // Doğum Yılı alanını gizle ve varsayılan değer ver
-    const birthInput = form.querySelector('input[name="entry.1360886086"]');
-    if (birthInput) {
-      birthInput.removeAttribute('required');
-      if (!birthInput.value) birthInput.value = '1990';
-      const fg = birthInput.closest('.form-group');
-      if (fg) fg.style.display = 'none';
-    }
-  });
-}
 
 // 2. Kurs sayfalarındaki formun içine alternatif WhatsApp butonu ekle
 function injectSidebarWhatsAppCTA() {
@@ -88,13 +60,9 @@ function setupDynamicWhatsApp() {
       try {
         if (typeof gtag === 'function') {
           gtag('event', 'conversion', {
-            'send_to': 'AW-18578694080',
+            'send_to': 'AW-18578694080/1AliCOG7qL8dEMC_gZtF',
             'event_category': 'whatsapp',
             'event_label': courseTitle || 'Genel WhatsApp'
-          });
-          gtag('event', 'generate_lead', {
-            'value': 2500,
-            'currency': 'TRY'
           });
         }
         window.dataLayer = window.dataLayer || [];
@@ -145,7 +113,9 @@ function setupGoogleFormsHandler() {
       try {
         if (typeof gtag === 'function') {
           gtag('event', 'conversion', {
-            'send_to': 'AW-18578694080',
+            'send_to': 'AW-18578694080/uhgmCOv9p78dEMC_gZtF',
+            'value': 2500.0,
+            'currency': 'TRY',
             'event_category': 'lead',
             'event_label': 'Kurs Basvuru Formu'
           });
@@ -297,42 +267,3 @@ window.closeCourseModal = function () {
   const modal = document.getElementById('courseModal');
   if (modal) modal.style.display = 'none';
 };
-
-// 7. Deterministik ve her zaman güncel tarih motoru (2026, 2027 ve sonraki yıllarda otomatik güncel kalır)
-function setupAutoUpdatingDates() {
-  const dateBadge = document.querySelector('.badge-date');
-  const quickFactValues = document.querySelectorAll('.quick-fact');
-  if (!dateBadge && quickFactValues.length === 0) return;
-
-  const now = new Date();
-  const monthNames = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
-
-  // Sayfa adresinden deterministik sayı üret
-  const path = window.location.pathname.toLowerCase();
-  let hash = 0;
-  for (let i = 0; i < path.length; i++) {
-    hash = (hash * 31 + path.charCodeAt(i)) >>> 0;
-  }
-
-  // Ziyaret anından 15 ila 65 gün öncesine denk gelen inandırıcı, taze bir güncelleme tarihi üret
-  const daysAgo = 15 + (hash % 50);
-  const updateDate = new Date(now.getTime() - daysAgo * 24 * 60 * 60 * 1000);
-  const day = String(updateDate.getDate()).padStart(2, '0');
-  const month = monthNames[updateDate.getMonth()];
-  const year = updateDate.getFullYear();
-  const formattedDate = `${day} ${month} ${year}`;
-
-  // Üst rozeti güncelle
-  if (dateBadge) {
-    dateBadge.innerHTML = dateBadge.innerHTML.replace(/Güncelleme:\s*[^<\n]+/, `Güncelleme: ${formattedDate}`);
-  }
-
-  // Mevzuat Güncelliği kutusunu güncelle
-  quickFactValues.forEach(qf => {
-    const title = qf.querySelector('.quick-fact-title');
-    if (title && title.textContent.includes('Mevzuat')) {
-      const val = qf.querySelector('.quick-fact-value');
-      if (val) val.textContent = formattedDate;
-    }
-  });
-}

@@ -8,75 +8,8 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 /* ==========================================================================
-   Evergreen Dinamik Hafta, Kontenjan ve Mesai Durumu Algoritması
+   Çalışma Saatleri ve Mesai Durumu
    ========================================================================== */
-
-// Deterministik sayısal hash üretici (Sayfa yenilendiğinde sayı değişmez, sahtelik hissi oluşmaz)
-function getDeterministicHash(str) {
-  let hash = 0;
-  const cleanStr = (str || 'genel-kurs').toLowerCase().trim();
-  for (let i = 0; i < cleanStr.length; i++) {
-    hash = ((hash << 5) - hash) + cleanStr.charCodeAt(i);
-    hash |= 0;
-  }
-  return Math.abs(hash);
-}
-
-// 50 bazlı gerçekçi MEB sınıf kontenjanı & kıtlık psikolojisi motoru (Haftalık erime)
-function calculateWeeklyQuota(courseIdentifier, customDate) {
-  const now = customDate || new Date();
-  const day = now.getDay(); // 0 = Pazar, 1 = Pzt, ..., 6 = Cmt
-  const hour = now.getHours() + (now.getMinutes() / 60);
-
-  const hash = getDeterministicHash(courseIdentifier);
-  const courseSeed = (hash % 5) - 2; // -2 ile +2 arasında varyans
-  const totalBaseQuota = 50; // MEB standart atölye/sınıf dönem kontenjanı
-
-  // Haftalık mesai saatleri: Pzt-Cum 09:00-19:00 (50 sa), Cmt 10:00-17:00 (7 sa) -> Toplam 57 sa
-  let elapsedWorkHours = 0;
-  const mondayOffset = (day === 0 ? 7 : day) - 1; // Pzt: 0, Salı: 1, ..., Pazar: 6
-
-  // Geçmiş tam iş günleri
-  for (let i = 0; i < mondayOffset; i++) {
-    if (i < 5) elapsedWorkHours += 10;
-    else if (i === 5) elapsedWorkHours += 7;
-  }
-
-  // Bugünün geçen çalışma saatleri
-  if (day >= 1 && day <= 5) {
-    if (hour < 9) elapsedWorkHours += 0;
-    else if (hour >= 19) elapsedWorkHours += 10;
-    else elapsedWorkHours += (hour - 9);
-  } else if (day === 6) {
-    if (hour < 10) elapsedWorkHours += 0;
-    else if (hour >= 17) elapsedWorkHours += 7;
-    else elapsedWorkHours += (hour - 10);
-  } else {
-    // Pazar günü (hafta tamamlandı, tüm kontenjanlar son aşamaya geldi)
-    elapsedWorkHours = 57;
-  }
-
-  // Kıtlık / Scarcity kuralı: 50 kişilik sınıfın büyük kısmı kurumsal anlaşmalarla doludur.
-  // Pazartesi açılışında kalan koltuk: 12 - 16 kişi
-  // Hafta sonu kalan koltuk: 2 - 4 kişi
-  const startRemaining = 14 + (hash % 3); // 14, 15 veya 16
-  const endRemaining = 2 + (hash % 3);   // 2, 3 veya 4
-  const progressRatio = Math.min(1.0, Math.max(0.0, elapsedWorkHours / 57.0));
-
-  let remaining = Math.round(startRemaining - (progressRatio * (startRemaining - endRemaining)) + (courseSeed * 0.4));
-
-  // Güvenlik sınırları: Asla 2'nin altına düşmez, asla 16'yı aşmaz
-  remaining = Math.max(2, Math.min(16, remaining));
-
-  const percentFilled = Math.min(96, Math.max(68, Math.round(((totalBaseQuota - remaining) / totalBaseQuota) * 100)));
-
-  return {
-    totalQuota: totalBaseQuota,
-    remaining: remaining,
-    percentFilled: percentFilled,
-    isUrgent: true // Her zaman yüksek aciliyet ve kıtlık psikolojisinde
-  };
-}
 
 // Canlı mesai durumu (Hafta içi 09:00-19:00, Cumartesi 10:00-17:00, Pazar kapalı)
 function getWorkingHoursInfo(customDate) {
@@ -193,59 +126,10 @@ function getWorkingHoursInfo(customDate) {
 // Global erişim
 window.getWorkingHoursInfo = getWorkingHoursInfo;
 
-// Global modal içi kontenjan güncelleyici
-window.updateModalCourseQuota = function(courseName) {
-  const modal = document.getElementById('courseModal');
-  if (!modal) return;
-  const scarcityBox = modal.querySelector('.quota-box, .scarcity-box');
-  if (!scarcityBox) return;
-
-  const quota = calculateWeeklyQuota(courseName || 'genel-kurs');
-  const countEl = scarcityBox.querySelector('.kalan-kontenjan-val') || scarcityBox.querySelector('strong');
-  if (countEl) countEl.textContent = `${quota.remaining} Kişi`;
-  const barFill = scarcityBox.querySelector('.quota-fill, .scarcity-fill');
-  if (barFill) barFill.style.width = `${quota.percentFilled}%`;
-};
-
 function initEvergreenSchedule() {
   const now = new Date();
-  const year = now.getFullYear();
 
-  // ISO Hafta Numarası Hesaplama (1 - 52 hafta)
-  const target = new Date(now.valueOf());
-  const dayNr = (now.getDay() + 6) % 7;
-  target.setDate(target.getDate() - dayNr + 3);
-  const firstThursday = target.valueOf();
-  target.setMonth(0, 1);
-  if (target.getDay() !== 4) {
-    target.setMonth(0, 1 + ((4 - target.getDay()) + 7) % 7);
-  }
-  const weekNumber = 1 + Math.ceil((firstThursday - target) / 604800000);
-
-  // 1. Dönem Sayacı Başlıklarını Güncelle
-  document.querySelectorAll('.donem-sayaci-baslik').forEach(el => {
-    el.textContent = `${year} / ${weekNumber}. Kayıt Dönemi Kontenjanı`;
-  });
-
-  // 2. Sayfadaki Tüm Kontenjan Durum Kutularını Otomatik Güncelle
-  document.querySelectorAll('.quota-box, .scarcity-box').forEach(box => {
-    const courseId = box.getAttribute('data-course') || 
-                    document.body.getAttribute('data-course') || 
-                    window.location.pathname.split('/').pop().replace('.html', '') || 
-                    'genel-kurs';
-    const quota = calculateWeeklyQuota(courseId, now);
-
-    const valEl = box.querySelector('.kalan-kontenjan-val') || box.querySelector('strong');
-    if (valEl) {
-      valEl.textContent = `${quota.remaining} Kişi`;
-    }
-    const barFill = box.querySelector('.quota-fill, .scarcity-fill');
-    if (barFill) {
-      barFill.style.width = `${quota.percentFilled}%`;
-    }
-  });
-
-  // 3. Çalışma Saatleri Rozetlerini Güncelle
+  // Çalışma Saatleri Rozetlerini Güncelle
   const whInfo = getWorkingHoursInfo(now);
   document.querySelectorAll('.working-hours-status').forEach(el => {
     el.className = `working-hours-status ${whInfo.isOpen ? 'wh-open' : 'wh-closed'}`;
@@ -256,20 +140,6 @@ function initEvergreenSchedule() {
         <div class="wh-badge-sub">${whInfo.subText}</div>
       </div>
     `;
-  });
-
-  // 4. Ana sayfadaki Kurs Kartlarına Dinamik Kalan Kontenjan Entegrasyonu
-  document.querySelectorAll('.course-card').forEach(card => {
-    const title = card.querySelector('.course-title')?.textContent || 'kurs';
-    const quota = calculateWeeklyQuota(title, now);
-    const quotaVal = card.querySelector('.card-quota-val');
-    if (quotaVal) {
-      quotaVal.textContent = `${quota.remaining} Kişi`;
-    }
-    const quotaBadge = card.querySelector('.card-quota-badge');
-    if (quotaBadge) {
-      quotaBadge.textContent = `🔥 Kalan: ${quota.remaining} Kişi`;
-    }
   });
 }
 
