@@ -25,7 +25,7 @@ function main() {
         'e-Devlet Onaylı Resmi Belge',
         '2.500 TL Sabit Fiyat KDV Dahil',
         '6331 İSG Zorunlu Eğitim',
-        '4 Arkadaşını Getir Kursu Bedava'
+        '4 Getirene Kendi Kursu Bedava'
       ],
       descriptions: [
         'İçme suyu ve atıksu arıtma tesisleri için 40 saatlik resmi MEB müfredatlı belge.',
@@ -49,7 +49,7 @@ function main() {
         'e-Devlet Onaylı Resmi Belge',
         '2.500 TL Sabit Fiyat KDV Dahil',
         '6331 İSG Zorunlu Sertifika',
-        '4 Arkadaşını Getir Kursu Bedava'
+        '4 Getirene Kendi Kursu Bedava'
       ],
       descriptions: [
         'Hazır beton ve şantiye santralleri için 40 saatlik resmi santral operatörü belgesi.',
@@ -73,7 +73,7 @@ function main() {
         'e-Devlet Onaylı Resmi Belge',
         '2.500 TL Sabit Fiyat KDV Dahil',
         '6331 İSG Zorunlu Eğitim',
-        '4 Arkadaşını Getir Kursu Bedava'
+        '4 Getirene Kendi Kursu Bedava'
       ],
       descriptions: [
         'Elektrik motoru, pompa ve trafo bobinaj ustaları için resmi e-Devlet onaylı belge.',
@@ -97,7 +97,7 @@ function main() {
         'e-Devlet Onaylı Resmi Belge',
         '2.500 TL Sabit Fiyat KDV Dahil',
         '6331 İSG Zorunlu Eğitim',
-        '4 Arkadaşını Getir Kursu Bedava'
+        '4 Getirene Kendi Kursu Bedava'
       ],
       descriptions: [
         'Depo, antrepo ve kargo ekipleri için Elle Taşıma ve Lojistik resmi İSG belgesi.',
@@ -117,11 +117,11 @@ function main() {
       ],
       headlines: [
         'Makine Bakım & Onarım Belgesi',
-        'Endüstriyel Bakımcı Sertifikası',
+        'Endüstriyel Bakımcı Belgesi',
         'e-Devlet Onaylı Resmi Belge',
         '2.500 TL Sabit Fiyat KDV Dahil',
         '6331 İSG Zorunlu Eğitim',
-        '4 Arkadaşını Getir Kursu Bedava'
+        '4 Getirene Kendi Kursu Bedava'
       ],
       descriptions: [
         'Fabrika mekanik bakım ve hidrolik-pnömatik ekipleri için resmi mesleki eğitim belgesi.',
@@ -145,7 +145,7 @@ function main() {
         'e-Devlet Onaylı Resmi Belge',
         '2.500 TL Sabit Fiyat KDV Dahil',
         '6331 İSG Zorunlu Eğitim',
-        '4 Arkadaşını Getir Kursu Bedava'
+        '4 Getirene Kendi Kursu Bedava'
       ],
       descriptions: [
         'Mermer fabrikaları ve doğal taş atölyeleri için resmi mesleki eğitim sertifikası.',
@@ -169,7 +169,7 @@ function main() {
         'e-Devlet Onaylı Resmi Belge',
         '2.500 TL Sabit Fiyat KDV Dahil',
         '6331 İSG Şantiye Zorunlu Belge',
-        '4 Arkadaşını Getir Kursu Bedava'
+        '4 Getirene Kendi Kursu Bedava'
       ],
       descriptions: [
         'PVC pencere, alüminyum cephe ve metal doğrama imalat/montaj ekipleri için resmi belge.',
@@ -189,11 +189,11 @@ function main() {
       ],
       headlines: [
         'Yapı Duvarcılığı Belgesi',
-        'Duvarcı & Dekorasyon Sertifikası',
+        'Duvarcı & Dekorasyon Belgesi',
         'e-Devlet Onaylı Resmi Belge',
         '2.500 TL Sabit Fiyat KDV Dahil',
         '6331 İSG Şantiye Zorunlu Belge',
-        '4 Arkadaşını Getir Kursu Bedava'
+        '4 Getirene Kendi Kursu Bedava'
       ],
       descriptions: [
         'Tuğla, bims, gazbeton duvar örme ve yapı dekorasyon ustaları için resmi İSG belgesi.',
@@ -213,11 +213,11 @@ function main() {
       ],
       headlines: [
         'Asansör Bakım Onarım Belgesi',
-        'Elektromekanik Taşıyıcılar Kursu',
+        'Elektromekanik Bakım Kursu',
         'e-Devlet Onaylı Resmi Belge',
         '2.500 TL Sabit Fiyat KDV Dahil',
         '6331 İSG Zorunlu Eğitim',
-        '4 Arkadaşını Getir Kursu Bedava'
+        '4 Getirene Kendi Kursu Bedava'
       ],
       descriptions: [
         'Asansör ve yürüyen merdiven bakım/onarım teknisyenleri için resmi e-Devlet belgesi.',
@@ -241,7 +241,7 @@ function main() {
         'e-Devlet Onaylı Resmi Belge',
         '2.500 TL Sabit Fiyat KDV Dahil',
         '6331 İSG Zorunlu Eğitim',
-        '4 Arkadaşını Getir Kursu Bedava'
+        '4 Getirene Kendi Kursu Bedava'
       ],
       descriptions: [
         'Su, jeoteknik ve maden sondajı operatör ve kule işçileri için resmi mesleki belge.',

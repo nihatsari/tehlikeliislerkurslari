@@ -50,13 +50,13 @@ function main() {
         'e-Devlet Onaylı Ateşçi Belgesi',
         '2.500 TL Sabit Fiyat KDV Dahil',
         '6331 İSG Zorunlu Yetki Belgesi',
-        '4 Arkadaşını Getir Kursu Bedava',
+        '4 Getirene Kendi Kursu Bedava',
         'Üniversite Onaylı Resmi Belge',
         'Online Eğitim & Hızlı Belge',
         'Kazan Dairesi Görevlisi Kursu'
       ],
       descriptions: [
-        '48 saatlik Doğalgaz Yakıtlı Kalorifer Ateşçisi Kursu. e-Devlet barkodlu, 2.500 TL sabit fiyat.',
+        '48 saatlik Doğalgaz Kalorifer Ateşçisi Kursu. e-Devlet barkodlu, 2.500 TL sabit fiyat.',
         'Site, okul, hastane ve sanayi kazan daireleri için resmi doğalgaz kazan yakıcı belgesi.',
         '6331 İSG denetimlerine tam uyumlu sertifika. 4 arkadaşını getirene kendi kursu ücretsiz!',
         'Hemen online ön kayıt oluşturun, belgenizi e-Devlet kapısı üzerinden ömür boyu doğrulayın.'
@@ -84,7 +84,7 @@ function main() {
         'e-Devlet Onaylı Ateşçi Belgesi',
         '2.500 TL Sabit Fiyat KDV Dahil',
         'Fuel-Oil & Katı Yakıt Kazanı',
-        '4 Arkadaşını Getir Kursu Bedava',
+        '4 Getirene Kendi Kursu Bedava',
         '6331 İSG Zorunlu Yetki Belgesi',
         'Üniversite Onaylı Resmi Belge',
         'Online Eğitim & Hızlı Belge'
