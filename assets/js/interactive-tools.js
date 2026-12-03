@@ -313,6 +313,33 @@ const WIZARD_DATA = {
         hours: "40 Saat",
         law: "İlkyardım Yönetmeliği & 6331 SK. Md 11",
         desc: "Şantiye ve fabrikalarda hayat kurtarıcı kalp masajı (CPR), turnike, otomatik elektroşok (OED) ve yaralı taşıma yetkisi."
+      },
+      {
+        id: "beton-santral",
+        label: "Beton Santral Operatörlüğü ve İşleri",
+        courseName: "Beton Santral Operatörlüğü ve İşleri Kursu",
+        url: "kurslar/beton-santral-operatorlugu-ve-isleri.html",
+        hours: "40 Saat",
+        law: "6331 SK. Çok Tehlikeli Sınıf Tebliği",
+        desc: "Hazır beton santrallerinde agrega bunkeri, çimento silosu, mikser kazanı LOTO bakımı ve reçete otomasyon kontrolü."
+      },
+      {
+        id: "pvc-dograma",
+        label: "PVC ve Metal Doğrama İmalat ve Montaj",
+        courseName: "PVC ve Metal Doğrama İmalat ve Montaj Kursu",
+        url: "kurslar/pvc-ve-metal-dograma-imalat-montaj.html",
+        hours: "40 Saat",
+        law: "6331 SK. Madde 17 & İş Ekipmanları Yön.",
+        desc: "PVC pencere, alüminyum cephe ve metal doğrama kesim, köşe kaynak makineleri ile şantiye yüksekte montaj güvenliği."
+      },
+      {
+        id: "yapi-duvar",
+        label: "Yapı Duvarcılığı ve Dekorasyon İşleri",
+        courseName: "Yapı Duvarcılığı ve Dekorasyon Kursu",
+        url: "kurslar/yapi-duvarciligi-siva-ve-dekorasyon.html",
+        hours: "40 Saat",
+        law: "6331 SK. Çok Tehlikeli Sınıf Tebliği",
+        desc: "Tuğla, bims, gazbeton duvar örme, alçıpan bölme duvar, asma tavan ve mobil iskele çalışma güvenliği."
       }
     ]
   },
@@ -372,6 +399,15 @@ const WIZARD_DATA = {
         hours: "40 Saat",
         law: "Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Yönetmeliği",
         desc: "Fabrikalarda asit, solvent ve parlayıcı kimyasalların GBF/SDS analizi, uyumluluk matrisi ve döküntü kiti müdahalesi."
+      },
+      {
+        id: "makine-bakim",
+        label: "Endüstriyel Makine Bakım ve Onarım",
+        courseName: "Endüstriyel Makine Bakım ve Onarım Kursu",
+        url: "kurslar/endustriyel-makine-bakim-ve-onarim.html",
+        hours: "40 Saat",
+        law: "İş Ekipmanlarının Güvenli Kullanımı Yönetmeliği",
+        desc: "Fabrika üretim makinelerinde rulman, redüktör, hidrolik-pnömatik sistem bakımı ve LOTO enerji kilitleme."
       }
     ]
   },
@@ -422,6 +458,24 @@ const WIZARD_DATA = {
         hours: "40 Saat",
         law: "ATEX 1999/92/EC & Patlamadan Korunma Yönetmeliği",
         desc: "Rafineri ve gaz/toz zonlarında (Zone 0/1/2) ex-proof kıvılcımsız ekipman, sıcak çalışma izni ve statik topraklama."
+      },
+      {
+        id: "bobinajci",
+        label: "Bobinajcı (Elektrik Motor Sarım ve Bakım)",
+        courseName: "Bobinajcı (Elektrik Motor Sarım ve Bakım) Kursu",
+        url: "kurslar/bobinajci-elektrik-motor-sarim-egitimi.html",
+        hours: "40 Saat",
+        law: "6331 SK. Madde 17 & Elektrik Kuvvetli Akım Yön.",
+        desc: "Asenkron motor, dalgıç pompa ve trafo bobin sarımı, vernikleme, fırınlama ve meger izolasyon testleri."
+      },
+      {
+        id: "asansor-bakim",
+        label: "Elektromekanik Taşıyıcılar (Asansör) Bakım ve Onarım",
+        courseName: "Elektromekanik Taşıyıcılar (Asansör) Bakım ve Onarım Kursu",
+        url: "kurslar/elektromekanik-tasiyicilar-asansor-bakim.html",
+        hours: "40 Saat",
+        law: "Asansör İşletme ve Bakım Yönetmeliği",
+        desc: "Asansör ve yürüyen merdivenlerde kuyu içi, makine dairesi, çelik halat, fren ve kumanda panosu bakım güvenliği."
       }
     ]
   },
@@ -499,6 +553,15 @@ const WIZARD_DATA = {
         hours: "40 Saat",
         law: "Basınçlı Ekipmanlar Direktifi & İSG Yönetmeliği",
         desc: "Vidalı ve pistonlu kompresörler, hava tankı emniyet ventili kontrolü, su drenajı ve hidrostatik basınç güvenliği."
+      },
+      {
+        id: "elle-tasima",
+        label: "Elle Taşıma ve Lojistik Depo Elemanı",
+        courseName: "Elle Taşıma ve Lojistik Depo Elemanı Kursu",
+        url: "kurslar/elle-tasima-ve-lojistik-depo-elemani.html",
+        hours: "40 Saat",
+        law: "Elle Taşıma İşleri Yönetmeliği",
+        desc: "Depo, antrepo ve kargo sahalarında güvenli yük kaldırma ergonomisi, transpalet kullanımı ve raf istif güvenliği."
       }
     ]
   },
@@ -531,6 +594,24 @@ const WIZARD_DATA = {
         hours: "40 Saat",
         law: "İş Ekipmanlarının Güvenli Kullanımı Yönetmeliği",
         desc: "Yüksek basınçlı buhar kazanları ile kızgın yağ kazanlarının işletimi, brülör ayarı, su şartlandırma ve blöf kontrolü."
+      },
+      {
+        id: "dogalgaz-atesci",
+        label: "Tehlikeli ve Çok Tehlikeli İşlerde Doğalgaz Yakıtlı Kalorifer Ateşçisi (48 Saat)",
+        courseName: "Tehlikeli ve Çok Tehlikeli İşlerde Doğalgaz Yakıtlı Kalorifer Ateşçisi Kursu",
+        url: "kurslar/dogalgaz-yakitli-kalorifer-atescisi-kursu.html",
+        hours: "48 Saat",
+        law: "6331 SK. Madde 17 & MEB 48 Saat Modüler",
+        desc: "Apartman, site, okul, hastane ve sanayi doğalgaz kazan dairelerinde brülör, gaz hattı ve güvenli işletim eğitimi."
+      },
+      {
+        id: "kati-sivi-atesci",
+        label: "Tehlikeli ve Çok Tehlikeli İşlerde Katı ve Sıvı Yakıtlı Kalorifer Ateşçisi (76 Saat)",
+        courseName: "Tehlikeli ve Çok Tehlikeli İşlerde Katı ve Sıvı Yakıtlı Kalorifer Ateşçisi Kursu",
+        url: "kurslar/kati-ve-sivi-yakitli-kalorifer-atescisi-kursu.html",
+        hours: "76 Saat",
+        law: "6331 SK. Madde 17 & MEB 76 Saat Modüler",
+        desc: "Kömür, pelet ve fuel-oil/motorin yakıtlı merkezi ısıtma kazanlarının yakılması, cüruf-baca bakımı ve güvenli işletimi."
       }
     ]
   },
@@ -581,6 +662,24 @@ const WIZARD_DATA = {
         hours: "40 Saat",
         law: "Madenlerde Arama Kurtarma ve Tahlisiye Yönergesi",
         desc: "Kapalı devre oksijen solunum cihazları (BG4) ile dumanlı ocakta arama-kurtarma ve yangın barajı inşası."
+      },
+      {
+        id: "mermer-isleme",
+        label: "Mermer İşleme ve Kesim Operatörlüğü",
+        courseName: "Mermer İşleme ve Kesim Operatörlüğü Kursu",
+        url: "kurslar/mermer-isleme-ve-kesim-operatorlugu.html",
+        hours: "40 Saat",
+        law: "6331 SK. & Tozla Mücadele Yönetmeliği",
+        desc: "Mermer blok katrak, S/T, köprü kesme ve silim hatlarında sulu kesim, silika tozu ve plaka stoklama güvenliği."
+      },
+      {
+        id: "sondorluk",
+        label: "Sondörlük ve Sondaj İşçiliği",
+        courseName: "Sondörlük ve Sondaj İşçiliği Kursu",
+        url: "kurslar/sondorluk-ve-sondaj-isciligi-egitimi.html",
+        hours: "40 Saat",
+        law: "6331 SK. Madde 17 & Maden Mevzuatı",
+        desc: "Su, jeoteknik ve maden sondaj kulesi kurulumu, tij/karotiyer bağlantıları ve yüksek basınç saha güvenliği."
       }
     ]
   },
@@ -640,6 +739,15 @@ const WIZARD_DATA = {
         hours: "40 Saat",
         law: "Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması",
         desc: "Zone 0, 1, 2 gaz ve toz patlama risk analizi, alev sızdırmaz d tipi exproof ekipman montajı ve bakımı."
+      },
+      {
+        id: "aritma-tesisi",
+        label: "Arıtma Tesisi ve İçme Suyu Arıtma Operatörlüğü",
+        courseName: "Arıtma Tesisi ve İçme Suyu Arıtma Operatörlüğü Kursu",
+        url: "kurslar/aritma-tesisi-ve-icme-suyu-aritma-operatorlugu.html",
+        hours: "40 Saat",
+        law: "6331 SK. Madde 17 & Çevre Mevzuatı",
+        desc: "İçme suyu ve atıksu arıtma üniteleri, klor/kimyasal dozaj sistemleri, terfi pompaları ve çamur susuzlaştırma işletimi."
       }
     ]
   },
