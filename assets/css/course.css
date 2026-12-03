@@ -649,6 +649,12 @@ body .bilgi-etiket {
   border-radius: 6px !important;
 }
 
+body .quick-facts-grid {
+  display: grid !important;
+  grid-template-columns: 1fr;
+  gap: 1rem !important;
+}
+
 body .quick-fact {
   background: #F8FAFC !important;
   border: 1.5px solid #E2E8F0 !important;
@@ -1908,6 +1914,7 @@ body .site-footer .footer-bottom {
   }
 
   body .quick-facts-grid {
+    display: grid !important;
     grid-template-columns: repeat(3, 1fr) !important;
     gap: 1rem !important;
   }
