@@ -2282,3 +2282,33 @@ body .guide-cta-card .btn {
     gap: 0.35rem !important;
   }
 }
+
+/* Boardmarker / El Yazisi Bilgi Notu */
+.meb-note-block {
+  border-left: 4px solid #F59E0B;
+}
+.meb-handwritten-note {
+  font-family: 'Segoe Print', 'Comic Sans MS', 'Bradley Hand', cursive;
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #1E293B;
+  background: #FFFDF7;
+  border: 1.5px dashed #CBD5E1;
+  border-radius: 10px;
+  padding: 1.1rem 1.3rem;
+  transform: rotate(-0.35deg);
+  box-shadow: 2px 3px 0 rgba(15, 23, 42, 0.06);
+}
+.boardmarker-highlight {
+  background: linear-gradient(
+    104deg,
+    rgba(253, 224, 71, 0) 0.8%,
+    rgba(253, 224, 71, 0.72) 2.5%,
+    rgba(253, 224, 71, 0.65) 95%,
+    rgba(253, 224, 71, 0.18) 98%
+  );
+  padding: 0.12em 0.35em;
+  border-radius: 4px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
