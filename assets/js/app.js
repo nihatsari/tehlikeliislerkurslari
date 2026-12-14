@@ -227,3 +227,45 @@ document.addEventListener('click', (e) => {
   }
 });
 
+// --- Dinamik Kontenjan & Dönem Yükleyici (kontenjan.json) ---
+(function initDynamicQuotas() {
+  const isCoursePage = window.location.pathname.includes('/kurslar/');
+  const jsonPath = isCoursePage ? '../assets/data/kontenjan.json' : 'assets/data/kontenjan.json';
+
+  fetch(jsonPath, { cache: 'no-cache' })
+    .then((res) => (res.ok ? res.json() : null))
+    .then((data) => {
+      if (!data || !data.courses) return;
+
+      // Ana sayfa kartlarını eşitle
+      document.querySelectorAll('.course-card').forEach((card) => {
+        const link = card.querySelector('a[href*="kurslar/"]');
+        const badge = card.querySelector('.card-quota-badge');
+        if (!link || !badge) return;
+        const match = link.getAttribute('href').match(/kurslar\/([^/]+)\.html/);
+        if (!match) return;
+        const entry = data.courses[match[1]];
+        if (entry && typeof entry.quota === 'number') {
+          badge.textContent = `🔥 Kalan: ${entry.quota} Kişi`;
+        }
+      });
+
+      // Kurs detay sayfasını eşitle
+      if (isCoursePage) {
+        const slugMatch = window.location.pathname.match(/\/kurslar\/([^/]+)\.html/);
+        const slug = slugMatch ? slugMatch[1] : null;
+        const entry = slug ? data.courses[slug] : null;
+        if (entry && typeof entry.quota === 'number') {
+          document.querySelectorAll('.kalan-kontenjan-val').forEach((el) => {
+            el.textContent = `${entry.quota} `;
+          });
+        }
+        if (data.period) {
+          document.querySelectorAll('.donem-sayaci-baslik').forEach((el) => {
+            el.textContent = `${data.period} Kontenjanı`;
+          });
+        }
+      }
+    })
+    .catch(() => {});
+})();

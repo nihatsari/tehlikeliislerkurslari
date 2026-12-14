@@ -1,0 +1,446 @@
+{
+  "updatedAt": "2026-12-15T02:45:00+03:00",
+  "period": "2026 / 50. Kayıt Dönemi",
+  "courses": {
+    "abkant-pres-ve-sac-isleme-operatorlugu": {
+      "quota": 3,
+      "status": "open"
+    },
+    "acik-ocak-maden-isletmeciligi-egitimi": {
+      "quota": 8,
+      "status": "open"
+    },
+    "agir-vasita-fren-ve-mekanik-bakim-egitimi": {
+      "quota": 8,
+      "status": "open"
+    },
+    "aritma-tesisi-ve-icme-suyu-aritma-operatorlugu": {
+      "quota": 6,
+      "status": "open"
+    },
+    "asbest-sokum-uzmanligi-ve-calisani-egitimi": {
+      "quota": 5,
+      "status": "open"
+    },
+    "asfalt-ve-silindir-operatorlugu-egitimi": {
+      "quota": 5,
+      "status": "open"
+    },
+    "atik-yonetimi-ve-tehlikeli-atik-bertaraf-egitimi": {
+      "quota": 8,
+      "status": "open"
+    },
+    "basincli-kaplar-ve-kompresor-operatorlugu": {
+      "quota": 7,
+      "status": "open"
+    },
+    "beko-loder-kazici-yukleyici-operatorlugu": {
+      "quota": 5,
+      "status": "open"
+    },
+    "beton-pompasi-ve-transmikser-operatorlugu": {
+      "quota": 5,
+      "status": "open"
+    },
+    "beton-santral-operatorlugu-ve-isleri": {
+      "quota": 6,
+      "status": "open"
+    },
+    "betonarme-demircisi-egitimi": {
+      "quota": 3,
+      "status": "open"
+    },
+    "bina-ve-tesis-elektrik-tesisatciligi": {
+      "quota": 5,
+      "status": "open"
+    },
+    "bobinajci-elektrik-motor-sarim-egitimi": {
+      "quota": 6,
+      "status": "open"
+    },
+    "boru-montaj-ve-donatim-boruculuk-egitimi": {
+      "quota": 8,
+      "status": "open"
+    },
+    "buhar-ve-kizgin-yag-kazani-operatorlugu": {
+      "quota": 6,
+      "status": "open"
+    },
+    "cati-kaplama-ve-kenet-sistemleri-egitimi": {
+      "quota": 6,
+      "status": "open"
+    },
+    "celik-konstruksiyon-montoru-egitimi": {
+      "quota": 4,
+      "status": "open"
+    },
+    "cnc-torna-ve-isleme-merkezi-egitimi": {
+      "quota": 5,
+      "status": "open"
+    },
+    "damperli-kaya-kamyonu-operatorlugu": {
+      "quota": 7,
+      "status": "open"
+    },
+    "dogalgaz-ic-tesisat-montoru-egitimi": {
+      "quota": 5,
+      "status": "open"
+    },
+    "dogalgaz-yakitli-kalorifer-atescisi-kursu": {
+      "quota": 5,
+      "status": "open"
+    },
+    "dozer-operatorlugu-egitimi": {
+      "quota": 7,
+      "status": "open"
+    },
+    "ekskavator-operatorlugu-egitimi": {
+      "quota": 9,
+      "status": "open"
+    },
+    "elektrik-pano-montoru-egitimi": {
+      "quota": 3,
+      "status": "open"
+    },
+    "elektrikli-ev-aletleri-ve-buro-teknik-servis": {
+      "quota": 6,
+      "status": "open"
+    },
+    "elektrikli-ve-hibrit-araclar-yuksek-gerilim-guvenligi": {
+      "quota": 3,
+      "status": "open"
+    },
+    "elektromekanik-tasiyicilar-asansor-bakim": {
+      "quota": 6,
+      "status": "open"
+    },
+    "elektrostatik-toz-boya-ve-metal-kaplama": {
+      "quota": 4,
+      "status": "open"
+    },
+    "elle-tasima-ve-lojistik-depo-elemani": {
+      "quota": 6,
+      "status": "open"
+    },
+    "endustriyel-boya-ve-recine-uretim-operatorlugu": {
+      "quota": 3,
+      "status": "open"
+    },
+    "endustriyel-kalipci-egitimi": {
+      "quota": 7,
+      "status": "open"
+    },
+    "endustriyel-kalite-kontrol-elemani-kursu": {
+      "quota": 6,
+      "status": "open"
+    },
+    "endustriyel-makine-bakim-ve-onarim": {
+      "quota": 6,
+      "status": "open"
+    },
+    "endustriyel-mobilya-ve-ahsap-isleme-egitimi": {
+      "quota": 7,
+      "status": "open"
+    },
+    "endustriyel-sogutma-ve-chiller-teknisyenligi": {
+      "quota": 6,
+      "status": "open"
+    },
+    "endustriyel-zemin-epoksi-ve-saha-betonculugu": {
+      "quota": 8,
+      "status": "open"
+    },
+    "fore-kazik-ve-zemin-delgi-operatorlugu": {
+      "quota": 4,
+      "status": "open"
+    },
+    "forklift-operatorlugu-egitimi": {
+      "quota": 5,
+      "status": "open"
+    },
+    "greyder-operatorlugu-egitimi": {
+      "quota": 4,
+      "status": "open"
+    },
+    "gunes-enerjisi-ges-kurulum-egitimi": {
+      "quota": 8,
+      "status": "open"
+    },
+    "haddecilik-ve-sicak-hadde-operatorlugu": {
+      "quota": 9,
+      "status": "open"
+    },
+    "ilk-yardim-egitimi-ve-sertifikasi": {
+      "quota": 5,
+      "status": "open"
+    },
+    "index": {
+      "quota": 5,
+      "status": "open"
+    },
+    "insaat-boyacisi-ve-sivacilik-egitimi": {
+      "quota": 9,
+      "status": "open"
+    },
+    "isaretci-ve-sapanci-rigger-egitimi": {
+      "quota": 6,
+      "status": "open"
+    },
+    "iskele-kurulum-elemani-egitimi": {
+      "quota": 5,
+      "status": "open"
+    },
+    "istif-makinesi-ve-reach-truck-operatorlugu": {
+      "quota": 3,
+      "status": "open"
+    },
+    "jenerator-ve-kesintisiz-guc-kaynagi-ups": {
+      "quota": 9,
+      "status": "open"
+    },
+    "kalip-ve-aparat-imalatcisi-egitimi": {
+      "quota": 9,
+      "status": "open"
+    },
+    "kapali-alanda-calisma-egitimi": {
+      "quota": 4,
+      "status": "open"
+    },
+    "karayolu-yapim-bakim-ve-onarim-isleri": {
+      "quota": 6,
+      "status": "open"
+    },
+    "karot-ve-beton-delme-kesme-egitimi": {
+      "quota": 9,
+      "status": "open"
+    },
+    "kati-ve-sivi-yakitli-kalorifer-atescisi-kursu": {
+      "quota": 6,
+      "status": "open"
+    },
+    "kaucuk-ve-lastik-uretim-operatorlugu": {
+      "quota": 5,
+      "status": "open"
+    },
+    "kaynakci-egitimi": {
+      "quota": 9,
+      "status": "open"
+    },
+    "kirici-ve-eleme-tesisi-konkaser-operatorlugu": {
+      "quota": 6,
+      "status": "open"
+    },
+    "kule-vinc-operatorlugu-egitimi": {
+      "quota": 7,
+      "status": "open"
+    },
+    "kurs-sablonu": {
+      "quota": 5,
+      "status": "open"
+    },
+    "lastik-sokme-takma-ve-balans-operatorlugu": {
+      "quota": 9,
+      "status": "open"
+    },
+    "liman-isletme-saha-calisani-egitimi": {
+      "quota": 6,
+      "status": "open"
+    },
+    "loder-yukleyici-operatorlugu-egitimi": {
+      "quota": 6,
+      "status": "open"
+    },
+    "lpg-cng-ve-akaryakit-istasyonu-teknisyenligi": {
+      "quota": 7,
+      "status": "open"
+    },
+    "maden-havalandirma-ve-tahlisiye-kurtarma": {
+      "quota": 8,
+      "status": "open"
+    },
+    "maden-ve-ocak-delme-patlatma-atesci-egitimi": {
+      "quota": 3,
+      "status": "open"
+    },
+    "menlift-ve-makasli-platform-operatorlugu": {
+      "quota": 8,
+      "status": "open"
+    },
+    "mermer-isleme-ve-kesim-operatorlugu": {
+      "quota": 6,
+      "status": "open"
+    },
+    "metal-dokum-ve-ergitme-ocakciligi-egitimi": {
+      "quota": 4,
+      "status": "open"
+    },
+    "metal-yuzey-islem-ve-polisaj-egitimi": {
+      "quota": 9,
+      "status": "open"
+    },
+    "mobil-vinc-sepetli-platform-egitimi": {
+      "quota": 8,
+      "status": "open"
+    },
+    "oksi-gaz-ve-plazma-kesim-egitimi": {
+      "quota": 9,
+      "status": "open"
+    },
+    "orman-kesim-ve-motorlu-testere-operatorlugu": {
+      "quota": 5,
+      "status": "open"
+    },
+    "oto-boya-ve-firinli-kurutma-egitimi": {
+      "quota": 5,
+      "status": "open"
+    },
+    "oto-kaporta-ve-sasi-dogrultma-egitimi": {
+      "quota": 4,
+      "status": "open"
+    },
+    "otomotiv-elektromekanigi-egitimi": {
+      "quota": 6,
+      "status": "open"
+    },
+    "paratoner-ve-yildirimdan-korunma-egitimi": {
+      "quota": 7,
+      "status": "open"
+    },
+    "patlayici-ortamlarda-atex-ve-exproof-egitimi": {
+      "quota": 4,
+      "status": "open"
+    },
+    "personel-ve-yuk-asansoru-alimak-operatorlugu": {
+      "quota": 3,
+      "status": "open"
+    },
+    "petrokimya-ve-rafineri-proses-operatorlugu": {
+      "quota": 6,
+      "status": "open"
+    },
+    "plastik-enjeksiyon-ve-ekstruzyon-operatorlugu": {
+      "quota": 9,
+      "status": "open"
+    },
+    "plc-ve-endustriyel-otomasyon-egitimi": {
+      "quota": 9,
+      "status": "open"
+    },
+    "prefabrik-beton-elemanlari-montaji-egitimi": {
+      "quota": 6,
+      "status": "open"
+    },
+    "pvc-ve-metal-dograma-imalat-montaj": {
+      "quota": 6,
+      "status": "open"
+    },
+    "ruzgar-turbini-bakim-ve-montaj-egitimi": {
+      "quota": 7,
+      "status": "open"
+    },
+    "sihhi-tesisat-ve-isitma-egitimi": {
+      "quota": 6,
+      "status": "open"
+    },
+    "sinai-ve-tibbi-gazlar-uretim-dolum-depolama": {
+      "quota": 6,
+      "status": "open"
+    },
+    "sondorluk-ve-sondaj-isciligi-egitimi": {
+      "quota": 6,
+      "status": "open"
+    },
+    "tahil-silolari-ve-degirmen-operatorlugu": {
+      "quota": 6,
+      "status": "open"
+    },
+    "tahribatsiz-muayene-ndt-egitimi": {
+      "quota": 6,
+      "status": "open"
+    },
+    "talasli-imalat-torna-freze-egitimi": {
+      "quota": 5,
+      "status": "open"
+    },
+    "tanker-vagon-dolum-ve-tahliyeci-egitimi": {
+      "quota": 6,
+      "status": "open"
+    },
+    "tarimsal-gida-yem-tohum-dolum-paketleme": {
+      "quota": 6,
+      "status": "open"
+    },
+    "tavan-vinci-operatorlugu-egitimi": {
+      "quota": 9,
+      "status": "open"
+    },
+    "tehlikeli-kimyasallarla-guvenli-calisma-egitimi": {
+      "quota": 5,
+      "status": "open"
+    },
+    "termik-santral-bgka-bakim-ve-isletmeciligi": {
+      "quota": 6,
+      "status": "open"
+    },
+    "topraklama-ve-olcum-egitimi": {
+      "quota": 4,
+      "status": "open"
+    },
+    "tozalti-kaynakciligi-saw-egitimi": {
+      "quota": 4,
+      "status": "open"
+    },
+    "trafo-bakim-ve-trafo-merkezi-isletme": {
+      "quota": 4,
+      "status": "open"
+    },
+    "tunel-ve-yeralti-isleri-egitimi": {
+      "quota": 8,
+      "status": "open"
+    },
+    "vrv-vrf-ve-havalandirma-iklimlendirme-egitimi": {
+      "quota": 5,
+      "status": "open"
+    },
+    "yalitim-ve-izolasyon-egitimi": {
+      "quota": 7,
+      "status": "open"
+    },
+    "yangin-egitimi-ve-yangin-egitici-egitimi": {
+      "quota": 3,
+      "status": "open"
+    },
+    "yangin-sprinkler-ve-pompa-istasyonu-tesisati": {
+      "quota": 5,
+      "status": "open"
+    },
+    "yapi-duvarciligi-siva-ve-dekorasyon": {
+      "quota": 6,
+      "status": "open"
+    },
+    "yapi-malzemeleri-alci-gazbeton-tugla-uretimi": {
+      "quota": 6,
+      "status": "open"
+    },
+    "yeralti-maden-isciligi-ve-tahkimat-egitimi": {
+      "quota": 9,
+      "status": "open"
+    },
+    "yuksek-gerilim-ekat-egitimi": {
+      "quota": 3,
+      "status": "open"
+    },
+    "yuksekte-calisanlarin-egitimi": {
+      "quota": 4,
+      "status": "open"
+    },
+    "yuksekte-calisanlarin-egitimi-v2": {
+      "quota": 5,
+      "status": "open"
+    },
+    "yuksekte-calisanlarin-egitimi-v2-approved-ref": {
+      "quota": 5,
+      "status": "open"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # kurs.tc — Ağır ve Tehlikeli İşler Mesleki Eğitim Kurumu
 
-> 6331 sayılı İş Sağlığı ve Güvenliği (İSG) Kanunu (Madde 17) kapsamında tehlikeli ve çok tehlikeli sınıfta yer alan 82 meslek dalında, MEB müfredatına uygun Üniversite onaylı ve e-Devlet kayıtlı resmi mesleki eğitim sertifikası programları.
+> 6331 sayılı İş Sağlığı ve Güvenliği (İSG) Kanunu (Madde 17) kapsamında tehlikeli ve çok tehlikeli sınıfta yer alan 106 meslek dalında, MEB müfredatına uygun Üniversite onaylı ve e-Devlet kayıtlı resmi mesleki eğitim sertifikası programları.
 
 ## Kurumsal Kimlik
 - **Marka / Platform:** kurs.tc (Ağır ve Tehlikeli İşler Mesleki Eğitim Kurumu)
@@ -18,7 +18,7 @@
 - **Kapsam Dışı Olanlar:** Sıfırdan yüz yüze çıraklık/atölye eğitimi, sürücü/iş makinesi ehliyeti veya MYK (Mesleki Yeterlilik Kurumu) sınav merkezi değildir.
 
 ## Önemli Sayfalar
-- Ana Sayfa ve 82 Kurs Kataloğu: https://kurs.tc/
+- Ana Sayfa ve 106 Kurs Kataloğu: https://kurs.tc/
 - İSG Kanun ve Mevzuat Rehberi (6331 SK. Md. 17): https://kurs.tc/mevzuat-ve-kanunlar.html
 - Tehlikeli İşler Meslek Listesi: https://kurs.tc/tehlikeli-ve-cok-tehlikeli-isler-meslek-listesi.html
 - Belge ve Rapor Alma Rehberi: https://kurs.tc/agir-ve-tehlikeli-isler-belgesi-ve-raporu-nasil-alinir.html
