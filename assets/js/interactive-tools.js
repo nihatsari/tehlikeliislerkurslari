@@ -340,6 +340,24 @@ const WIZARD_DATA = {
         hours: "40 Saat",
         law: "6331 SK. Çok Tehlikeli Sınıf Tebliği",
         desc: "Tuğla, bims, gazbeton duvar örme, alçıpan bölme duvar, asma tavan ve mobil iskele çalışma güvenliği."
+      },
+      {
+        id: "yapi-malzemeleri",
+        label: "Alçı, Gazbeton, Tuğla ve Kiremit Üretimi",
+        courseName: "Alçı, Gazbeton, Tuğla ve Kiremit Üretimi Operatörlüğü Kursu",
+        url: "kurslar/yapi-malzemeleri-alci-gazbeton-tugla-uretimi.html",
+        hours: "40 Saat",
+        law: "6331 SK. Madde 17 & Basınçlı Kaplar Yön.",
+        desc: "Alçı levha, gazbeton otoklav, kil tuğla ve kiremit üretim hatlarında mikser, kesim ve tünel fırın güvenliği."
+      },
+      {
+        id: "karayolu-yapim",
+        label: "Karayolu Yapım, Bakım ve Onarım İşleri",
+        courseName: "Karayolu Yapım, Bakım ve Onarım İşleri Kursu",
+        url: "kurslar/karayolu-yapim-bakim-ve-onarim-isleri.html",
+        hours: "40 Saat",
+        law: "6331 SK. Madde 17 & KGM İş Güvenliği",
+        desc: "Sıcak/soğuk asfalt serimi, yol yama, otokorkuluk montajı ve açık trafik kenarı yol bakım güvenliği."
       }
     ]
   },
@@ -476,6 +494,24 @@ const WIZARD_DATA = {
         hours: "40 Saat",
         law: "Asansör İşletme ve Bakım Yönetmeliği",
         desc: "Asansör ve yürüyen merdivenlerde kuyu içi, makine dairesi, çelik halat, fren ve kumanda panosu bakım güvenliği."
+      },
+      {
+        id: "ev-aletleri-servis",
+        label: "Elektrikli Ev Aletleri ve Büro Makineleri Teknik Servis",
+        courseName: "Elektrikli Ev Aletleri ve Büro Makineleri Teknik Servis Kursu",
+        url: "kurslar/elektrikli-ev-aletleri-ve-buro-teknik-servis.html",
+        hours: "40 Saat",
+        law: "6331 SK. Madde 17 & Elektrik İç Tesisleri Yön.",
+        desc: "Beyaz eşya, küçük ev aletleri ve ofis cihazlarında kaçak akım testi, ESD koruması ve arıza onarımı."
+      },
+      {
+        id: "termik-bgka",
+        label: "Termik Santral Baca Gazı Kükürt Arıtma (BGKA)",
+        courseName: "Termik Santral Baca Gazı Kükürt Arıtma (BGKA) Bakım ve İşletme Kursu",
+        url: "kurslar/termik-santral-bgka-bakim-ve-isletmeciligi.html",
+        hours: "40 Saat",
+        law: "6331 SK. Madde 17 & Enerji Santralleri İSG",
+        desc: "Absorber kulesi, kireçtaşı değirmeni, elektrofiltre (ESP) ve kapalı alan gaz ölçümü bakım-işletme eğitimi."
       }
     ]
   },
@@ -562,6 +598,24 @@ const WIZARD_DATA = {
         hours: "40 Saat",
         law: "Elle Taşıma İşleri Yönetmeliği",
         desc: "Depo, antrepo ve kargo sahalarında güvenli yük kaldırma ergonomisi, transpalet kullanımı ve raf istif güvenliği."
+      },
+      {
+        id: "kalite-kontrol",
+        label: "Endüstriyel Kalite Kontrol ve Muayene Elemanı",
+        courseName: "Endüstriyel Kalite Kontrol ve Muayene Elemanı Kursu",
+        url: "kurslar/endustriyel-kalite-kontrol-elemani-kursu.html",
+        hours: "40 Saat",
+        law: "6331 SK. Madde 17 & Üretim Kalite Standartları",
+        desc: "Teknik resim, GD&T tolerans okuma, kumpas-mikrometre ile hassas ölçüm ve giriş-proses-son kontrol eğitimi."
+      },
+      {
+        id: "liman-saha",
+        label: "Liman İşletme Saha Çalışanı ve Terminal Operasyonları",
+        courseName: "Liman İşletme Saha Çalışanı ve Terminal Operasyonları Kursu",
+        url: "kurslar/liman-isletme-saha-calisani-egitimi.html",
+        hours: "40 Saat",
+        law: "6331 SK. Madde 17 & Liman İşletmeleri İSG",
+        desc: "Konteyner terminali, rıhtım vinci altı güvenliği, twistlock, lashing ve sapanlama operasyonları eğitimi."
       }
     ]
   },
@@ -748,6 +802,24 @@ const WIZARD_DATA = {
         hours: "40 Saat",
         law: "6331 SK. Madde 17 & Çevre Mevzuatı",
         desc: "İçme suyu ve atıksu arıtma üniteleri, klor/kimyasal dozaj sistemleri, terfi pompaları ve çamur susuzlaştırma işletimi."
+      },
+      {
+        id: "sinai-gazlar",
+        label: "Sınai ve Tıbbi Gazlar Üretim, Dolum ve Depolama",
+        courseName: "Sınai ve Tıbbi Gazlar Üretim, Dolum ve Depolama Kursu",
+        url: "kurslar/sinai-ve-tibbi-gazlar-uretim-dolum-depolama.html",
+        hours: "40 Saat",
+        law: "6331 SK. Madde 17 & Basınçlı Gazlar Mevzuatı",
+        desc: "Oksijen, azot, argon ve medikal gazlarda yüksek basınçlı tüp dolum rampaları ve kriyojenik tank güvenliği."
+      },
+      {
+        id: "tanker-vagon-dolum",
+        label: "Tanker ve Vagon Dolum-Tahliye Operatörlüğü",
+        courseName: "Tanker ve Vagon Dolum-Tahliye Operatörlüğü Kursu",
+        url: "kurslar/tanker-vagon-dolum-ve-tahliyeci-egitimi.html",
+        hours: "40 Saat",
+        law: "6331 SK. Madde 17 & ADR/RID Terminal Güvenliği",
+        desc: "Karayolu tankeri ve demiryolu sarnıç vagonu dolum adalarında statik topraklama ve kaplin güvenliği."
       }
     ]
   },
@@ -798,6 +870,15 @@ const WIZARD_DATA = {
         hours: "40 Saat",
         law: "İş Ekipmanlarının Güvenli Kullanımı Yönetmeliği",
         desc: "Emniyet kafesinde lastik şişirme, elektro-pnömatik sökme tezgahı, dinamik balans ve bijon torklama."
+      },
+      {
+        id: "oto-elektromekanik",
+        label: "Otomotiv Elektromekaniği ve Araç Elektrik Sistemleri",
+        courseName: "Otomotiv Elektromekaniği ve Araç Elektrik Sistemleri Kursu",
+        url: "kurslar/otomotiv-elektromekanigi-egitimi.html",
+        hours: "40 Saat",
+        law: "6331 SK. Madde 17 & Otomotiv Servis İSG",
+        desc: "Araç elektrik devreleri, marş-şarj sistemleri, ECU sensörleri ve OBD-II diyagnostik arıza teşhisi eğitimi."
       }
     ]
   },
@@ -839,6 +920,15 @@ const WIZARD_DATA = {
         hours: "40 Saat",
         law: "Yapı İşlerinde İş Sağlığı ve Güvenliği Yönetmeliği",
         desc: "Lazerli mastarla saha betonu serme, helikopter perdahı, derz kesimi ve kimyasal epoksi self-leveling zemin kaplama."
+      },
+      {
+        id: "yem-tohum-paketleme",
+        label: "Yem, Tohum, Gübre ve Kuru Gıda Dolum-Paketleme",
+        courseName: "Yem, Tohum, Gübre ve Kuru Gıda Dolum-Paketleme Tesisi Kursu",
+        url: "kurslar/tarimsal-gida-yem-tohum-dolum-paketleme.html",
+        hours: "40 Saat",
+        law: "6331 SK. Madde 17 & ATEX Toz Patlaması Yön.",
+        desc: "Yem, tohum ilaçlama, gübre ve kuru toz gıda tesislerinde dolum, çuvallama ve toz patlaması güvenliği."
       }
     ]
   }
