@@ -5,14 +5,14 @@
 ## Temel Sayfalar
 
 - [Ana Sayfa & 106 Kurs Kataloğu](https://kurs.tc/): Tüm branşlar, kurs arama ve branş sihirbazı.
-- [Tehlikeli İşler Meslek Listesi (106 Branş)](https://kurs.tc/tehlikeli-ve-cok-tehlikeli-isler-meslek-listesi.html): Sektörlere göre filtrelenebilir tam meslek tablosu.
+- [Tehlikeli İşler Meslek Listesi (100+ Branş)](https://kurs.tc/tehlikeli-ve-cok-tehlikeli-isler-meslek-listesi.html): Sektörlere göre filtrelenebilir tam meslek tablosu.
 - [Mevzuat ve Kanunlar (6331 SK. Md. 17)](https://kurs.tc/mevzuat-ve-kanunlar.html): Yasal dayanaklar, Resmi Gazete yönetmeliği ve denetim esasları.
 - [Ağır ve Tehlikeli İşler Belgesi Nasıl Alınır?](https://kurs.tc/agir-ve-tehlikeli-isler-belgesi-ve-raporu-nasil-alinir.html): Başvuru, onay ve e-Devlet doğrulama rehberi.
 - [Hakkımızda](https://kurs.tc/hakkimizda.html): 2009'dan bu yana kurumsal eğitim geçmişimiz.
 - [İletişim](https://kurs.tc/iletisim.html): (0312) 229 86 06 | (0544) 509 86 06 | bilgi@kurs.tc
 - [Tam Kurs İndeksi (llms-full.txt)](https://kurs.tc/llms-full.txt): Tüm 106 kursun branş bazlı özeti, yaygın adları ve müfredat başlıkları.
 
-## Kurs Programları (106 Branş)
+## Kurs Programları (100+ Branş)
 
 - [CNC Abkant Pres ve Sac İşleme Operatörlüğü Eğitimi](https://kurs.tc/kurslar/abkant-pres-ve-sac-isleme-operatorlugu.html): Abkant pres ve sac işleme operatörlüğü; metal sac levhaların hidrolik giyotin makaslarla kesilmesi ve tonlarca basma kuvvetine sahip CNC abkant preslerde V kalıplar arasına sıkıştırılarak istenen açılarda...
 - [Açık Ocak Madenciliği ve Saha Güvenliği Eğitimi](https://kurs.tc/kurslar/acik-ocak-maden-isletmeciligi-egitimi.html): Açık ocak madenciliği ve şev güvenliği uzmanlığı; yer üstü kademeli kazı yöntemiyle yürütülen madencilik projelerinde ocak basamaklarının (kademe) statik stabilitesini sağlayan, heyelan ve kaya düşmelerini...
