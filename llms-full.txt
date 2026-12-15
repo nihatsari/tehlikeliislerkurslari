@@ -6,637 +6,637 @@ Kuruluş: 2009 | Yasal Dayanak: 6331 Sayılı İSG Kanunu Madde 17 | Belge Tür�
 ## CNC Abkant Pres ve Sac İşleme Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/abkant-pres-ve-sac-isleme-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Abkant pres ve sac işleme operatörlüğü; metal sac levhaların hidrolik giyotin makaslarla kesilmesi ve tonlarca basma kuvvetine sahip CNC abkant preslerde V kalıplar arasına sıkıştırılarak istenen açılarda bükülmesini sağlayan hassas bir metal şekillendirme mesleğidir. Ezilme ve uzuv kaybı riski en yüksek makine grubu olduğundan 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi zorunludur.Operatörler; lazerli güvenlik ışık bariyerlerinin (DSP, Akas vb.) parmak algılama mesafelerini test etmek, çift el kumanda butonlarını devre dışı bırakmamak ve büyük sacların bükümü sırasında sacın yukarı kalkma hareketinde ezilme koridorunda bulunmamakla yükümlüdür.Eğitimde; sac kalınlığına göre tonaj hesabı, alt ve üst kalıp seçimi, CNC eksen (X, Y, R, Z) sıfırlama, büküm toleransları ve giyotin makas bıçak boşluğu (sentil) ayarları öğretilir.
 - Modül Başlıkları: Pres Güvenliği, İSG Mevzuatı ve Optik Koruma Sistemleri | Abkant Pres Kalıpları, Tonaj Hesabı ve Makine Kurulumu | CNC Programlama, Açı Ayarı ve Sac Büküm Tatbikatı | Kalıp Bakımı, Arıza Giderme, İSG Sınavı ve Belgelendirme
 
 ## Açık Ocak Madenciliği ve Saha Güvenliği Eğitimi
 - URL: https://kurs.tc/kurslar/acik-ocak-maden-isletmeciligi-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Açık ocak madenciliği ve şev güvenliği uzmanlığı; yer üstü kademeli kazı yöntemiyle yürütülen madencilik projelerinde ocak basamaklarının (kademe) statik stabilitesini sağlayan, heyelan ve kaya düşmelerini önleyen, pasa ve dekapaj operasyonlarını sevk eden kritik bir disiplindir. Kütlesel toprak kaymaları ve ağır iş makineleri çarpışmaları nedeniyle 6331 sayılı İSG Kanunu kapsamında sahada çalışan tüm personelin belgelendirilmesi zorunludur.Uzmanlar; kademe yüksekliği ve şev açısı standartlarını denetler, gerilme çatlaklarını tespit eder ve robotik prizmalar/radarlar ile şev hareketlerini takip eder.Eğitimde; drenaj hendekleri, pasa döküm sahası barikatları, ayna dibi güvenlik mesafeleri ve şantiye içi ağır nakliye yolları trafik emniyeti detaylıca öğretilir.
 - Modül Başlıkları: Açık Maden İşletmelerinde İSG, Mevzuat ve Saha Kuralları | Kademe Tasarımı, Şev Stabilitesi ve Heyelan İzleme | Dekapaj, Kazı-Yükleme Emniyeti ve Ayna Dibi Mesafeleri | Pasa Döküm Sahası, Barikatlar, Acil Durum ve Belgelendirme
 
 ## Ağır Vasıta Fren ve Mekanik Bakım Teknisyeni Eğitimi
 - URL: https://kurs.tc/kurslar/agir-vasita-fren-ve-mekanik-bakim-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Ağır vasıta fren ve mekanik bakım teknisyenliği; karayolu yük ve yolcu taşımacılığında kullanılan TIR, kamyon, treyler ve şehirlerarası otobüslerin pnömatik hava frenlerini, süspansiyon hava körüklerini, dingil ve aks sistemlerini, diferansiyel ve retarder mekanizmalarını onaran stratejik bir meslektir. Ağır vasıtaların fren arızalarının kitlesel zincirleme trafik kazalarına yol açma riski nedeniyle 6331 sayılı İSG Kanunu uyarınca çalışanların sertifikalı olması zorunludur.Teknisyenler; araç altı kanal veya ağır vasıta kolon liftlerinde çalışırken güvenlik kilitlerini denetler, 8-12 bar basınçlı hava kurutucu devrelerini test eder ve tekerlek rulman boşluklarını komparatörle ayarlar.Eğitimde; EBS/ABS modülatörleri, fren körükleri (çift diyafram imdat körükleri), disk ve kampana tornalama, şaft mafsalları ve periyodik muayene fren testi protokolleri işlenir.
 - Modül Başlıkları: Ağır Vasıta Servislerinde İSG, Araç Altı ve Lift Güvenliği | Pnömatik Hava Fren Sistemleri ve Hava Kurutucusu | Fren Mekaniği: Disk, Kampana, Balata ve İmdat Körükleri | EBS/ABS Elektroniği, Yürüyen Aksam, Sınav ve Belge
 
 ## Arıtma Tesisi ve İçme Suyu Arıtma Operatörlüğü Kursu
 - URL: https://kurs.tc/kurslar/aritma-tesisi-ve-icme-suyu-aritma-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Arıtma Tesisi ve İçme Suyu Arıtma Operatörü; fiziksel, kimyasal ve biyolojik arıtma ünitelerini, terfi pompalarını, klor/koagülant dozaj sistemlerini ve çamur susuzlaştırma ekipmanlarını iş sağlığı ve güvenliği kurallarına göre işleten teknik personeldir.
 - Modül Başlıkları: Su ve Atıksu Arıtma Prosesleri Temelleri | Kimyasal Dozaj, Klorlama ve Güvenli Depolama | Pompa, Blower ve Çamur Susuzlaştırma Ekipmanları | Kapalı Alan, Biyolojik Riskler ve Belgelendirme
 
 ## Asbest Söküm ve Bertaraf Çalışanı Eğitimi
 - URL: https://kurs.tc/kurslar/asbest-sokum-uzmanligi-ve-calisani-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Asbest söküm çalışanı; asbestli malzemelerin bulunduğu binalarda negatif basınçlı karantina kurarak asbest liflerinin havaya karışmasını önleyen, özel solunum setleriyle ıslak söküm yapıp atıkları sızdırmaz paketleyen sertifikalı uzmandır.
 - Modül Başlıkları: Asbest Türleri, Sağlık Riskleri ve Yasal Mevzuat | Karantina Alanı Teşkili, Negatif Basınç ve HEPA Filtreleme | Kişisel Koruyucu Donanımlar ve Motorlu Solunum Setleri (PAPR) | Islak Söküm Metotları, Tehlikeli Atık Paketleme ve Belgelendirme
 
 ## Asfalt ve Silindir İş Makinesi Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/asfalt-ve-silindir-operatorlugu-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Silindir operatörü; yol inşaatı ve altyapı dolgularında toprağın ve asfaltın istenen yoğunluk ve taşıma gücüne ulaşması için vibrasyonlu veya statik silindirleri standart pas sayısıyla kullanan operatördür.
 - Modül Başlıkları: Yol ve Altyapı Şantiyelerinde İSG, Trafik İşaretleme ve Gece Çalışması | Vibrasyonlu ve Statik Silindir Sistemleri, Tambur Mekaniği | Toprak Dolgu ve Sıcak Asfalt Sıkıştırma Teknikleri, Pas Sayısı | Su Püskürtme Sistemi, Tambur Sıyırıcıları, Bakım ve Belgelendirme
 
 ## Tehlikeli Atık Yönetimi ve Bertaraf Personeli Eğitimi
 - URL: https://kurs.tc/kurslar/atik-yonetimi-ve-tehlikeli-atik-bertaraf-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Endüstriyel tehlikeli atık yönetimi ve bertaraf uzmanlığı; organize sanayi bölgeleri, kimya fabrikaları, hastaneler ve enerji santrallerinde ortaya çıkan toksik, yanıcı, korozif ve patlayıcı atıkların mevzuata uygun toplanmasını, sınıflandırılmasını, geçici depolanmasını ve lisanslı bertaraf/geri kazanım tesislerine sevkini yöneten çevre ve İSG mesleğidir.Kimyasal döküntü, zehirlenme ve yangın tehlikeleri sebebiyle 6331 sayılı İSG Kanunu ve Atık Yönetimi Yönetmeliği uyarınca personelin sertifikalandırılması zorunludur.Personel; Atık Yönetimi Yönetmeliği 6 haneli atık kodlarını (EWC), ADR tehlikeli madde etiketlerini, sızıntı toplama tavalarını ve MoTAT (Mobil Tehlikeli Atık Takip Sistemi) prosedürlerini eksiksiz uygular.
 - Modül Başlıkları: Atık Mevzuatı, Sınıflandırma ve İSG Güvenlik Tedbirleri | Geçici Atık Depolama Alanı ve Konteyner Güvenliği | Kimyasal Sızıntı ve Döküntüye Müdahale (Spill Kit) | MoTAT Sistemi, Lisanslı Nakliye, Bertaraf ve Belgelendirme
 
 ## Basınçlı Kaplar ve Kompresör Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/basincli-kaplar-ve-kompresor-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Kompresör operatörü; sanayi tesislerinde basınçlı hava üreten kompresörleri ve depolama tanklarını çalıştıran, yağ/su ayrıştırmasını yapan, emniyet ventillerini denetleyen ve patlama risklerini önleyen yetkili operatördür.
 - Modül Başlıkları: Basınçlı Kaplarda İSG, Patlama ve Parça Fırlama Riskleri | Vidalı ve Pistonlu Kompresörler, Yağ Ayırıcı (Seperatör) Sistemleri | Hava Tankı Emniyet Ventili, Manometre ve Otomatik Drenaj | Hidrostatik Basınç Testi, Periyodik Bakım ve Belgelendirme
 
 ## Beko Loder (Kazıcı-Yükleyici) Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/beko-loder-kazici-yukleyici-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Beko loder operatörü; ön yükleyici kovası ve arka ekskavatör kazıcı kolu bulunan çok amaçlı iş makinesini zemin şartlarına uygun olarak yöneten, hendek kazan, kamyona yükleme yapan yetkili iş makinesi operatörüdür.
 - Modül Başlıkları: İş Makinelerinde İSG, Şantiye Trafik Kuralları ve Kör Nokta Emniyeti | Beko Loder Donanımları, Ön Yükleyici ve Arka Kazıcı Kumandaları | Denge Ayakları (Pabuçlar), Hendek Kazımı ve Yükleme Tatbikatı | Şantiye Sürüşü, Eğimli Arazide Denge, Bakım ve Belgelendirme
 
 ## Beton Pompası ve Transmikser Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/beton-pompasi-ve-transmikser-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Beton pompası ve transmikser operatörlüğü; hazır beton tesislerinden şantiyelere taze betonun taşınmasını, transmikserden pompa kazanına aktarılmasını ve hidrolik bom kollarıyla yapıların en üst katlarına yüksek basınçla basılmasını yöneten kritik bir operasyondur. Yüksek basınç patlaması ve elektrik teli çarpma riski nedeniyle 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi zorunludur.Operatör; 36 metreden 60 metreye varan hidrolik bomu açarken rüzgâr hızını, yüksek gerilim hatlarına yaklaşma mesafelerini (minimum 5 metre) ve hidrolik ayakların (outrigger) altına yerleştirilecek ahşap/çelik takozların zemin taşıma emniyetini denetlemekle mükelleftir.Eğitim; boru tıkanıklığı açma protokolleri, sünger top ile basınçlı hat temizliği, transmikser tambur devri, şantiye içi kör nokta geri manevraları ve acil durdurma emniyetini kapsar.
 - Modül Başlıkları: Beton Pompası İSG Mevzuatı, Saha Kurulumu ve Ayak Denge Güvenliği | Transmikser Sürüş Dinamikleri, Tambur ve Şantiye Manevrası | Bom Açılımı, Yüksek Basınçlı Beton Hatları ve Döküm Tatbikatı | Hat Temizliği, Sünger Top Emniyeti, Bakım ve Belgelendirme
 
 ## Beton Santral Operatörlüğü ve İşleri Kursu
 - URL: https://kurs.tc/kurslar/beton-santral-operatorlugu-ve-isleri.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Beton Santral Operatörü; agrega, çimento, su ve kimyasal katkıları reçeteye göre tartıp karıştıran, konveyör bantları, silo filtrelerini ve transmikser yükleme şutunu İSG kurallarına göre işleten teknik personeldir.
 - Modül Başlıkları: Beton Santrali Üniteleri ve Reçete Otomasyonu | Mikser Kazanı Bakımı ve LOTO (Kilitleme-Etiketleme) | Silo Güvenliği, Toz Kontrolü ve Çevre | Trafik Yönetimi, İSG ve Belgelendirme
 
 ## Betonarme Demircisi Eğitimi ve Belgesi
 - URL: https://kurs.tc/kurslar/betonarme-demircisi-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Betonarme demircisi; yapı projelerine göre donatı çeliklerini kesen, büken, kolon, kiriş, perde ve döşeme donatı kafeslerini bağlayarak paspayı kurallarına uygun kalıp içine yerleştiren inşaat ustasıdır.
 - Modül Başlıkları: Demir Atölyesinde İSG, Ağır Yük ve Donatı Güvenliği | Betonarme Projesi Okuma, Metraj ve Kesim-Büküm | Etriye Hazırlama, Kolon, Kiriş ve Perde Donatı Bağlama | Paspayı Yerleşimi, Kalıp İçi Kontrol ve Döküm Öncesi Onay
 
 ## Bina ve Tesis Elektrik Tesisatçılığı Eğitimi
 - URL: https://kurs.tc/kurslar/bina-ve-tesis-elektrik-tesisatciligi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Bina ve endüstriyel tesis elektrik iç tesisatçılığı; inşaat halindeki binaların ve üretim tesislerinin elektrik projelerine uygun olarak tava montajı, buat döşeme, boru çekme, linye-sorti kablolama ve anahtar-priz montajlarını gerçekleştiren temel meslek dalıdır. Yangın ve elektrik çarpması riskleri nedeniyle 6331 sayılı İSG Kanunu uyarınca belgesiz çalışılması yasaktır.Elektrikçiler; linye kesit hesapları, linyelerde kullanılacak otomatik sigorta amperajları ve kaçak akım koruma şalterlerinin (30mA / 300mA) selektivite prensibine uygun montajını sağlar.Eğitimde; tava montajı, halogen-free (alev iletmez) kablolar, acil yönlendirme aydınlatmaları, zayıf akım (yangın ihbar, interkom) altyapısı ve priz devrelerinde toprak süreklilik testleri öğretilir.
 - Modül Başlıkları: Elektrik Tesisatında İSG, Elektrik Çarpması ve Yangın Riskleri | Bina Kablo Kanalları, Borulama ve Kablo Çekme Teknikleri | Sorti, Linye Bağlantıları, Anahtar-Priz ve Aydınlatma Tesisatı | Tesisat Testleri, Meger İzolasyon Kontrolü ve Belgelendirme
 
 ## Bobinajcı (Elektrik Motor Sarım ve Bakım) Kursu
 - URL: https://kurs.tc/kurslar/bobinajci-elektrik-motor-sarim-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Bobinajcı; arızalı elektrik motorlarının stator/rotor sargılarını söken, emaye tel kesiti ve sarım şemasına göre yeni bobin saran, yalıtım verniklemesi, fırınlama ve meger/izolasyon testlerini güvenle gerçekleştiren kalifiye elektrik teknisyenidir.
 - Modül Başlıkları: Elektrik Motorları Yapısı ve Arıza Tespiti | Bobin Sarım Tekniği ve Bağlantı Şemaları | Vernikleme, Fırınlama ve Mekanik Bakım | Atölye İSG, Test Güvenliği ve Belgelendirme
 
 ## Endüstriyel Boru Montaj ve Donatım Eğitimi
 - URL: https://kurs.tc/kurslar/boru-montaj-ve-donatim-boruculuk-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Endüstriyel boru montörlüğü (Piping Fitter); rafineriler, petrokimya tesisleri, enerji santralleri ve tersanelerde yüksek basınç, buhar, gaz ve asit taşıyan çelik boru hatlarının izometrik projelere uygun olarak kesilmesi, kaynak ağzı açılması, dirsek-flanş-tee parçalarının puntalanması ve askılara montajını gerçekleştiren yüksek nitelikli bir metal mesleğidir.Yüksek basınçlı kimyasal hatlarında sızdırmazlık hayati önem taşıdığından 6331 sayılı İSG Kanunu ve Basınçlı Ekipmanlar Direktifi (PED) uyarınca personelin sertifikalı olması zorunludur.Boru montörleri; izometrik proje okuma, spul (spool) üretimi, flanş paralelliği, cıvata torklama standartları, yaylı askı (hanger) montajı ve hidrostatik basınç testi güvenlik prosedürlerini uygular.
 - Modül Başlıkları: Boru Montajında İSG Mevzuatı, Basınçlı Hatlar ve Saha Emniyeti | İzometrik Proje Okuma, Boru Ölçümlendirme ve Kesim Teknikleri | Fitting Eşleme, Flanş Paralelliği ve Kaynak Hazırlığı | Cıvata Torklama, Hidrostatik Basınç Testi ve Belgelendirme
 
 ## Buhar ve Kızgın Yağ Kazanı Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/buhar-ve-kizgin-yag-kazani-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Kazan operatörü; sanayi tipi buhar ve kızgın yağ kazanlarını işleten, basınç ve sıcaklık parametrelerini kontrol eden, su kimyasal analizlerini yaparak blöf işlemlerini yürüten ve patlama risklerini önleyen yetkili operatördür.
 - Modül Başlıkları: Basınçlı Kaplar ve Kazanlarda İSG, Patlama Riskleri ve Yasal Şartlar | Kazan Donanımları, Brülörler ve Emniyet Ventilleri | Besleme Suyu Şartlandırma, Su Yumuşatma ve Blöf İşlemleri | Manometre/Seviye Kontrolü, Acil Durdurma ve Belgelendirme
 
 ## Çatı Kaplama ve Kenet Sistemleri Montörü Eğitimi
 - URL: https://kurs.tc/kurslar/cati-kaplama-ve-kenet-sistemleri-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Çatı kaplama ve kenet montörlüğü; fabrika, depo ve konut yapılarının çatı konstrüksiyonu üzerine sandviç panel, trapez sac, membran, shingle ve metal kenet levhaların montajını gerçekleştiren, yüksekte düşme riskinin tepe noktada olduğu kritik bir uzmanlıktır. 6331 sayılı İSG Kanunu uyarınca çatı ustalarının eğitim belgesi olmadan sahaya çıkması yasaktır.Çatı montörleri; eğimli yüzeylerde kayma tehlikesi, kırılgan aydınlatma polikarbonları, rüzgâr yükü ve şiddetli hava değişimlerine karşı çatı sırtına monte edilmiş kalıcı/geçici yatay yaşam hatlarına şok emicili çift kollu lanyard ile sürekli bağlı çalışmak mecburiyetindedir.Eğitim programında; aşık aralıkları, vida torklama, mahya ve dere izolasyonu, kenet dikiş makineleri, çatı parapet emniyeti ve malzeme kaldırma rigger protokolleri uygulamalı olarak işlenir.
 - Modül Başlıkları: Çatıda Yüksekte Çalışma, Kırılgan Zeminler ve İSG Tedbirleri | Sandviç Panel ve Trapez Sac Montaj Standartları | Metal Kenet Çatı, Titanyum Çinko ve Dere Detayları | Çatı İzolasyonu, Malzeme Taşıma, Acil Tahliye ve Belge
 
 ## Çelik Konstrüksiyon ve Yapı Montörü Eğitimi
 - URL: https://kurs.tc/kurslar/celik-konstruksiyon-montoru-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Çelik konstrüksiyon montörü; ağır çelik kolon, kiriş ve çatı makaslarını vinç desteğiyle yüksekte birleştiren, yüksek mukavemetli cıvataları torklayan ve yapının geometrik stabilitesini sağlayan montaj uzmanıdır.
 - Modül Başlıkları: Çelik Montajında İSG, Yüksekte Güvenlik ve Rüzgar Limitleri | Çelik Projesi Okuma, Ankraj Bulonları ve Kolon Montajı | Çelik Kiriş, Makas, Aşık ve Çapraz Rüzgar Gergileri Montajı | Yüksek Mukavemetli Cıvata Montajı, Torklama ve Belgelendirme
 
 ## CNC Torna ve İşleme Merkezi Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/cnc-torna-ve-isleme-merkezi-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: CNC operatörü; bilgisayar kontrollü torna ve freze tezgahlarına program yükleyen, takım ve iş parçası koordinatlarını sıfırlayan, ilk parça onayını alarak tolerans dahilinde seri parça imalatını yöneten operatördür.
 - Modül Başlıkları: CNC Tezgahlarda İSG, Güvenlik Kilitleri ve Acil Durumlar | G ve M Kodları ile Manuel Programlama ve Koordinat Sistemleri | Takım Sıfırlama, Parça Sıfırlama ve İşleme Simülasyonu | Seri İmalat, Parça Tolerans Ölçümü ve Sertifikasyon
 
 ## Damperli Kaya Kamyonu Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/damperli-kaya-kamyonu-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Damperli kaya kamyonu operatörlüğü; açık kömür/metal madenleri, taş ocakları ve büyük baraj hafriyatlarında kamu yollarına çıkışı olmayan 40 ila 100+ ton taşıma kapasiteli devasa rijit veya belden kırmalı (ADT) kamyonları kullanan yüksek riskli bir meslektir. Ağır tonaj ve dik rampa tehlikeleri nedeniyle 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi zorunludur.Operatörler; dik maden rampalarında servis frenini yakmadan hidrolik/elektrodinamik geciktiriciyi (retarder) devreye sokmak, döküm sahasında devrilmeyi önlemek için zemin terazi kontrolü yapmak ve ekskavatör kepçesi altına tam merkezli yanaşmakla yükümlüdür.Program; ağır şasi dinamikleri, dev tekerlekler, damper kaldırma hidrolik valfleri, pasalı zemin çökmeleri ve acil durum kaçış rampaları protokollerini içerir.
 - Modül Başlıkları: Maden Sahasında İSG, Trafik Kuralları ve Ağır Tonaj Riskleri | Rijit ve Belden Kırmalı (ADT) Kamyon Mekaniği ve Retarder | Yükleme Sahası Manevrası ve Ekskavatör Koordinasyonu | Döküm Sahası, Damper Kaldırma, Acil Durum ve Belge
 
 ## Doğalgaz İç Tesisat Montörü Eğitimi
 - URL: https://kurs.tc/kurslar/dogalgaz-ic-tesisat-montoru-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Doğalgaz iç tesisat montörü; binalarda doğalgaz boru hatlarını projesine uygun çeken, sayaç, regülatör ve emniyet vanalarını takan, sızdırmazlık testlerini yaparak gaz açmaya hazır hale getiren yetkili tesisat ustasıdır.
 - Modül Başlıkları: Doğalgaz Tesisatında İSG, Gaz Algılama ve EPDK/BOTAŞ Mevzuatı | Doğalgaz Çelik ve Bakır Boru Kaynağı, Dişli Birleştirmeler | Sayaç, Regülatör, Selenoid Vana ve Gaz Alarm Cihazı Montajı | U-Manometre ile Sızdırmazlık Testi, Gaz Açma ve Sertifikasyon
 
 ## Tehlikeli ve Çok Tehlikeli İşlerde Doğalgaz Yakıtlı Kalorifer Ateşçisi Kursu
 - URL: https://kurs.tc/kurslar/dogalgaz-yakitli-kalorifer-atescisi-kursu.html
 - Süre: 48 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Tehlikeli ve Çok Tehlikeli İşlerde Doğalgaz Yakıtlı Kalorifer Ateşçisi; konutlarda, kamu kurumlarında ve ticari işletmelerde kurulu doğalgaz yakıtlı sıcak su veya buharlı merkezi ısıtma kazanlarını, gaz basıncı regülatörlerini, brülör otomasyon panolarını ve emniyet donanımlarını iş sağlığı ve güvenliği kurallarına uygun şekilde işleten teknik personeldir.
 - Modül Başlıkları: Doğalgazın Özellikleri ve Kazan Dairesi Güvenliği | Doğalgazlı Kalorifer Kazanı ve Brülör İşletimi | Otomasyon, Sirkülasyon ve Isıl Verimlilik | Acil Durum Müdahale, İSG ve Mevzuat Değerlendirmesi
 
 ## Dozer İş Makinesi Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/dozer-operatorlugu-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Dozer (paletli traktör) operatörlüğü; zorlu arazi şartlarında, dağlık yol açma, maden dekapajı ve baraj dolgu şantiyelerinde önündeki çelik bıçakla zemin sıyıran, iten, tesviye eden ve arkasındaki riper (kazıcı diş) ile sert kayaları parçalayan en güçlü iş makinesi mesleğidir. Dik yamaçlarda devrilme ve heyelan tehlikesi nedeniyle 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi zorunludur.Operatörler; palet gerginliğini, hydrostatik yürüyüş motorlarını, bıçak yatırma (tilt) ve açılandırma (angle) hidrolik kollarını milimetrik kullanarak terazi kotunda tesviye oluşturur.Eğitim içeriği; riperleme derinliği, şev sıyırma, yamaçta palet izi tutunma teknikleri, ROPS/FOPS kabin güvenliği ve ağır iş makineleri arıza teşhisini kapsar.
 - Modül Başlıkları: Dozer Operasyonlarında İSG, Yamaç Dengesi ve Zemin Tehlikeleri | Palet Yürüyüş Aksamı, Hidrolik Bıçak ve Riper Mekaniği | Zemin Sıyırma, İtme, Tesviye ve Riperleme Uygulamaları | Zorlu Arazi Sürüşü, Günlük Bakım, Sınav ve Belgelendirme
 
 ## Ekskavatör İş Makinesi Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/ekskavator-operatorlugu-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Ekskavatör operatörü; paletli veya lastikli ağır hidrolik kazı makinesini kullanarak zemin açan, derin hendek kazan, hidrolik kırıcı ile kaya ve beton kıran, hafriyatı kamyonlara yükleyen yetkili uzmandır.
 - Modül Başlıkları: Ağır Kazı Makinelerinde İSG, Şev Kayması ve Yeraltı Hatları Güvenliği | Kule Dönüşü, Palet Yürüyüş Kumandaları ve Hidrolik Sistemler | Derin Kazı, Şev Açma, Kırıcı (Hidrolik Çekiç) Montajı ve Kaya Kırma | Makine Ağırlık Merkezi, Tıra Yükleme/İndirme ve Operatörlük Sınavı
 
 ## Elektrik Tesisat ve Pano Montörü Eğitimi
 - URL: https://kurs.tc/kurslar/elektrik-pano-montoru-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Elektrik pano montörü; dağıtım, kompanzasyon ve kumanda panolarının mekanik montajını, bara ve kablo bağlantılarını projesine uygun olarak gerçekleştiren, elektriksel testleri ve devreye alma işlemlerini emniyetle yöneten meslek uzmanıdır.
 - Modül Başlıkları: Elektrikte İSG, Kuvvetli Akım ve 5 Altın Güvenlik Kuralı | Pano Mekanik Montajı, Karkas ve Proje Okuma | Bakır Bara İşleme ve Kablolama Teknikleri | Test, Ölçüm, Devreye Alma ve Belgelendirme
 
 ## Elektrikli Ev Aletleri ve Büro Makineleri Teknik Servis Kursu
 - URL: https://kurs.tc/kurslar/elektrikli-ev-aletleri-ve-buro-teknik-servis.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Buzdolabı, çamaşır/bulaşık makinesi, fırın, elektrikli ev aletleri ile yazıcı, fotokopi ve ofis cihazlarının bakım-onarımını yapan teknik servis personelinin belgelendirilmesini sağlar.
 - Modül Başlıkları: Elektriksel Güvenlik, Kaçak Akım ve Ölçüm | Beyaz Eşya ve Küçük Ev Aletleri Sistemleri | Büro Makineleri, Güç Kaynakları ve ESD Koruması | Atölye ve Müşteri Yerinde Servis İSG
 
 ## Elektrikli ve Hibrit Araçlar Yüksek Gerilim Güvenliği Eğitimi
 - URL: https://kurs.tc/kurslar/elektrikli-ve-hibrit-araclar-yuksek-gerilim-guvenligi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Elektrikli ve hibrit araçlar yüksek gerilim teknisyenliği; yeni nesil elektrikli (BEV) ve hibrit (HEV/PHEV) araçların 400V ila 800V DC gerilim üreten yüksek voltajlı batarya paketlerini, inverter güç elektroniğini, elektrik motorlarını ve şarj soketlerini onaran çağımızın en hızlı büyüyen otomotiv mesleğidir. Ölümcül elektrik çarpması ve termal batarya kaçak yangını tehlikeleri sebebiyle 6331 sayılı İSG Kanunu ve ECE R100 regülasyonu uyarınca belgelendirilmesi zorunludur.Teknisyenler; araca dokunmadan önce Manuel Servis Fişi (MSD) çekerek sistemi enerjisiz bırakmak, 1000V izole aletler ve Sınıf 0 dielektrik eldivenler kullanmak ve gerilimsizlik testini multimetre ile doğrulamakla mükelleftir.Eğitimde; lityum-iyon batarya hücre dengelemesi (BMS), termal kaçak (thermal runaway), piroteknik sigortalar, izoasyon direnci megeri ve batarya yangın battaniyeleri uygulamalı öğretilir.
 - Modül Başlıkları: Elektrikli Araçlarda İSG, Yüksek Gerilim (HV) ve Yasal Standartlar | Aracı Gerilimsizleştirme (De-energize), MSD ve LOTO Prosedürü | Lityum-İyon Batarya Paketi, BMS ve Termal Kaçak Güvenliği | Elektrik Motoru, İnverter, Şarj Soketleri ve Belgelendirme
 
 ## Elektromekanik Taşıyıcılar (Asansör) Bakım ve Onarım Kursu
 - URL: https://kurs.tc/kurslar/elektromekanik-tasiyicilar-asansor-bakim.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Elektromekanik Taşıyıcılar Bakım ve Onarımcısı; asansör ve yürüyen merdivenlerin tahrik motoru, fren, regülatör, çelik halat, kapı kilidi ve kumanda panosu kontrollerini kuyu ve makine dairesi güvenlik kurallarına göre gerçekleştiren teknik personeldir.
 - Modül Başlıkları: Asansör Mekanik Sistemleri ve Halat Kontrolleri | Kumanda Panosu, Güvenlik Devresi ve Elektrik İSG | Kuyu İçi, Kabin Üstü ve Kuyu Dibi Güvenliği | Yürüyen Merdiven Bakımı ve Belgelendirme
 
 ## Elektrostatik Toz Boya ve Metal Kaplama Eğitimi
 - URL: https://kurs.tc/kurslar/elektrostatik-toz-boya-ve-metal-kaplama.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Elektrostatik toz boya ve metal kaplama operatörlüğü; metal parçaların korozyona karşı korunması ve estetik renklendirilmesi amacıyla yüksek voltajlı elektrostatik tabancalarla toz boyanın püskürtülerek 180-200°C fırınlarda pişirilmesini sağlayan endüstriyel bir meslektir.Boyahanelerde havada asılı toz bulutlarının statik elektrik kıvılcımıyla patlama (toz patlaması - ATEX) riski ve kimyasal fosfat/kromat banyolarının toksik tehlikeleri nedeniyle 6331 sayılı İSG Kanunu uyarınca operatörlerin sertifikalandırılması yasal zorunluluktur.Eğitimde; toz boya tabancası voltaj-akım kalibrasyonu, kabin siklon filtreleri, konveyör askı topraklaması, fırın gaz brülör emniyeti ve boya kalınlık mikrometre ölçümleri detaylıca öğretilir.
 - Modül Başlıkları: Boya Kabinlerinde İSG, Statik Elektrik ve Toz Patlaması (ATEX) | Yüzey Hazırlık: Yağ Alma, Fosfatlama ve Kurutma Banyoları | Elektrostatik Tabanca, Kabin Siklonu ve Pişirme Fırını | Boya Kalite Kontrolü, Kalınlık, Yapışma ve Belgelendirme
 
 ## Elle Taşıma ve Lojistik Depo Elemanı Kursu
 - URL: https://kurs.tc/kurslar/elle-tasima-ve-lojistik-depo-elemani.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Elle Taşıma ve Lojistik Elemanı; yükleri ergonomik kurallara uygun şekilde kaldıran, taşıyan, manuel veya akülü transpaletle sevk eden, raf ve palet istifleme düzenini iş güvenliği standartlarına göre sağlayan lojistik personelidir.
 - Modül Başlıkları: Elle Taşıma Yönetmeliği ve Ergonomi | Transpalet, El Arabası ve Yardımcı Ekipmanlar | Depo Raf Sistemleri ve İstifleme Güvenliği | Sevkiyat, Acil Durumlar ve Belgelendirme
 
 ## Endüstriyel Boya ve Reçine Üretim Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/endustriyel-boya-ve-recine-uretim-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Endüstriyel boya ve reçine üretim operatörlüğü; inşaat, sanayi ve otomotiv sektörleri için su ve solvent bazlı boyalar, vernikler, sentetik reçineler ve yapıştırıcıları yüksek kapasiteli reaktörlerde ve dispersiyon kazanlarında imal eden bir kimya mesleğidir. Yanıcı solventler (ksilen, toluen, aseton) ve patlayıcı buharlar nedeniyle 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi zorunludur.Operatörler; solvent aktarımında elektrostatik kıvılcım oluşumunu önlemek için topraklama penselerini bağlar, mikser ve perlet değirmenlerinde viskozite ve tane boyutu (Grindometre) kontrollerini yapar.Eğitimde; ekzotermik reaksiyon sıcaklık kontrolü, reaktör soğutma ceketleri, ATEX havalandırma, solvent buharı filtreleri ve tehlikeli kimyasal döküntü müdahale adımları işlenir.
 - Modül Başlıkları: Boya Fabrikalarında İSG, Solvent Parlaması ve ATEX Standartları | Hammadde Tartımı, Pigmentler ve Yüksek Devirli Dispersiyon | Ezme Değirmenleri (Perlet Mill) ve Reçine Reaktörleri | Viskozite, Renk Uyumu, Dolum, Sınav ve Belgelendirme
 
 ## Endüstriyel Kalıpçı Eğitimi ve Belgesi
 - URL: https://kurs.tc/kurslar/endustriyel-kalipci-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Endüstriyel kalıpçı; modern çelik ve ahşap karkas kalıp sistemlerini terazi ve şakülünde kuran, beton basıncına dayanıklı tij ve payandalarla sabitleyen ve döküm sonrası kalıbı güvenle söken inşaat ustasıdır.
 - Modül Başlıkları: Kalıp İşlerinde İSG, Yüksekte Çalışma ve Düşme Güvenliği | Proje Okuma, Plywood ve Ahşap Karkas Kalıp İmalatı | Endüstriyel Çelik/Tünel Kalıp Montajı, Tij ve Payandalar | Kalıp Yağlama, Beton Dökümü Emniyeti, Söküm ve Belgelendirme
 
 ## Endüstriyel Kalite Kontrol ve Muayene Elemanı Kursu
 - URL: https://kurs.tc/kurslar/endustriyel-kalite-kontrol-elemani-kursu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Teknik resim ve geometrik toleranslara göre kumpas, mikrometre, mihengir, mastar ve CMM destekli ölçüm yapan üretim kalite personelinin mesleki belgelendirmesini sağlar.
 - Modül Başlıkları: Teknik Resim Okuma ve Geometrik Toleranslar (GD&T) | Hassas Ölçüm Aletleri ve Kalibrasyon Doğrulama | Giriş, Proses, Son Kontrol ve İstatistiksel Takip | Üretim Sahası İSG ve Laboratuvar Güvenliği
 
 ## Endüstriyel Makine Bakım ve Onarım Kursu
 - URL: https://kurs.tc/kurslar/endustriyel-makine-bakim-ve-onarim.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Endüstriyel Makine Bakım ve Onarım Teknisyeni; üretim makinelerinin mekanik, hidrolik ve pnömatik aksamlarında koruyucu bakım yapan, rulman/kayış/kaplin değişimlerini gerçekleştiren ve LOTO kurallarına uygun arıza gideren teknik personeldir.
 - Modül Başlıkları: Mekanik Elemanlar, Rulman ve Güç Aktarımı | Hidrolik ve Pnömatik Sistem Bakımı | EKED / LOTO (Kilitleme-Etiketleme) ve Makine Koruyucuları | Bakım Kayıtları, İSG ve Belgelendirme
 
 ## Endüstriyel Mobilya ve Ahşap İşleme Eğitimi
 - URL: https://kurs.tc/kurslar/endustriyel-mobilya-ve-ahsap-isleme-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Endüstriyel mobilya ve ahşap işleme operatörlüğü; masif ahşap, MDF, sunta ve kontrplak plakaların mobilya, mutfak, kapı ve pencere sistemlerine dönüştürülmesi amacıyla ağaç işleme makinelerinde kesilmesini, kenarlarının bantlanmasını ve montajını gerçekleştiren kadim ve modern bir meslektir. Yüksek devirli açık testereler ve bıçaklar nedeniyle uzuv kaybı riskinin tepe noktada olduğu bu meslekte 6331 sayılı İSG Kanunu kapsamında sertifikasyon zorunludur.Operatörler; yatar daire testerede itme çubuğu (push stick) kullanmak, ayırıcı kamayı (riving knife) ve talaş emme siperliğini asla sökmemek ve ahşap tozunun patlayıcı ortamlara dönüşmesini önleyici aspirasyonları çalıştırmakla mükelleftir.Eğitimde; kenar bantlama makineleri tutkal sıcaklığı, freze siperlikleri, planya el koruyucu köprüleri ve mobilya montaj donanımları öğretilir.
 - Modül Başlıkları: Ağaç İşleme Atölyelerinde İSG, Bıçak Güvenliği ve Ahşap Tozu | Yatar Daire Testere ve Çizicili Ebatlama Tezgahı | Planya, Kalınlık, Freze Tezgahları ve Kenar Bantlama | Ahşap Montaj Donanımları, Zımpara, Sınav ve Belge
 
 ## Endüstriyel Soğutma ve Chiller Teknisyeni Eğitimi
 - URL: https://kurs.tc/kurslar/endustriyel-sogutma-ve-chiller-teknisyenligi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Endüstriyel soğutma ve chiller teknisyenliği; gıda soğuk zincir ambarları, ilaç depoları, petrokimya tesisleri ve büyük binaların merkezi soğutma gruplarını (Chiller) kuran, gaz şarjını yapan ve periyodik mekanik bakımını gerçekleştiren kritik bir tesisat uzmanlığıdır. Yüksek basınç ve toksik/yanıcı soğutucu akışkan (Amonyak, R134a, R410A, R32) tehlikeleri nedeniyle 6331 sayılı İSG Kanunu uyarınca sertifikalandırılması zorunludur.Teknisyenler; vidalı kompresörlerin yağ basınç farklarını, evaporatör ve kondenser yaklaşım (approach) sıcaklıklarını, genleşme valfi kızdırma (superheat) ve aşırı soğutma (subcooling) değerlerini manometre manifoldlarıyla izler.Eğitim programı; F-Gaz mevzuatı, amonyak gazı kaçak dedektörleri ve maskeleri, vakumlama ve azot kaçak testleri, glikollü su devreleri ve kompresör revizyonunu kapsar.
 - Modül Başlıkları: Soğutma Tesislerinde İSG, Soğutucu Gazlar ve Basınç Tehlikeleri | Termodinamik Soğutma Çevrimi, Kompresörler ve Yağ Ayrıştırıcılar | Kondenser, Evaporatör, Genleşme Valfleri ve Chiller Otomasyonu | Basınç Testi, Gaz Şarjı, Periyodik Bakım ve Belgelendirme
 
 ## Epoksi Zemin Kaplama ve Saha Betonculuğu Eğitimi
 - URL: https://kurs.tc/kurslar/endustriyel-zemin-epoksi-ve-saha-betonculugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Endüstriyel zemin epoksi ve saha betonculuğu; ağır sanayi fabrikaları, depolar, uçak hangarları ve otoparkların yüksek ağırlık ve aşınmaya dayanıklı pürüzsüz saha betonlarını döken, helikopter perdah makineleriyle yüzey sertleştirici uygulayan ve kimyasal dayanımlı epoksi/poliüretan zemin kaplamalarını yapan inşaat mesleğidir.Benzin motorlu helikopter perdah makinelerinin kapalı alan egzoz dumanı, kimyasal epoksi reçine buharları ve derz kesme testereleri tehlikeleri nedeniyle 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi zorunludur.Uygulayıcılar; zemin nem testleri (kalsiyum klorür testi), bilyalı kumlama (shot blasting), epoksi astar penetrasyonu, derz dolguları ve çelik hasırlı betonlama standartlarını uygular.
 - Modül Başlıkları: Zemin İşlerinde İSG, Kimyasal Buharlar ve Makine Emniyeti | Saha Betonu Dökümü, Lazer Mastar ve Yüzey Sertleştirici | Helikopter Perdah (Trowel), Kürleme ve Derz Kesimi | Yüzey Hazırlığı, Epoksi Astar, Self-Leveling ve Belge
 
 ## Fore Kazık ve Zemin Delgi Makinesi Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/fore-kazik-ve-zemin-delgi-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Fore kazık ve zemin delgi operatörlüğü; deprem riski yüksek zeminlerde, köprü viyadük ayaklarında ve derin bodrumlu binaların iksa perdelerinde yeraltına onlarca metre derinlikte kuyular açarak taşıyıcı betonarme kazıkların temelini atan stratejik bir iş makinesi uzmanlığıdır. Ağır makine devrilme ve kuyu göçüğü riski taşıdığından 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi zorunludur.Operatör; makinenin zemin oturma baskısını, palet altı zemin taşıma kapasitesini, tork değerlerini ve dikey kule (mast) şakülünü hidrolik monitörlerden izler. Yeraltı su seviyesi ve gevşek balçık tabakalarında muhafaza borusu (casing) çakma ve bentonit sirkülasyonu operasyonunu yönetir.Eğitim sürecinde; mast dikliği ayarı, burgu/kova seçimi, kuyu başı emniyet kapakları, vinçle donatı demir kafesinin kuyuya indirilmesi ve tremi borusu ile su altı beton döküm koordinasyonu kazandırılır.
 - Modül Başlıkları: Zemin Delgi İSG Standartları, Makine Stabilitesi ve Riskler | Fore Kazık Makinesi Aksamı, Mast Şakülü ve Delgi Uçları | Kuyu İçi Operasyonlar, Donatı Kafesi ve Tremi Betonu | Şantiye Saha Koordinasyonu, Bakım, Sınav ve Belgelendirme
 
 ## Forklift Operatörlüğü Eğitimi ve Belgesi
 - URL: https://kurs.tc/kurslar/forklift-operatorlugu-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Forklift operatörü; sanayi tesisleri, depolar ve lojistik merkezlerinde çatallı istif makinelerini kullanarak paletli yükleri emniyetle kaldıran, taşıyan ve yüksek raflara yerleştiren yetkili operatördür.
 - Modül Başlıkları: Forklift İşletmesinde İSG, Yaya Yolları ve Devrilme Dinamiği | Forklift Donanımları, Çatal Ayarları ve Yük Merkezi Hesabı | Depo İçi Sürüş, Rampa Manevraları ve Dar Alan İstifleme | Günlük Periyodik Kontroller, Park Güvenliği ve Belgelendirme
 
 ## Greyder İş Makinesi Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/greyder-operatorlugu-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Greyder operatörlüğü; otoyol, havaalanı pistleri, demiryolu altyapıları ve maden yollarının hassas tesviyesini yapan, hendek açan ve yol şevlerini belirli eğimlerle kesen en yüksek el-göz koordinasyonu gerektiren iş makinesi uzmanlığıdır. Ağır iş makinesi sınıfında belgelendirilmesi yasal zorunluluktur.Operatör; makinenin orta kısmında 360 derece dönebilen çelik greyder bıçağını, belden kırma (artikülasyon) açısını ve ön tekerleklerin sağa-sola yatırılmasını (wheel lean) eşzamanlı olarak kumanda ederek toprağın ve mıcırın yana akışını yönetir.Program; çember dişli mekanizması, hendek açma bıçak açıları, karla mücadele bıçakları, lazer kot alıcıları ve şantiye trafik güvenliği protokollerini kapsar.
 - Modül Başlıkları: Greyder İSG Kuralları, Yol Şantiyesi ve Trafik Emniyeti | Greyder Kinematiği: Orta Bıçak, Çember ve Tekerlek Yatırma | Yol Tesviyesi, Malzeme Serme, Hendek Açma ve Şev Kesme | Karla Mücadele, Bıçak Bakımı, Sınav ve Belgelendirme
 
 ## Güneş Enerjisi (GES) Kurulum Teknisyeni Eğitimi
 - URL: https://kurs.tc/kurslar/gunes-enerjisi-ges-kurulum-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: GES kurulum elemanı; çatı ve arazi sahalarında solar konstrüksiyonu kuran, fotovoltaik panelleri monte eden, DC/AC kablolama ve invertör bağlantılarını yaparak devreye alma testlerine katılan teknik uzmandır.
 - Modül Başlıkları: GES Şantiyelerinde İSG, Çatı Güvenliği ve DC Elektrik Tehlikeleri | Konstrüksiyon Montajı, Aşık Bağlantıları ve Mekanik Kurulum | Panel Montajı, DC String Kablolama ve İnverter Bağlantıları | Topraklama, Test, Devreye Alma ve Belgelendirme
 
 ## Haddecilik ve Sıcak Hadde Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/haddecilik-ve-sicak-hadde-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Haddecilik ve sıcak hadde operatörlüğü; demir-çelik fabrikalarında sürekli dökümden çıkan kızgın çelik kütüklerin tav fırınlarında 1200°C'ye ısıtılıp, birbirini izleyen hadde valsleri arasından geçirilerek inşaat demiri, köşebent, IPE profil ve kangal tele dönüştürülmesini yöneten yüksek otomasyonlu ve tehlikeli bir sanayi mesleğidir.Haddelenen çeliğin saniyede 15-20 metre hızla tezgahtan çıktığı hatlarda, malzemenin kılavuzdan çıkarak 'ilmek atması' (cobble) durumunda etrafa kızgın çelik kırbaç gibi savrulabilir. Bu nedenle 6331 sayılı İSG Kanunu uyarınca operatörlerin katı güvenlik protokollerine göre belgelendirilmesi mecburidir.Program; tava fırını işletimi, hadde tezgahı paso ayarları, yolluk-kılavuz montajı, su verme-soğutma ızgarası dinamikleri ve uç kesme uçan makasları emniyetini kapsar.
 - Modül Başlıkları: Haddehane İSG Mevzuatı, Yüksek Hız ve Termal Tehlikeler | Tav Fırını, İtici Mekanizması ve Hadde Valsleri Ayarı | Hızlı Haddeleme, Uçan Makas ve Soğutma Izgarası | Demir Paketleme, Boy Kesme, Kalite Testleri ve Belge
 
 ## Temel İlk Yardım Eğitimi ve Sertifikası
 - URL: https://kurs.tc/kurslar/ilk-yardim-egitimi-ve-sertifikasi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: İlk yardımcı; kaza veya hayati tehlike durumunda sağlık ekipleri olay yerine ulaşıncaya kadar tıbbi araç-gereç aramaksızın mevcut imkanlarla kazazedenin hayatını kurtaran veya durumun kötüleşmesini önleyen belgeli elemandır.
 - Modül Başlıkları: İSG'de İlk Yardımcı Zorunluluğu, Olay Yeri Güvenliği ve 112 Acil Çağrı | Temel Yaşam Desteği (TYD), Kalp Masajı (CPR) ve OED Kullanımı | Ağır Kanamalarda Turnike (Boğucu Sargı) ve Şok Pozisyonu | Kırık/Çıkık Sabitleme, Yanık, Zehirlenme ve Hasta Taşıma
 
 ## İnşaat Boyacısı ve Sıvacılık Eğitimi
 - URL: https://kurs.tc/kurslar/insaat-boyacisi-ve-sivacilik-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: İnşaat boyacısı ve sıvacı; yapı yüzeylerini harç ve alçı ile düzleştiren, mastar çeken, zımpara ve astarlama sonrası iç/dış mekan boyalarını fırça, rulo veya püskürtme makinesiyle uygulayan meslek elemanıdır.
 - Modül Başlıkları: Boya ve Sıva İşlerinde İSG, Kimyasal Güvenlik ve İskele Emniyeti | Yüzey Hazırlığı, Kaba/İnce Sıva ve Alçı Uygulamaları | Dış Cephe Kaplamaları, Mineral Sıva ve Dekoratif Boya | İç Mekan Boya Teknikleri, Airless Tabanca ve Sertifikasyon
 
 ## Rigger (İşaretçi ve Sapancı) Eğitimi ve Belgesi
 - URL: https://kurs.tc/kurslar/isaretci-ve-sapanci-rigger-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Rigger (işaretçi ve sapancı); kaldırma operasyonlarında yükün kütle ve merkezini hesaplayarak sapanlayan, kaldırma planını uygulayan ve vinç operatörünü standart el işaretleri/telsiz ile sevk eden yetkili kişidir.
 - Modül Başlıkları: Kaldırma Operasyonlarında İSG, Kaldırma Planı ve Rigger Sorumluluğu | Sapan Türleri, Çalışma Yük Limitleri (WLL) ve Hasar Kriterleri | Yük Merkezi Tespiti, Askılama ve Yönlendirme Halatları (Tagline) | Uluslararası Standart El-Kol İşaretleri, Telsiz ve Belgelendirme
 
 ## İskele Kurulum ve Söküm Elemanı Eğitimi
 - URL: https://kurs.tc/kurslar/iskele-kurulum-elemani-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
 - Yaygın Adları: İskele Kurulum Belgesi, İskele Söküm Elemanı Sertifikası, Flanşlı İskele Montaj Kartı, İskele Güvenlik Kontrolörü (Scafftag), Yapı İşleri İskele Yeterlilik Belgesi
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Düşme riski içeren tüm sektörlerde yasal zorunlu; IRATA/SPRAT standartlarında emniyet kemeri, ankraj ve kurtarma eğitimi.
 
 ## Reach Truck ve İstif Makinesi Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/istif-makinesi-ve-reach-truck-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Reach truck ve dar koridor istif makinesi operatörlüğü; modern e-ticaret lojistik merkezleri, soğuk hava depoları ve fabrika ambarlarında 8 ila 14 metre yükseklikteki dar raf koridorlarında paletli yükleri milimetrik hassasiyetle yerleştiren ve indiren profesyonel depo mesleğidir. Yüksekten yük düşmesi ve makine devrilmesi gibi ağır riskler nedeniyle 6331 sayılı İSG Kanunu uyarınca sertifikalandırılması zorunludur.Operatörler; teleskopik mastın (direk) ileri-geri hareketini (reach), çatal yana kaydırma (side-shift) ve çatal eğimini (tilt) joystick kumandalarla yönetir. Yükseklik arttıkça azalan artık taşıma kapasitesini yük diyagramından anlık okumakla yükümlüdür.Eğitimde; dar alan dönüş manevraları, kabin içi kamera ve lazer kılavuz sistemleri, akü şarj istasyonları emniyeti ve raf çarpışma önleme protokolleri kazandırılır.
 - Modül Başlıkları: Depo Lojistiğinde İSG, Raf Güvenliği ve Yük Düşme Riskleri | Reach Truck Mekaniği, Akü Sistemleri ve Günlük Kontroller | Yük Diyagramı, Yüksek İrtifa Çatal Manevrası ve Raf İstifleme | Dar Koridor Sürüşü, Acil Durum, Sınav ve Belgelendirme
 
 ## Jeneratör ve Endüstriyel UPS Bakım Teknisyeni Eğitimi
 - URL: https://kurs.tc/kurslar/jenerator-ve-kesintisiz-guc-kaynagi-ups.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Jeneratör ve UPS teknisyenliği; elektrik şebeke kesintilerinde üretim hatlarının, ameliyathanelerin ve data center sunucularının kesintisiz beslenmesini temin eden dizel motorlu jeneratörler, otomatik transfer panoları (ATS) ve kesintisiz güç kaynaklarını (UPS) kuran ve bakımını yapan bir teknisyenliktir. Akü asidi patlamaları ve yüksek doğru akım (DC) ark tehlikeleri nedeniyle 6331 sayılı İSG Kanunu uyarınca sertifikalı personelle yürütülmelidir.Teknisyenler; jeneratör mekanik motor yağ-su-yakıt kontrollerini yapar, alternatör voltaj/frekans kalibrasyonunu sağlar ve UPS akü odalarında hidrojen gazı birikmesine karşı cebri havalandırma standartlarını denetler.Müfredat; jeneratör senkronizasyon panoları, ATS kontaktörleri, statik bypass tristörleri, VRLA/Jel akü empedans testleri ve yük bankası (load bank) test tatbikatlarını kapsar.
 - Modül Başlıkları: Yedek Güç Tesislerinde İSG, Gaz ve DC Gerilim Tehlikeleri | Dizel Motor Mekaniği, Yakıt ve Soğutma Sistemleri | Alternatör, AVR Voltaj Ayarı ve Otomatik Transfer Panosu (ATS) | Endüstriyel UPS, Akü Testleri, Bakım ve Belgelendirme
 
 ## Sac-Metal ve Plastik Kalıp İmalatçısı Eğitimi
 - URL: https://kurs.tc/kurslar/kalip-ve-aparat-imalatcisi-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Kalıp ve aparat imalatçılığı; otomotiv, havacılık, savunma ve beyaz eşya sanayilerinde seri üretim parçalarını basan sac-metal kesme/form kalıpları, plastik enjeksiyon kalıpları ile işleme fikstürlerini mikron mertebesinde hassasiyetle üreten, toplayan ve alıştıran talaşlı imalatın zirve mesleğidir. Ağır çelik bloklar ve yüksek devirli işleme riskleri sebebiyle 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi zorunludur.Kalıp ustaları; kalıp çeliklerini (1.2379, 1.2344) işler, taşlar, ısıl işlem sertliklerini doğrular, kolon-burç boşluklarını sıfırlayarak pres altında ilk deneme baskısını (prova) gerçekleştirir.Eğitimde; tel erozyon (Wire EDM), dalma erozyon, kalıp alıştırma presleri, itici pim toleransları ve mikrometre/komparatör ölçüm protokolleri kazandırılır.
 - Modül Başlıkları: Kalıphanede İSG, Ağır Blok Kaldırma ve Tezgah Güvenliği | Kalıp Çelikleri, Isıl İşlem ve Hassas Taşlama | Sac Metal Kesme, Bükme ve Progresif Kalıp Montajı | Plastik Enjeksiyon Kalıbı, Deneme Baskısı ve Belgelendirme
 
 ## Kapalı Alanda Güvenli Çalışma Eğitimi
 - URL: https://kurs.tc/kurslar/kapali-alanda-calisma-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Kapalı alan çalışma uzmanı; kısıtlı giriş-çıkışa sahip riskli tank, silo ve şaftlara girmeden önce atmosferik gaz ölçümü yapan, cebri havalandırmayı kuran, solunum koruyucu donanımlarla güvenli çalışmayı ve acil kurtarmayı sağlayan yetkili personeldir.
 - Modül Başlıkları: Kapalı Alan Tanımı, Risk Değerlendirmesi ve Çalışma İzin Sistemi (PTW) | Atmosferik Gaz Ölçümü (Oksijen, Karbonmonoksit, H2S, LEL) ve Dedektörler | Cebri Havalandırma, Temiz Hava Tüplü Solunum Setleri (SCBA/EEBD) | Tripod (Üçayak) Kurtarma Vinci, Güvenlik Halatı ve Acil Tahliye
 
 ## Karayolu Yapım, Bakım ve Onarım İşleri Kursu
 - URL: https://kurs.tc/kurslar/karayolu-yapim-bakim-ve-onarim-isleri.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Açık trafik altında veya şantiye sahasında yol yapımı, asfaltlama, frezeleme, yol çizgi ve bariyer bakım işlerini yürüten saha çalışanlarının yasal belgelendirme ihtiyacını karşılar.
 - Modül Başlıkları: Trafik Güvenliği ve Çalışma Alanı İşaretlemesi | Sıcak/Soğuk Asfalt Serimi ve Silindir Çalışması | Oto Korkuluk, Bordür, Menfez ve Sanat Yapıları | Mevsimsel Yol Bakımı ve Acil Durum Yönetimi
 
 ## Karot ve Beton Delme-Kesme Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/karot-ve-beton-delme-kesme-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Karot ve beton delme-kesme operatörlüğü; kentsel dönüşüm, bina güçlendirme, mekanik tesisat geçişleri ve kontrollü şantiye yıkımlarında donatılı beton kütlelerin elmas soketli uçlarla titreşimsiz kesilmesini sağlayan teknik bir meslektir. Taşıyıcı kolon ve kirişlerin statik güvenliğini doğrudan etkilediğinden 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi mecburidir.Operatörler; su soğutmalı elmas kovanların betonarme içindeki çelik donatıya takılması durumunda geri tepme (kickback) kuvvetini yönetmek, elektrik kaçağına karşı kaçak akım koruma şalterlerini test etmek ve kesilen tonlarca ağırlıktaki beton blokların vinçle askıya alınarak emniyetli düşüşünü sağlamakla yükümlüdür.Program; elmas uç seçimi, ankraj cıvatası montajı, hidrolik güç üniteleri, duvar kesme ray sistemleri, elmas tel kesim protokolleri ve şantiye toz-çamur bertaraf prosedürlerini kapsar.
 - Modül Başlıkları: Karot İSG Kuralları, Elektrik Güvenliği ve Statik Riskler | Karot Makinesi Kurulumu, Ankraj ve Kovan Seçimi | Hidrolik Duvar Kesme, Derz ve Halatlı Kesim Sistemleri | Blok İndirme, Şantiye Emniyeti, Atık Yönetimi ve Belge
 
 ## Tehlikeli ve Çok Tehlikeli İşlerde Katı ve Sıvı Yakıtlı Kalorifer Ateşçisi Kursu
 - URL: https://kurs.tc/kurslar/kati-ve-sivi-yakitli-kalorifer-atescisi-kursu.html
 - Süre: 76 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Tehlikeli ve Çok Tehlikeli İşlerde Katı ve Sıvı Yakıtlı Kalorifer Ateşçisi; katı (taş kömürü, linyit, pelet, biyokütle) veya sıvı (fuel-oil, motorin) yakıtlı kalorifer kazanlarını emniyet kurallarına göre ateşleyen, yakıt ve hava ayarını düzenleyen, cüruf ve baca bakımını yapan, basınç ve su seviyesini sürekli kontrol altında tutan yetkili personeldir.
 - Modül Başlıkları: Katı ve Sıvı Yakıtlar ile Kazan Donanımları | Kazan Yakma, Yastıklama ve Uyutma Teknikleri | Cüruf Alma, Baca Temizliği ve Verimlilik | Kazan Dairesi İSG, Acil Durumlar ve Belgelendirme
 
 ## Kauçuk ve Lastik Üretim Presi Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/kaucuk-ve-lastik-uretim-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Kauçuk ve lastik üretim operatörlüğü; doğal ve sentetik kauçuk hammaddelerini kükürt, karbon siyahı, hızlandırıcılar ve plastikleştiriciler ile karıştırarak hamur haline getiren, kalenderlerde levhalaştıran ve hidrolik vulkanizasyon preslerinde 150-180°C sıcaklık ve basınç altında pişiren ağır imalat mesleğidir.Açık ezici silindirlerde (valslar) çift el kaptırma, döner bıçaklar ve yüksek tonajlı sıcak pres ezilme riskleri nedeniyle 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi yasal zorunludur.Operatörler; açık silindir acil durdurma emniyet çubuklarını (body bar), Banbury iç basınç ve sıcaklık grafiklerini, reometre vulkanizasyon eğrilerini ve pres sıcaklıklarını izler.
 - Modül Başlıkları: Kauçuk Tesislerinde İSG, Vals Kaptırma Güvenliği ve Yanık Tehlikeleri | Banbury (Kapalı Mikser) ve Kauçuk Hamur Hazırlama | Açık Valslar, Kalenderleme ve Kauçuk Ekstrüderleri | Vulkanizasyon Pişirme Presleri, Reometre, Sınav ve Belge
 
 ## Kaynakçı (Metal İşleme) Eğitimi ve Belgesi
 - URL: https://kurs.tc/kurslar/kaynakci-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Kaynak operatörü; metal malzemelerin birleştirilmesi, kesilmesi ve montajında elektrik ark, gazaltı veya argon kaynak ekipmanlarını kullanan, iş sağlığı ve güvenliği mevzuatına uygun kişisel koruyucu donanımları eksiksiz tatbik eden teknik meslek elemanıdır.
 - Modül Başlıkları: Kaynakta İSG, Yangın Güvenliği ve TS EN ISO 9606 Standartları | Metalurji, Elektrot Seçimi ve Parça Hazırlığı | Elektrik Ark, Gazaltı (MIG/MAG) ve TIG Kaynak Uygulamaları | Kaynak Hataları, Tahribatsız Muayene ve Belgelendirme
 
 ## Konkasör (Kırma-Eleme Tesisi) Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/kirici-ve-eleme-tesisi-konkaser-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Kırma-eleme (konkasör) tesisi operatörlüğü; taş ocakları, maden işletmeleri ve geri dönüşüm tesislerinde patlatılmış devasa kaya bloklarını çeneli, konik ve darbeli kırıcılarda parçalayarak inşaat sektörünün temel girdisi olan mıcır, agrega ve balast boyutlarına ayıran tesisleri yöneten teknik bir meslektir. Yüksek devirli dönen aksamlar, konveyör tamburları ve taş fırlaması tehlikeleri nedeniyle 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi zorunludur.Operatörler; bunker besleme hızını, çeneli kırıcı çıkış açıklığını (CSS), elek tel gözü tıkanıklıklarını ve konveyör bant kaymalarını kontrol panosundan ve sahada izler.Eğitimde; kırıcı sıkışmalarında hidrolik kırıcı (rock breaker) kullanımı, bant tamburlarında LOTO kilitleme, toz bastırma pülverize su sistemleri ve çekiç/çene aşınma döküm değişimleri kazandırılır.
 - Modül Başlıkları: Konkasör Tesislerinde İSG, Konveyör Emniyeti ve Toz Güvenliği | Besleyiciler, Çeneli, Darbeli ve Konik Kırıcı Mekaniği | Titreşimli Elekler, Konveyör Bantlar ve Stok Yönetimi | Tesis Tıkanıklıklarını Açma, Bakım, Sınav ve Belgelendirme
 
 ## Kule Vinç Operatörlüğü Eğitimi ve Belgesi
 - URL: https://kurs.tc/kurslar/kule-vinc-operatorlugu-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Kule vinç operatörlüğü, gökdelen, toplu konut ve altyapı şantiyelerinde onlarca metre yükseklikteki kabinden tonlarca ağırlıktaki inşaat malzemelerini hassas koordinasyonla sevk eden en kritik ve yüksek riskli meslek dallarından biridir. 6331 sayılı İSG Kanunu ve İş Ekipmanları Yönetmeliği uyarınca belgesiz çalıştırılması kesinlikle yasaktır.Operatörler, her vardiya öncesi rüzgâr anemometresi, fren balataları, sınır kesici limit şalterleri, halat sarımları ve bom ankraj bağlantılarını denetlemekle yükümlüdür. Şantiyede sapan veya yük altına insan girmesini engellemek, rüzgâr hızının 45-50 km/s sınırını aştığı anlarda bomu fırdöndü (serbest dönüş) moduna alarak emniyete almak operatörün yasal sorumluluğundadır.Eğitim programı; teorik stabilite ve moment hesaplarından kabin içi kumanda simülasyonuna, rigger telsiz protokollerinden acil durum acil iniş prosedürlerine kadar kapsamlı saha yetkinliklerini kazandırır.
 - Modül Başlıkları: Kule Vinç Mevzuatı, İSG ve Saha Emniyet Protokolleri | Mekanik, Hidrolik Aksam ve Günlük Vardiya Kontrolleri | Yük Kaldırma Diyagramı, Moment ve Şantiye Manevrası | Acil Durum Manevraları, Askıda Yük ve Belgelendirme
 
 ## Lastik Sökme Takma ve Balans Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/lastik-sokme-takma-ve-balans-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Lastik sökme-takma ve balans operatörlüğü; binek, hafif ticari, kamyon ve iş makinelerinin jant ve lastik montajını, statik ve dinamik balans ayarını, lastik yarık ve delinme tamirlerini gerçekleştiren temel otomotiv mesleğidir. Ağır vasıta lastiklerinin şişirilmesi sırasında jant çemberi fırlaması ve patlama basıncı sonucu ölümcül kazalar yaşandığından 6331 sayılı İSG Kanunu uyarınca personelin sertifikalandırılması zorunludur.Operatörler; lastik şişirirken emniyet kafesi kullanmak, bijon cıvatalarını tork anahtarı ile çapraz desende sıkmak ve TPMS lastik basınç sensörlerini kırmadan sökmekle mükelleftir.Eğitim içeriği; lastik ebat kodları (DOT, hız/yük endeksi), sıcak ve soğuk yama vulkanizasyonu, dinamik balans kurşunları ve tekerlek açıları kontrolünü kapsar.
 - Modül Başlıkları: Lastik Atölyelerinde İSG, Patlama Riski ve Emniyet Kafesi | Lastik Yapısı, Jant Tipleri ve TPMS Sensörleri | Lastik Sökme-Takma Tezgahı ve Profesyonel Onarım | Dinamik Balans Ayarı, Bijon Torklama, Sınav ve Belgelendirme
 
 ## Liman İşletme Saha Çalışanı ve Terminal Operasyonları Kursu
 - URL: https://kurs.tc/kurslar/liman-isletme-saha-calisani-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: STS/RTG vinç sahaları, konteyner istif alanları, Ro-Ro rampaları ve genel kargo rıhtımlarında güvenli saha koordinasyonu ve yük bağlama (lashing) işlemlerini kapsar.
 - Modül Başlıkları: Liman Sahası Trafiği ve Vinç Altı Güvenliği | Konteyner Elleçleme, Twistlock ve Lashing | Sapanlama, İşaretçilik ve Yük Dengeleme | Denize Düşme Önleme ve Liman Acil Durumları
 
 ## Loder (Lastik Tekerlekli Yükleyici) Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/loder-yukleyici-operatorlugu-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Loder (lastik tekerlekli yükleyici) operatörlüğü; taş ocakları, maden sahaları, hafriyat ve beton santrallerinde gevşetilmiş kaya, çakıl, kum ve hafriyatı geniş kepçesiyle alarak kamyonlara veya kırıcılara yükleyen ağır iş makinesi mesleğidir. Şantiye içi ezilme ve ağır makine devrilme riskleri sebebiyle 6331 sayılı İSG Kanunu Madde 17 uyarınca şantiye ve saha çalışanlarının mesleki eğitim belgesi alması zorunludur (Trafikte kullanılan G sınıfı sürücü ehliyeti yerine geçmez).Operatörler; belden kırmalı (artikülasyonlu) şasinin dar virajlardaki savrulma momentini kontrol etmek, yüklü kepçe havada iken eğimli zeminlerde devrilmeyi önleyici sürüş tekniklerini uygulamakla yükümlüdür.Program; motor ve tork konvertör mekaniği, diferansiyel kilitleri, kepçe bom kinematiği, kamyon yanaşma açıları ve kör nokta ayna/radar kontrol protokollerini kapsar.
 - Modül Başlıkları: Loder Operasyonlarında İSG, Zemin Stabilitesi ve Makine Emniyeti | Mekanik Aksam, Tork Konvertör ve Vardiya Öncesi Kontroller | Malzeme Yükleme, Kepçe Kinematiği ve Kamyon Yanaşma | Eğimli Sürüş, Periyodik Bakım, Sınav ve Belgelendirme
 
 ## Akaryakıt, LPG ve CNG İstasyonu Teknisyenliği Eğitimi
 - URL: https://kurs.tc/kurslar/lpg-cng-ve-akaryakit-istasyonu-teknisyenligi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: LPG, CNG ve akaryakıt istasyonu teknisyenliği; benzin, motorin, otogaz (LPG) ve sıkıştırılmış doğalgaz (CNG) ikmal istasyonlarının yer altı depolama tanklarını, boru hatlarını, dağıtım pompalarını (dispenser) ve acil durdurma sistemlerini kuran, kalibre eden ve bakımını yürüten en kritik yanıcı-parlayıcı yakıt mesleklerindendir. 6331 sayılı İSG Kanunu ve EPDK mevzuatı gereğince personelin yetki belgesi alması yasal mecburiyettir.Teknisyenler; ATEX Zone 0/1/2 tehlikeli sahalarında kıvılcım çıkarmaz bronz el aletleri kullanmak, yer altı tankı kaçak algılama sensörlerini denetlemek ve LPG transferinde elektrostatik topraklama penselerini bağlamakla mükelleftir.Eğitimde; çift cidarlı borulama (UPP), dalgıç pompa (submersible), LPG tabanca kopma kaplinleri (breakaway), CNG yüksek basınç (200-250 bar) kompresörleri ve acil emniyet valfleri (shear valve) işlenir.
 - Modül Başlıkları: İstasyonlarda İSG, Patlama Güvenliği (ATEX) ve Statik Elektrik | Yer Altı Tankları, Çift Cidarlı Borulama ve Dalgıç Pompalar | Dispenser Mekaniği, Hidrolik Ünite ve Kalibrasyon | LPG & CNG Yüksek Basınç Tesisatı, Bakım ve Belgelendirme
 
 ## Maden Havalandırma ve Tahlisiye (Kurtarma) Eğitimi
 - URL: https://kurs.tc/kurslar/maden-havalandirma-ve-tahlisiye-kurtarma.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Maden havalandırma ve tahlisiye (arama-kurtarma) uzmanlığı; yeraltı ocaklarındaki metan, karbonmonoksit ve zehirli gaz konsantrasyonlarını merkezi gaz izleme istasyonlarından takip eden, ana ve tali havalandırma fanlarını yöneten ve olası patlama, yangın veya göçüklerde özel solunum cihazlarıyla ocağa girerek mahsur kalan madencileri kurtaran en fedakar ve elit maden mesleğidir.Tahlisiyeciler; 4 saat boyunca temiz hava beslemesi sağlayan basınçlı oksijenli kapalı devre solunum cihazlarını (Dräger BG4) kullanır. Dumanla kaplı sıfır görüş şartlarında ocak içinde arama yapar ve gaz sızdırmaz yangın barajları inşa eder.Eğitim programı; anemometre ile hava hızı ölçümü, metanometre kalibrasyonu, tahlisiye tim disiplini, duman odası simülasyonu ve yaralı tahliyesini kapsar.
 - Modül Başlıkları: Ocak Havalandırma Dinamikleri, Fanlar ve Gaz Sınır Değerleri | Merkezi Gaz İzleme Sensörleri ve Taşınabilir Gaz Detektörleri | Kapalı Devre Oksijenli Solunum Cihazı (BG4) ve Tahlisiye Timi | Yangın Barajı İnşaatı, Kurtarma Tatbikatı ve Belgelendirme
 
 ## Maden ve Taş Ocağı Ateşleyici (Ateşçi) Eğitimi
 - URL: https://kurs.tc/kurslar/maden-ve-ocak-delme-patlatma-atesci-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Maden ve taş ocaklarında delme-patlatma (ateşçi) uzmanlığı; kaya kütlelerinin ve cevher damarlarının gevşetilmesi amacıyla delgi makineleriyle açılan deliklere endüstriyel patlayıcı maddelerin (ANFO, Emülsiyon, Dinamit) şarj edilmesini, kapsül bağlantılarının yapılmasını ve kontrollü olarak patlatılmasını sağlayan yüksek güvenlikli bir meslektir. 87/12028 sayılı Tüzük ve 6331 sayılı İSG Kanunu kapsamında Ateşleyici Yeterlilik Belgesi olmayan personelin patlayıcı maddelere dokunması kesinlikle yasaktır.Ateşçiler; patlayıcı deposu (magazin) kayıtlarını tutmak, yıldırım ve fırtına riskinde operasyonu durdurmak, delik içi su kontrolü yapmak ve patlatma sahasında emniyet barikatları kurarak siren protokollerini yönetmek zorundadır.Program; elektrikli ve elektriksiz (Non-El) kapsül gecikmeleri, parça fırlama (fly-rock) hesabı, pas patlamamış delik (misfire) imha yöntemleri ve sismik sarsıntı ölçümlerini kapsar.
 - Modül Başlıkları: Patlayıcı Madde Mevzuatı, Depolama (Magazin) ve İSG Kuralları | Endüstriyel Patlayıcılar, Yemleme ve Ateşleme Donanımları | Delik Şarjı, Sıkılama (Tamping) ve Bağlantı Devreleri | Emniyet Alanı, Sireni Çalma, Patlamamış Delik ve Belge
 
 ## Manlift ve Makaslı Platform Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/menlift-ve-makasli-platform-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Manlift ve makaslı platform operatörlüğü; endüstriyel tesisler, inşaatlar ve bakım-onarım işlerinde personeli güvenli bir şekilde yüksekteki çalışma noktalarına ulaştıran kendinden yürüyüşlü seyyar iş platformlarını (MEWP) kullanan vazgeçilmez bir meslektir. Yüksekten düşme ve platformun devrilmesi riski nedeniyle 6331 sayılı İSG Kanunu ve İş Ekipmanları Yönetmeliği gereğince belgelendirilmesi zorunludur.Operatörler; zemin eğim sınırlarını (eğim alarmı), rüzgar hız limitlerini (maksimum 12.5 m/s) ve sepet taşıma kapasitesini denetlemekle mükelleftir. Sepet içindeki tüm personelin tam gövde emniyet kemerini sepetteki onaylı ankraj halkasına bağlamasını sağlamak operatörün yasal görevidir.Eğitim içeriği; makas mekanizması, teleskopik bom açılımı, sepetten ve yerden kumanda panoları, acil durum manuel indirme valfleri ve çukur koruma (pothole) sistemlerini kapsar.
 - Modül Başlıkları: MEWP Platformlarında İSG, Standartlar ve Yüksekte Güvenlik | Platform Çeşitleri, Mekanik ve Hidrolik Aksam Kontrolleri | Sürüş Dinamikleri, Yükselme, Dönüş ve Sepet Konumlandırma | Acil Kurtarma, Zemin İndirme Valfleri, Sınav ve Belgelendirme
 
 ## Mermer İşleme ve Kesim Operatörlüğü Kursu
 - URL: https://kurs.tc/kurslar/mermer-isleme-ve-kesim-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Mermer İşleme Operatörü; mermer, granit ve traverten bloklarını katrak, ST veya köprü kesme makinelerinde ebatlayan, plaka silim-cila ve epoksi dolgu işlemlerini sulu kesim ve toz/gürültü önlemleriyle güvenle yürüten personeldir.
 - Modül Başlıkları: Blok Kesme, Katrak ve S/T Makineleri | Köprü Kesme, CNC ve Silim-Cila Hatları | Silika Tozu (Silikozis), Gürültü ve Su Güvenliği | Stoklama, Sevkiyat ve Belgelendirme
 
 ## Metal Döküm ve Ergitme Ocakçılığı Eğitimi
 - URL: https://kurs.tc/kurslar/metal-dokum-ve-ergitme-ocakciligi-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Metal döküm ve ergitme ocakçılığı; pik döküm, sfero döküm, çelik ve alüminyum metallerin 1500°C'yi aşan sıcaklıklarda ergitilerek kalıplara dökülmesini ve makine parçalarına dönüştürülmesini sağlayan ağır sanayinin en zorlu ve kritik mesleğidir. Aşırı termal radyasyon ve patlama riski nedeniyle 6331 sayılı İSG Kanunu uyarınca özel mesleki eğitim belgesi zorunludur.Dökümcüler; ergitme ocağına nemli/ıslak hurda atılması durumunda yaşanacak buhar patlamalarını önlemek, fırın astarı (refrakter) erimesini takip etmek, cüruf temizlemek ve erimiş metali gezer vinç potalarıyla kalıplara dökerken sıvı metal sıçramalarına karşı alüminize koruyucu zırh giymek zorundadır.Eğitimde; indüksiyon ocağı elektrik emniyeti, sıcaklık pirometreleri, aşı maddeleri (inokülasyon), maça ve kum kalıp gaz tahliye kanalları ile acil durum erimiş metal tahliye havuzu protokolleri öğretilir.
 - Modül Başlıkları: Dökümhane İSG Standartları, Isı Koruma ve Kişisel Güvenlik | Ergitme Ocakları: İndüksiyon, Ark ve Kupol Ocakları Emniyeti | Cüruf Alma, Pota Hazırlama ve Kalıba Döküm Operasyonu | Döküm Hataları, Acil Durum Tahliyesi, Sınav ve Belgelendirme
 
 ## Metal Yüzey İşlem ve Polisaj Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/metal-yuzey-islem-ve-polisaj-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Metal yüzey işlem, taşlama ve polisaj operatörlüğü; dökümden veya kaynaktan çıkan metal parçaların yüzeyindeki cüruf, çapak ve tufalların temizlenmesi, kumlama ile boyaya hazırlanması veya paslanmaz yüzeylerin pürüzsüz ayna parlaklığına getirilmesini sağlayan imalat mesleğidir.Yüksek devirli taşlama taşlarının patlama riski, metal tozu soluma ve asitle temizleme kimyasal tehlikeleri nedeniyle 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi zorunludur.Operatörler; spiral taşlama taşlarının çatlak kontrolü (halka testi), devir hızı limitleri, kuru/ıslak kumlama kabinleri emniyeti ve polisaj keçelerinde parça kapılmasını önleyici tutuş tekniklerini uygular.
 - Modül Başlıkları: Yüzey İşlem İSG Standartları, Taş Patlaması ve Toz Tehlikesi | Spiral Taşlama, Çapak Alma ve Kaynak Dikişi Temizliği | Kumlama (Sandblasting) ve Kimyasal Yüzey Temizliği | Polisaj, Keçe Uygulamaları, Sınav ve Belgelendirme
 
 ## Mobil Vinç ve Sepetli Platform Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/mobil-vinc-sepetli-platform-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Mobil vinç ve sepetli platform operatörü; hidrolik bomlu kaldırma makinelerini ve yükseltilebilir personel platformlarını zemin dengesini sağlayarak güvenle kumanda eden, kaza ve devrilme önleyici tedbirleri uygulayan operatördür.
 - Modül Başlıkları: Mobil Vinç ve Platformlarda İSG, Devrilme Riskleri ve Saha Emniyeti | Denge Ayakları (Outriggers) Açma, Teraziye Alma ve Zemin Takozları | Bom Uzatma, Sepet Kumandası ve Emniyet Kemeri Bağlantısı | Yük Tablosu (Load Chart), Acil İndirme ve Operatörlük Sınavı
 
 ## Oksi-Gaz ve Plazma ile Kesim Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/oksi-gaz-ve-plazma-kesim-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Kesim operatörü; oksi-gaz şaloması veya plazma kesim ünitelerini kullanarak metalleri teknik resme uygun boyutlarda kesen, alev geri tepme ve basınçlı gaz tüpü güvenlik kurallarını uygulayan yetkin meslek elemanıdır.
 - Modül Başlıkları: Gaz Altında Kesimde İSG, Basınçlı Kaplar ve Alev Geri Tepme | Oksi-Asetilen Şaloma Ekipmanları, Basınç Ayarı ve Alev Ayarlama | Manuel ve Otomatik Plazma Arkı ile Kesim Uygulamaları | Kesim Çapak Temizliği, Geometrik Ölçüm ve Sertifikasyon
 
 ## Motorlu Testere ve Ağaç Kesim Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/orman-kesim-ve-motorlu-testere-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Orman kesim ve motorlu testere operatörlüğü; endüstriyel plantasyon ve orman amenajman sahalarında büyük gövdeli ağaçların kontrollü yönlerde devrilmesini, dallarının budanmasını ve kereste tomruğu olarak boylanmasını sağlayan en yüksek hayati tehlikeye sahip doğa mesleklerindendir. Ağaçların beklenmedik yöne devrilmesi, askıda kalan ağaçlar ve zincir geri tepmesi nedeniyle 6331 sayılı İSG Kanunu uyarınca operatörlük sertifikası zorunludur.Operatörler; motorlu testere zincir frenini, geri tepme (kickback) riskini önleyici pala tutuş açılarını ve kesim öncesi 45 derece geriye kaçış rotasını (escape route) hazırlamakla mükelleftir.Eğitimde; devirme kertiği (notch) açısı, kopma şeridi (hinge) kalınlığı, mekanik/hidrolik devirme kamaları ve zincir eğeleme teknikleri uygulamalı olarak işlenir.
 - Modül Başlıkları: Orman İşlerinde İSG, Kesim Koruyucu Donanımları ve Riskler | Motorlu Testere Mekaniği, Zincir Freni ve Bakımı | Ağaç Devirme Teknikleri: Kertik, Kopma Şeridi ve Kama | Askıda Kalan Ağaçlar, Budama, Boylama ve Belgelendirme
 
 ## Oto Boya ve Fırınlama Sistemleri Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/oto-boya-ve-firinli-kurutma-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Otomotiv boya ve fırınlı kurutma operatörlüğü; hasarlı veya yeni üretilen binek ve ağır vasıta araçlarının metal ve plastik gövde parçalarını korozyona karşı koruyan, renk koduna göre boyasını hazırlayan, boya kabininde püskürten ve fırınlayan bir gövde sanatı ve tekniğidir. Uçucu organik solventler (VOC), izosiyanatlar ve kabin yangın riskleri sebebiyle 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi zorunludur.Operatörler; pozitif basınçlı dikey hava akışlı boya kabinlerinde çalışırken motorlu hava beslemeli maskeler takar. Boya tabancası hava basıncı, püskürtme deseni, örtücülük ve vernik parlaklığını yönetir.Eğitimde; kızılötesi (IR) kurutucular, mikron boya kalınlık ölçerleri, macun çekme, zımpara toz emiş sistemleri ve renk eşleme spektrofotometreleri uygulamalı işlenir.
 - Modül Başlıkları: Boya Kabinlerinde İSG, İzosiyanatlar ve Patlama Emniyeti | Yüzey Hazırlığı: Macun, Zımpara ve Epoksi/Akrilik Astar | Boya Tabancaları (HVLP), Su Bazlı Boya ve Vernik Uygulaması | Kabin Fırınlama (60°C), Hata Giderme ve Belgelendirme
 
 ## Oto Kaporta ve Şasi Doğrultma Teknisyeni Eğitimi
 - URL: https://kurs.tc/kurslar/oto-kaporta-ve-sasi-dogrultma-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Oto kaporta ve şasi doğrultma teknisyenliği; trafik kazası geçirmiş veya deformasyona uğramış araçların taşıyıcı ana şasi kollarını, direklerini ve dış sac panellerini fabrika orijinal ölçülerine geri getiren yüksek hassasiyetli bir mekanik meslektir. Yüksek gerilimli çeliklerin yanlış onarımı sürüş güvenliğini ve kaza anında airbag açılma dinamiklerini doğrudan etkilediğinden 6331 sayılı İSG Kanunu uyarınca personelin sertifikalandırılması zorunludur.Teknisyenler; hidrolik kulelerle onlarca tonluk çektirme kuvveti uygularken güvenlik zincirlerini bağlamak, direnç punta kaynağı ile fabrika mukavemetini sağlamak ve lazer şasi ölçüm mastarlarını kullanmakla görevlidir.Eğitim içeriği; mikrometre şasi diyagramları, indüksiyonlu ısıtma, göçük çektirme (spotter), alüminyum gövde çekiçleme ve plazma kesim adımlarını kapsar.
 - Modül Başlıkları: Kaporta Atölyelerinde İSG, Şasi Çektirme Emniyeti ve Yangın | Lazerli Şasi Doğrultma Tezgahı ve Gövde Geometrisi | Direnç Punta Kaynağı, MAG Kaynağı ve Panel Değişimi | Sac ve Alüminyum Göçük Düzeltme, Sınav ve Belgelendirme
 
 ## Otomotiv Elektromekaniği ve Araç Elektrik Sistemleri Kursu
 - URL: https://kurs.tc/kurslar/otomotiv-elektromekanigi-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Binek, hafif ticari ve ağır vasıta araçların elektrik, elektronik, aydınlatma, konfor ve motor yönetim sistemlerinde bakım-onarım yapan teknisyenlerin mesleki yeterliliğini belgeler.
 - Modül Başlıkları: Araç Elektrik Devreleri ve Ölçüm Teknikleri | Marş, Şarj (Alternatör) ve Aydınlatma Sistemleri | Motor Yönetim (ECU), Sensörler ve Diyagnostik | Atölye İSG, Lift Güvenliği ve Yangın Önleme
 
 ## Paratoner ve Yıldırımdan Korunma Sistemleri Eğitimi
 - URL: https://kurs.tc/kurslar/paratoner-ve-yildirimdan-korunma-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Paratoner ve yıldırımdan korunma sistemleri uzmanlığı; fabrikalar, gökdelenler, hastaneler ve patlayıcı madde depolarının yıldırım deşarjının yüz binlerce voltluk ve amperlik yıkıcı etkilerine karşı korunmasını sağlayan kritik bir elektrik uzmanlığıdır. Binaların Yangından Korunması Hakkında Yönetmelik ve TS EN 62305 standardı gereğince sistemlerin yılda en az bir kez sertifikalı uzmanlarca ölçülmesi yasal zorunluluktur.Uzmanlar; çatı uçlarında paratoner direği dikerken yüksekte çalışma kurallarını uygulamak, bakır/alüminyum iniş iletkenlerinin bina demir donatısına temasını ve korozyonunu incelemekle görevlidir.Eğitim içeriği; Erken Akış Uyarımlı (ESE) aktif paratonerler, Faraday kafesi yakalama uçları, Tip 1/Tip 2 parafudr montajı ve topraklama megeri ile 10 Ohm altı direnç ölçüm protokollerini kapsar.
 - Modül Başlıkları: Yıldırım Dinamikleri, İSG ve TS EN 62305 Standartları | Dış Yıldırımlık: Aktif Paratoner ve Faraday Kafesi | İç Yıldırımlık: Alçak Gerilim Parafudrları (Surge Protection) | Topraklama Direnci Ölçümü, Raporlama ve Belgelendirme
 
 ## ATEX ve Ex-Proof Patlayıcı Ortamlarda Çalışma Eğitimi
 - URL: https://kurs.tc/kurslar/patlayici-ortamlarda-atex-ve-exproof-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: ATEX / Ex-proof yetkili personeli; yanıcı gaz, buhar veya tozların havayla patlayıcı karışım oluşturduğu ortamlarda kıvılcım çıkarmayan ex-proof elektrik ve mekanik ekipmanları kullanan, patlama önleme protokollerini yöneten uzmandır.
 - Modül Başlıkları: ATEX Direktifleri, Patlamadan Korunma Dokümanı (PKD) Prensipleri | Gaz ve Toz Patlama Tehlike Bölgeleri (Zone 0, 1, 2 / Zone 20, 21, 22) | Ex-Proof Ekipman Tipleri, Koruma Yöntemleri ve Etiket Okuma | Statik Elektrik Topraklaması, Bakım ve Belgelendirme
 
 ## Şantiye Personel ve Yük Asansörü (Alimak) Eğitimi
 - URL: https://kurs.tc/kurslar/personel-ve-yuk-asansoru-alimak-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Şantiye personel ve yük asansörü operatörlüğü; yüksek katlı bina şantiyelerinde dış cephe kulesine bağlı kremayer dişli raylar üzerinde hareket eden kabinlerle binlerce işçiyi ve tonlarca inşaat malzemesini katlara taşıyan kilit bir şantiye pozisyonudur. Düşme ve mekanik kopma tehlikesi nedeniyle 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi mecburi tutulmuştur.Operatör; her sabah vardiya öncesinde mekanik paraşüt fren sistemini (drop test / paraşüt fren denemesi), aşırı yük sensörlerini, kat kapıları emniyet limit siviçlerini ve kabin tavanı acil çıkış kapağını test etmek zorundadır.Eğitim programı; kremayer dişli yağlaması, mast ankraj bağlantılarının gözle kontrolü, aşırı rüzgâr protokolleri, kabin içi yük istiflemesi ve elektrik kesintisinde manuel kat tahliye manevralarını kapsar.
 - Modül Başlıkları: Cephe Asansörü İSG Mevzuatı, Standartlar ve Operatör Sorumluluğu | Mekanik ve Elektriksel Aksam: Kremayer Dişli ve Fren Sistemleri | Kabin İçi Yükleme, Aşırı Yük Sensörü ve Kat Kapıları Emniyeti | Acil Durum Kurtarma, Manuel İndirme, Sınav ve Belge
 
 ## Petrokimya ve Rafineri Proses Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/petrokimya-ve-rafineri-proses-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Petrokimya ve rafineri proses operatörlüğü; ham petrolün damıtılarak benzin, dizel, jet yakıtı ve petrokimyasal hammaddelere ayrıştırıldığı rafineri ünitelerinde distilasyon kolonlarını, reaktörleri, fırınları ve pompa istasyonlarını kontrol odasından (DCS) ve sahada yöneten kritik bir meslektir. Yüksek basınç, yüksek sıcaklık ve patlayıcı hidrokarbon gazları nedeniyle 6331 sayılı İSG Kanunu ve SEVESO Büyük Endüstriyel Kazaların Önlenmesi Direktifi uyarınca operatörlerin sertifikalandırılması yasal zorunluluktur.Operatörler; kolon basınç ve sıcaklık dengesini sağlamak, flanş kaçaklarını hidrokarbon dedektörleriyle denetlemek, acil durumlarda meşale (flare) sistemine gaz yönlendirmek ve sıcak çalışma izinlerini denetlemekle yükümlüdür.Müfredat; P&ID proses akış şemaları, ısı değiştiriciler (eşanjörler), santrifüj pompalar, fırın brülör alev emniyeti ve LOTO tecrit protokollerini içerir.
 - Modül Başlıkları: Rafineri Tesislerinde İSG, SEVESO Direktifi ve Proses Güvenliği | Distilasyon Kuleleri, Reaktörler ve Fırın Operasyonları | Pompa İstasyonları, Kompresörler ve Boru Köprüleri | DCS Kontrol, Acil Duruş (ESD), Flare ve Belgelendirme
 
 ## Plastik Enjeksiyon ve Ekstrüzyon Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/plastik-enjeksiyon-ve-ekstruzyon-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Plastik enjeksiyon ve ekstrüzyon operatörlüğü; polimer hammaddelerin (PP, PE, ABS, PA, PVC) eritilerek yüksek basınç altında kalıplara enjekte edilmesi veya ekstrüzyon kafasından profil/boru/film olarak çekilmesini sağlayan seri imalat mesleğidir. Yüksek tonajlı mengene kapanma sıkışması, 250-300°C eriyik plastik yanıkları ve zehirli gaz çıkışı tehlikeleri sebebiyle 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi zorunludur.Operatörler; vida-kovan sıcaklık bölgelerini, enjeksiyon basıncını, tutma basıncını ve kalıp soğutma çevrim sürelerini ayarlar. Mengene güvenlik kapısı sınır şalterleri ve hidrolik valf kilitlerini vardiya öncesi denetler.Eğitim içeriği; hammadde nem alma fırınları, sıcak yolluk panoları, kalıp bağlama pabuçları, robotik parça alma kolları ve çapak-çöküntü parça kalite kontrolünü kapsar.
 - Modül Başlıkları: Plastik Tesislerinde İSG, Mengene Emniyeti ve Termal Yanıklar | Polimer Hammaddeler, Kurutma ve Dozajlama Sistemleri | Enjeksiyon Makinesi Parametreleri ve Çevrim Süreci | Ekstrüzyon Hatları, Kalite Kontrol, Sınav ve Belgelendirme
 
 ## PLC ve Endüstriyel Otomasyon Sistemleri Eğitimi
 - URL: https://kurs.tc/kurslar/plc-ve-endustriyel-otomasyon-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: PLC ve endüstriyel otomasyon teknisyenliği; otomotiv, gıda, ambalaj ve ağır kimya fabrikalarında robotik montaj bantlarını, konveyör hatlarını ve proses makinelerini programlanabilir mantıksal denetleyiciler (PLC) ile yöneten çağın en kritik sanayi mesleğidir.Otomatik makinelerin beklenmeyen hareketleri, yüksek basınçlı pnömatik ve hidrolik pistonların çarpma riskleri ve elektrik panolarındaki arızalara müdahale edildiğinden 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi zorunludur.Kursiyerler; Ladder diyagramı yazımı, analog sinyal işleme, acil durdurma (Safety PLC) entegrasyonu, HMI operatör panelleri tasarımı ve SCADA üzerinden uzaktan proses izleme yetkinliklerini uygulamalı olarak kazanır.
 - Modül Başlıkları: Otomasyon Hatlarında İSG, Makine Emniyeti ve Safety PLC | PLC Donanımı, Giriş-Çıkış Modülleri ve Sensör Bağlantıları | TIA Portal Programlama: Ladder, Fonksiyon Blokları ve Sürücüler | HMI Panel, SCADA, Arıza Arama ve Belgelendirme
 
 ## Prefabrik Beton Elemanları Montaj Elemanı Eğitimi
 - URL: https://kurs.tc/kurslar/prefabrik-beton-elemanlari-montaji-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Prefabrik beton elemanları montörlüğü; fabrikalarda ön üretimi yapılmış tonlarca ağırlıktaki betonarme kolon, ön germeli çatı kirişi, oluk, aşık ve cephe panellerinin şantiyede vinçlerle kaldırılıp milimetrik şakülle birbirine kenetlenmesini sağlayan ileri düzey yapı uzmanlığıdır. Ağır kütle devrilme ve yüksekten düşme riski taşıdığından 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi şarttır.Montaj elemanları; kolon soket temel derinliğini, harç dolgularını, çelik payanda (push-pull prop) desteklerini ve montaj aşamasında rüzgâr kuvvetiyle elemanların devrilmesini engelleyen geçici stabilite önlemlerini eksiksiz uygulamakla yükümlüdür.Programda; kaldırma kancaları, mapa ve sapan kapasiteleri, kolon şakülü alma, kiriş mafsal kaynakları, neopren mesnet pabuçları ve yüksekte sepetli platformdan montaj prosedürleri detaylıca işlenir.
 - Modül Başlıkları: Prefabrik Montaj İSG Mevzuatı, Ağır Kaldırma ve Kişisel Güvenlik | Sapanlama, Kaldırma Ekipmanları ve Vinç Koordinasyonu | Soket Temel, Kolon Dikimi, Şakül ve Geçici Payandalar | Çatı Kirişleri, Aşık Montajı, Kaynaklı Birleşim ve Belge
 
 ## PVC ve Metal Doğrama İmalat ve Montaj Kursu
 - URL: https://kurs.tc/kurslar/pvc-ve-metal-dograma-imalat-montaj.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: PVC ve Metal Doğrama İmalat ve Montaj Elemanı; PVC, alüminyum ve çelik profilleri kesim ve köşe kaynak makinelerinde işleyen, aksesuar/cam montajını yapan ve şantiyede yüksekte çalışma kurallarına uyarak takan teknik personeldir.
 - Modül Başlıkları: Profil Kesim, CNC İşleme ve Köşe Kaynak Makineleri | Alüminyum ve Metal Doğrama İşlemleri | Cam Taşıma ve Şantiye Montaj Güvenliği | Atölye Düzeni, Gürültü Koruması ve Belgelendirme
 
 ## Rüzgar Türbini Bakım ve Montaj Teknisyeni Eğitimi
 - URL: https://kurs.tc/kurslar/ruzgar-turbini-bakim-ve-montaj-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Rüzgar türbini bakım ve montaj teknisyenliği; rüzgar enerji santrallerinde (RES) devasa kulelerin tepesinde yer alan nacelle ünitesi, kanatlar, dişli kutusu (gearbox) ve jeneratörlerin periyodik kontrolünü, yüksekte montajını ve arıza onarımını yürüten yüksek nitelikli bir enerji mesleğidir. Aşırı irtifa ve yüksek gerilim tehlikeleri nedeniyle 6331 sayılı İSG Kanunu uyarınca özel eğitim belgesi şarttır.Teknisyenler; kule içi merdiven tırmanışlarında dikey yaşam hatlarını kullanmak, kanat içi kapalı alan denetimlerinde gaz ölçümü yapmak ve rüzgar hızı limitlerini aşan hava muhalefetlerinde kule tepesinden tahliye (evacuation) iniş cihazlarını kurmakla yükümlüdür.Eğitim programı; GWO temel güvenlik ilkeleri, torklama-gerdirme hidrolik anahtarları, yaw/pitch dişli mekanizmaları, trafo hücre izolasyonu (LOTO) ve kule tepesinden yaralı indirme simülasyonlarını içerir.
 - Modül Başlıkları: RES Sahalarında İSG, GWO Standartları ve İrtifa Güvenliği | Kule Mekaniği, Flanş Cıvataları ve Hidrolik Torklama | Dişli Kutusu (Gearbox), Jeneratör ve Trafo Bakımı | Kanat Muayenesi, Acil Kurtarma, Sınav ve Belgelendirme
 
 ## Sıhhi Tesisat ve Kalorifer Tesisatçılığı Eğitimi
 - URL: https://kurs.tc/kurslar/sihhi-tesisat-ve-isitma-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Sıhhi tesisatçı; konut ve şantiyelerde temiz ve atık su boru hatlarını döşeyen, armatür ve vitrifiye montajını gerçekleştiren, basınç testleri ile sızdırmazlığı denetleyen meslek ustasıdır.
 - Modül Başlıkları: Tesisatta İSG, Şantiye Güvenliği ve Temel Tesisat İlkeleri | Borulama Malzemeleri, Birleştirme ve Montaj Teknikleri | Kalorifer, Isıtma Sistemleri, Radyatör ve Kazan Bağlantıları | Basınç Testleri, Yalıtım, Devreye Alma ve Belgelendirme
 
 ## Sınai ve Tıbbi Gazlar Üretim, Dolum ve Depolama Kursu
 - URL: https://kurs.tc/kurslar/sinai-ve-tibbi-gazlar-uretim-dolum-depolama.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Basınçlı gaz tüpü dolum rampaları, hava ayrıştırma üniteleri, kriyojenik sıvı tankları ve tüp stok sahalarında çalışan operatörlerin yasal eğitim zorunluluğunu karşılar.
 - Modül Başlıkları: Gazların Kimyasal Özellikleri ve Renk Kodları | Yüksek Basınçlı Tüp Dolumu ve Manifold Güvenliği | Kriyojenik Sıvı Gaz Tankları ve Soğuk Yanık Koruması | Tüp Depolama, Sabitleme ve Acil Müdahale
 
 ## Sondörlük ve Sondaj İşçiliği Kursu
 - URL: https://kurs.tc/kurslar/sondorluk-ve-sondaj-isciligi-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Sondör ve Sondaj İşçisi; döner veya darbeli sondaj makinesini kuran, tij/muhafaza borusu ekleme-sökme işlemlerini yapan, çamur sirkülasyonu ve numune (karot) alımını yüksek basınç ve dönen aksam risklerine karşı güvenle yürüten saha personelidir.
 - Modül Başlıkları: Sondaj Kulesi Kurulumu ve Saha Hazırlığı | Su, Jeoteknik ve Maden Sondaj Teknikleri | Dönen Aksam, Yüksek Basınç ve Hidrolik İSG | Acil Durumlar, Kuyu Güvenliği ve Belgelendirme
 
 ## Tahıl Siloları ve Değirmen Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/tahil-silolari-ve-degirmen-operatorlugu.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Tahıl siloları ve değirmen operatörlüğü; buğday, mısır, arpa gibi hububatların devasa dikey çelik/beton silolarda depolanmasını, havalandırılmasını, kova elevatörleri ve konveyörlerle un/yem değirmenlerine sevkini sağlayan stratejik bir gıda sanayi mesleğidir. Tahıl tozu patlamaları (toz patlaması - ATEX) ve siloda tahıl göçüğü altında boğulma tehlikeleri nedeniyle 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi zorunludur.Operatörler; silolarda nem ve sıcaklık fermantasyonunu kablolu ısı problarıyla izler, elevatör kafa ve ayaklarında kayma/ısınma sensörlerini denetler ve silo içine girişlerde yaşam hatlı paraşüt tipi kemer kuşanır.Eğitimde; patlama kapakları, mıknatıslar, süpürme helezonları, fumigasyon (zehirli gazla ilaçlama) güvenlik önlemleri ve değirmen valsleri emniyeti kazandırılır.
 - Modül Başlıkları: Tahıl Tesislerinde İSG, Toz Patlaması (ATEX) ve Statik Elektrik | Silo İçi Kapalı Alan Güvenliği ve Tahıl Yutulması (Engulfment) | Mekanik Taşıyıcılar: Kova Elevatörleri, Helezonlar ve Redler | Silo Havalandırması, Fumigasyon, Bakım ve Belgelendirme
 
 ## Tahribatsız Muayene (NDT) Yöntemleri Eğitimi
 - URL: https://kurs.tc/kurslar/tahribatsiz-muayene-ndt-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Tahribatsız muayene (NDT) teknisyenliği; petrol boru hatları, basınçlı buhar kazanları, köprüler, uçak parçaları ve rüzgar kulelerindeki kaynaklı dikişlerin ve metal dökümlerin malzemeye zarar vermeden iç ve yüzey hatalarını tespit eden yüksek hassasiyetli bir kalite kontrol mesleğidir. Hatalı imalatın yaratacağı patlama ve çökme facialarını önlediğinden 6331 sayılı İSG Kanunu ve EN ISO 9712 standartları uyarınca sertifikalandırılması zorunludur.Teknisyenler; mikroskobik çatlakları, cüruf kalıntılarını, nüfuziyetsizliği ve gözenekleri tespit etmek için özel kimyasal spreyler, elektromanyetik boyunduruklar (yoke) ve optik ölçüm mastarlarını kullanır.Eğitim programı; Gözle Muayene (VT), Sıvı Penetrant Testi (PT), Manyetik Parçacık Testi (MT) prensipleri, lüksmetre ışık şiddeti, UV ışık florışıma ve hata kabul/ret raporlama kriterlerini kapsar.
 - Modül Başlıkları: NDT Süreçlerinde İSG, Kalite Standartları ve EN ISO 9712 | Gözle Muayene (VT - Visual Testing) ve Kaynak Kumpasları | Sıvı Penetrant Muayenesi (PT - Penetrant Testing) | Manyetik Parçacık Muayenesi (MT), Raporlama ve Belge
 
 ## Talaşlı İmalat, Torna ve Freze Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/talasli-imalat-torna-freze-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Torna ve freze operatörü; metallerden talaş kaldırarak silindirik ve prizmatik makine parçalarını mikron düzeyinde hassasiyetle üreten, kesici takım ve ölçüm aletlerini kullanan kalifiye talaşlı imalat ustasıdır.
 - Modül Başlıkları: Talaşlı İmalatta İSG, Dönel Parça Emniyeti ve KKD Standartları | Teknik Resim Okuma, Geometrik Toleranslar ve Hassas Ölçüm | Üniversal Torna Tezgahında Parça İşleme Tatbikatı | Üniversal Freze Tezgahında İşleme, Divizör ve Belgelendirme
 
 ## Tanker ve Vagon Dolum-Tahliye Operatörlüğü Kursu
 - URL: https://kurs.tc/kurslar/tanker-vagon-dolum-ve-tahliyeci-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Dolum adaları, üstten/alttan dolum kolları, buhar geri dönüş hatları ve statik topraklama sistemlerinde görev alan dolum-tahliye operatörlerinin resmi belgelendirmesini kapsar.
 - Modül Başlıkları: Dolum Öncesi Kontroller ve Statik Topraklama | Üstten/Alttan Dolum Kolları ve Vana Operasyonu | Basınç, Sıcaklık, Numune Alma ve KKD | Sızıntı Müdahalesi ve Yangın Güvenliği
 
 ## Yem, Tohum, Gübre ve Kuru Gıda Dolum-Paketleme Tesisi Kursu
 - URL: https://kurs.tc/kurslar/tarimsal-gida-yem-tohum-dolum-paketleme.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Kırma-karıştırma, eleme, tohum ilaçlama, big-bag/çuval dolum, ağzı dikme ve paletleme hatlarında görev yapan üretim ve paketleme operatörlerinin yasal belgelendirmesini kapsar.
 - Modül Başlıkları: Kuru Dökme Hammadde, Toz Patlaması (ATEX) ve Silolar | Tohum İlaçlama, Gübre ve Bitki Koruma Paketleme | Otomatik Tartım, Çuvallama ve Dikim/Yapıştırma | Paletleme, Streçleme ve Depo İSG
 
 ## Tavan Vinci ve Köprülü Vinç Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/tavan-vinci-operatorlugu-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Tavan vinci operatörü; ray üzerinde hareket eden köprülü tavan vinçlerini kabin veya uzaktan kumanda ile yöneterek ağır ve tehlikeli yüklerin güvenli şekilde kaldırılmasını, taşınmasını ve istiflenmesini sağlayan yetkili operatördür.
 - Modül Başlıkları: Kaldırma Araçlarında İSG, Yasal Mevzuat ve Operatör Sorumlulukları | Halat, Kanca, Sapan ve Yük Askılama Donanımları | Köprülü Vinç Kumandası, Yürütme ve Hassas İndirme Tatbikatı | Periyodik Bakım, Acil Durumlar ve Belgelendirme Sınavı
 
 ## Tehlikeli Kimyasallarla Güvenli Çalışma Eğitimi
 - URL: https://kurs.tc/kurslar/tehlikeli-kimyasallarla-guvenli-calisma-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Tehlikeli kimyasallar sorumlusu; fabrikalarda zararlı kimyasalları teslim alan, etiketleyen, uyumluluk matrisine göre depolayan, çalışanların KKD kullanımını denetleyen ve sızıntı/döküntüye müdahale eden yetkili meslek elemanıdır.
 - Modül Başlıkları: Kimyasal Maddelerle Çalışmalarda İSG Yönetmeliği ve GHS Piktogramları | Güvenlik Bilgi Formu (GBF / SDS) Okuma ve Maruziyet Limitleri | Uyumsuz Kimyasalların Depolanması ve İkincil Muhafaza Havuzları | Kimyasal Döküntü Kiti (Spill Kit) ile Müdahale, Göz Duşları ve Sınav
 
 ## Termik Santral Baca Gazı Kükürt Arıtma (BGKA) Bakım ve İşletme Kursu
 - URL: https://kurs.tc/kurslar/termik-santral-bgka-bakim-ve-isletmeciligi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Santral baca gazı arıtma ünitelerinde SO2 tutma, alçıtaşı susuzlaştırma, sirkülasyon pompaları ve gaz kanalları bakım-işletmesini yürüten teknisyen ve operatörlerin yasal eğitim belgesidir.
 - Modül Başlıkları: BGKA / FGD Prosesi ve Kireçtaşı Hazırlama | Absorber Kulesi, Baca Gazı Kanalları ve Damperler | Elektrofiltre (ESP), Alçıtaşı Susuzlaştırma ve Kül | Kapalı Alan, Yüksekte Çalışma ve Gaz Ölçümü
 
 ## Topraklama ve Elektriksel Ölçüm Yetki Eğitimi
 - URL: https://kurs.tc/kurslar/topraklama-ve-olcum-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Topraklama ve ölçüm uzmanı; elektrik tesislerinde meger ve çok fonksiyonlu test cihazları ile topraklama yayılma direncini, yalıtım direncini ve paratoner sürekliliğini ölçüp bakanlık geçerli resmi rapor düzenleyen yetkili tekniktir.
 - Modül Başlıkları: Topraklama Mevzuatı, İSG Standartları ve Temel Elektriksel Riskler | Topraklama Sistemleri (TN, TT, IT) ve Elektrot Çeşitleri | Meger ile Ölçüm Yöntemleri ve Kaçak Akım Rölesi Testleri | Paratoner Ölçümü, Raporlama Standartları ve Yetki Belgesi
 
 ## Tozaltı Kaynakçılığı (SAW) Operatörlüğü Eğitimi
 - URL: https://kurs.tc/kurslar/tozalti-kaynakciligi-saw-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Tozaltı kaynakçılığı (Submerged Arc Welding - SAW); kalın etli çelik levhaların, büyük çaplı boru hatlarının, gemi bloklarının ve rüzgâr kulesi flanşlarının yüksek akım (1000 Amper'e kadar) altında granül flaks tozu örtüsü altında otomatik kaynaklandığı ağır sanayi yöntemidir. 6331 sayılı İSG Kanunu ve EN ISO 9606 standartları uyarınca belgelendirilmesi zorunludur.Ark ışığı flaks tabakasının altında gizli kaldığı için parlamaz; ancak operatör yüksek ısı, erimiş cüruf sıçraması, flaks tozu soluma tehlikesi ve mekanik şaryo ray sıkışmalarına karşı özel İSG tedbirlerini uygulamak zorundadır.Eğitimde; tozaltı kaynak traktörü ayarları, tel besleme hızı, voltaj-amper senkronizasyonu, tandem çok telli kaynak sistemleri ve ultrasonik/röntgen kaynak dikiş kalite kontrolleri detaylıca öğretilir.
 - Modül Başlıkları: Tozaltı Kaynak İSG Kuralları, Flaks Tozu ve Termal Riskler | Tozaltı Kaynak Ekipmanları, Traktör ve Tel Besleme Mekaniği | Tandem Kaynak, Kalın Sac Kaynak Ağızları ve Metalurji | Tahribatsız Muayene, Cüruf Alma, Sınav ve Belgelendirme
 
 ## Trafo Bakım ve Trafo Merkezi İşletme Teknisyeni Eğitimi
 - URL: https://kurs.tc/kurslar/trafo-bakim-ve-trafo-merkezi-isletme.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Trafo bakım ve trafo merkezi işletme teknisyenliği; sanayi organize sanayi bölgeleri, fabrikalar ve enerji nakil şebekelerinde yüksek gerilimli güç trafolarının işletilmesi, kademe ayarları, dielektrik yağ analizleri ve anahtarlama manevralarını yöneten yüksek hayati riskli bir uzmanlıktır. 6331 sayılı İSG Kanunu ve Kuvvetli Akım Tesisleri Yönetmeliği uyarınca sertifikasız personele merkez anahtarı teslim edilmesi yasaktır.Teknisyenler; manevra öncesi tek hat şemasını incelemek, manevra çubuğu (ıstanka) ve 36 kV dielektrik eldiven/çizme kullanmak, Buchholz rölesi ve hermetik koruma sinyallerini yorumlamak zorundadır.Program; trafo sargı direnci, izolasyon direnci, oran testi, SF6 gazlı kesici bakımı, ark parlaması koruyucu kıyafetleri ve acil yük atma protokollerini kapsar.
 - Modül Başlıkları: Trafo Merkezlerinde İSG, Kuvvetli Akım ve Ark Parlaması (Arc Flash) | Güç Trafosu Aksamı, Koruma Röleleri ve Kademe Değiştiriciler | Trafo Testleri: Yağ Delinme, Sargı Direnci ve İzolasyon | SF6 Gazlı Kesiciler, Ayırıcı Manevrası ve Belgelendirme
 
 ## Tünel ve Yeraltı Yapı İşleri Eğitimi
 - URL: https://kurs.tc/kurslar/tunel-ve-yeralti-isleri-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Tünel ve yeraltı yapı işleri; karayolu, demiryolu, metro ve hidroelektrik santral derivasyon tünellerinin açılmasında yeraltının jeolojik baskıları altında yürütülen en yüksek riskli inşaat faaliyetidir. 6331 sayılı İSG Kanunu ve Yeraltı İşlerinde Sağlık ve Güvenlik Şartları mevzuatı gereğince yeraltında çalışan personelin özel mesleki eğitim alması zorunludur.Yeraltında çalışan personel; metan, karbonmonoksit, kükürtlü hidrojen ve oksijen oranlarını gösteren taşınabilir çoklu gaz dedektörlerini kullanmak, havalandırma tüplerinin cebri hava debisini takip etmek ve ani su patlamaları ile ayna göçüklerine karşı tahkimat standartlarını eksiksiz uygulamak zorundadır.Eğitim kapsamında; Yeni Avusturya Tünel Açma Yöntemi (NATM), Tünel Açma Makinesi (TBM/Köstebek) mekaniği, kaya bulonları, çelik hasır montajı, ıslak püskürtme beton (shotcrete) uygulamaları ve yer altı sığınma odası (refuge chamber) protokolleri detaylıca işlenir.
 - Modül Başlıkları: Tünel İSG Mevzuatı, Yeraltı Riskleri ve Kişisel Koruyucu Donanımlar | Kazı Yöntemleri: NATM, Ayna Güvenliği ve TBM Mekaniği | Tahkimat Sistemleri: Püskürtme Beton, Kaya Bulonu ve Çelik İksa | Yeraltı Acil Durum, Yangın, Kaçış Odaları ve Belgelendirme
 
 ## VRF / VRV ve Havalandırma Sistemleri Teknisyeni Eğitimi
 - URL: https://kurs.tc/kurslar/vrv-vrf-ve-havalandirma-iklimlendirme-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: VRV/VRF ve havalandırma iklimlendirme teknisyenliği; büyük binalar, oteller, hastaneler ve iş merkezlerinde tek bir dış ünite grubuna onlarca iç ünitenin bağlandığı değişken debili soğutma sistemleri (VRF/VRV) ile taze hava santrallerini (AHU) projelendiren, kuran ve devreye alan yüksek teknolojili bir meslektir.Yüksekte asma tavan içi çalışma, oksijen-asetilen şaloması ile bakır boru kaynağı (lehimleme) ve basınçlı gaz tüpleri tehlikeleri sebebiyle 6331 sayılı İSG Kanunu kapsamında belgelendirilmesi mecburidir.Teknisyenler; bakır boru çaplandırması, refnet (ortaklayıcı) montajı, oksijensiz azot korumalı gümüş lehimleme, hava debisi (CFM) ölçümleri ve yangın damperlerinin otomasyona bağlanmasını yürütür.
 - Modül Başlıkları: İklimlendirme Montajında İSG, Sıcak Çalışma ve Şaft Güvenliği | VRF Bakır Borulama, Refnet Ayrımı ve Azot Korumalı Kaynak | Klima Santrali (AHU), Galvaniz Kanal ve Yangın Damperleri | Basınçlandırma, Vakum, Devreye Alma ve Belgelendirme
 
 ## Yalıtım ve Su/Isı İzolasyonu Uygulayıcısı Eğitimi
 - URL: https://kurs.tc/kurslar/yalitim-ve-izolasyon-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Yalıtım uygulayıcısı; binaların temel, perde duvar, çatı ve cephelerinde su sızdırmazlığını sağlayan bitümlü membranları, sürme yalıtımları ve enerji tasarrufu sağlayan ısı yalıtım levhalarını döşeyen kalifiye ustadır.
 - Modül Başlıkları: Yalıtım İşlerinde İSG, Açık Alev ve Kimyasal Tehlikeler | Temel, Perde ve Islak Hacim Su Yalıtımı Uygulamaları | Dış Cephe Mantolama ve Çatı Teras Isı Yalıtımı | Ses/Yangın Yalıtımı, Termal Kamera Kontrolü ve Belgelendirme
 
 ## Yangın Güvenliği ve Yangınla Mücadele Eğitimi
 - URL: https://kurs.tc/kurslar/yangin-egitimi-ve-yangin-egitici-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Yangın güvenliği sorumlusu; işyerlerinde yangın risklerini tespit eden, yangın söndürme ve algılama ekipmanlarının periyodik kontrollerini yürüten, yangın anında personeli emniyetle tahliye edip ilk müdahaleyi yöneten acil durum uzmanıdır.
 - Modül Başlıkları: Yanma Kimyası, Yangın Sınıfları (A, B, C, D, F) ve Yasal Mevzuat | Taşınabilir Yangın Söndürme Cihazları (KKT, CO2, Köpük) Kullanımı | Yangın Hortum Dolapları, Hidrant Hatları ve Sprinkler Sistemleri | Acil Durum Ekipleri Teşkili, Duman Tahliyesi ve Yangın Tatbikatı
 
 ## Yangın Sprinkler ve Pompa Tesisatı Teknisyeni Eğitimi
 - URL: https://kurs.tc/kurslar/yangin-sprinkler-ve-pompa-istasyonu-tesisati.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Yangın sprinkler ve pompa istasyonu tesisatçılığı; sanayi tesisleri, lojistik depoları, otoparklar ve yüksek binalarda olası yangınları otomatik olarak su sisi veya jeti ile söndüren boru hatlarını, alarm vanalarını ve yüksek basınçlı yangın hidroforlarını kuran hayati bir güvenlik mesleğidir. Binaların Yangından Korunması Hakkında Yönetmelik ve NFPA standartları gereğince sistem montajının sertifikalı ustalarca yapılması zorunludur.Tesisatçılar; yiv açma makineleri ile boru birleştirme, sismik askılama, ıslak ve kuru borulu alarm vanası geciktirme hücreleri ve dizel/elektrikli yangın pompalarının haftalık otomatik test devrelerini uygular.Eğitimde; sprinkler K faktörleri, patlama sıcaklık tüpleri, test ve drenaj vanaları, akış anahtarları (flow switch) ve 16 bar hidrostatik test protokolleri işlenir.
 - Modül Başlıkları: Yangın Tesisatında İSG Mevzuatı, NFPA Standartları ve Boru Askıları | Yivli Boru Montajı, Kaplin Bağlantıları ve Sprinkler Başlıkları | Islak ve Kuru Alarm Vanaları, Akış Anahtarları ve İtfaiye Bağlantısı | Yangın Pompa Grubu, Hidrostatik Test, Bakım ve Belgelendirme
 
 ## Yapı Duvarcılığı ve Dekorasyon Kursu
 - URL: https://kurs.tc/kurslar/yapi-duvarciligi-siva-ve-dekorasyon.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Yapı Duvarcılığı ve Dekorasyon Elemanı; proje ölçülerine uygun olarak tuğla, briket, bims ve gazbeton duvar ören, lento/hatıl hazırlayan, alçıpan ve yüzey kaplama uygulamalarını şantiye iş güvenliği kurallarına göre yürüten yapı ustasıdır.
 - Modül Başlıkları: Duvar Örme Teknikleri (Tuğla, Bims, Gazbeton) | Yapı Dekorasyon, Alçıpan ve Yüzey Kaplama | Mobil İskele, Harç Karma ve Malzeme Taşıma | Toz Koruması, Ergonomi ve Belgelendirme
 
 ## Alçı, Gazbeton, Tuğla ve Kiremit Üretimi Operatörlüğü Kursu
 - URL: https://kurs.tc/kurslar/yapi-malzemeleri-alci-gazbeton-tugla-uretimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Alçı kalsinasyon fırınları, gazbeton otoklav basınçlı kapları, tuğla-kiremit ekstrüzyon presleri ve paketleme bantlarında görevli üretim operatörlerinin mesleki ve İSG yeterliliğini kapsar.
 - Modül Başlıkları: Hammadde Hazırlama, Kırma-Eleme ve Dozajlama | Şekillendirme, Tel Kesme ve Ekstrüzyon Hatları | Otoklavlar, Tünel Fırınlar ve Kurutma Tünelleri | Paketleme, Paletleme ve Forklift Saha Güvenliği
 
 ## Yeraltı Maden İşçiliği ve Tahkimat Güvenliği Eğitimi
 - URL: https://kurs.tc/kurslar/yeralti-maden-isciligi-ve-tahkimat-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Yeraltı maden işçiliği ve tahkimat uzmanlığı; yerin yüzlerce metre altında kömür, linyit, krom, bakır ve altın cevherlerini çıkaran, ayna kazısını yapan ve tavan göçüklerini önlemek amacıyla çelik ve hidrolik tahkimatları kuran en yüksek riskli ağır sanayi mesleğidir. 6331 sayılı İSG Kanunu ve Maden İşyerlerinde İSG Yönetmeliği uyarınca yeraltına inecek her personelin sertifikalı olması zorunludur.Madenciler; grizu (CH4), karbonmonoksit (CO) ve oksijen seviyelerini takip etmek, ayna kavlaklarını düşürmek, tavan basıncına karşı kama ve çelik sarma yerleştirmek ve her an yanında Oksijenli Ferdi Kurtarıcı (OFK) maske taşımakla yükümlüdür.Eğitim programı; ocak havalandırma yönleri, grizu patlama limitleri (%5-%15 CH4), yürüyen tahkimat sistemleri, yeraltı sığınma odaları (refuge chamber) ve maden kurtarma (tahlisiye) tatbikatlarını kapsar.
 - Modül Başlıkları: Maden Mevzuatı, Yeraltı Gazları ve Kişisel Koruyucular | Yeraltı Tahkimat Sistemleri, Çelik Bağ ve Ahşap Domuzdamı | Ayna Kazısı, Kavlak Düşürme ve Yeraltı Nakliyesi | Maden Yangınları, Sığınma Odaları, Tahlisiye ve Belge
 
 ## Yüksek Gerilim (EKAT) Güvenli Çalışma Eğitimi
 - URL: https://kurs.tc/kurslar/yuksek-gerilim-ekat-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: EKAT yetkili elemanı; 1000V üzerindeki kuvvetli akım ve yüksek gerilim şalt tesislerinde enerjiyi kesme, topraklama, manevra talimatlarına göre hücreleri açıp kapatma yetkisine sahip teknik uzmandır.
 - Modül Başlıkları: Yüksek Gerilimde İSG Mevzuatı, EKAT Prensipleri ve Ark Tehlikesi | YG Manevra Teçhizatları, Trafo ve Hücre Sistemleri | Manevra Talimatı, Kilitleme (LOTO) ve Gerilimsizleştirme Adımları | Acil Durum Manevrası, Elektrik Yanıkları İlk Yardım ve Sertifikasyon
 
 ## Yüksekte Güvenli Çalışma Eğitimi ve Belgesi
 - URL: https://kurs.tc/kurslar/yuksekte-calisanlarin-egitimi.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
 - Yaygın Adları: Yüksekte Güvenli Çalışma Belgesi, MEB Müfredatlı Yüksekte Çalışma Sertifikası, İskele Kurulum & İskelede Çalışma Kartı, Sepetli Vinç ve Platformda Çalışma İzni, İple Erişim ve Düşme Durdurma Eğitimi, 6331 İSG Yüksekte Çalışabilir Yetki Belgesi
-- Kapsam & Ne İşe Yarar: 
+- Kapsam & Ne İşe Yarar: Meslek Elemanı: Yüksekte, güvenli bir şekilde çalışabilmesini sağlayacak teorik bilgi ve pratik becerileri edinerek, acil durumlarda kurtarma yöntemlerini bilen, KKD donanımlarını eksiksiz kullanan ve saha risklerini yönetebilen yetkin bireydir.
 - Modül Başlıkları: İş Sağlığı, Güvenliği ve Yasal Mevzuat 6331 sayılı İSG Kanunu ve çalışanların yasal sorumlulukları Yüksekte çalışma tanımı (1.8m kuralı) ve risk değerlendirmesi İş kazalarında hukuki süreçler, bildirimler ve SGK prosedürleri Toolbox Meeting (Günlük işe başlama ve güvenlik brifingi) Modül 02 Uygulama: 16 Saat Kişisel Koruyucu Donanımlar (KKD) ve Ankraj Sistemleri Paraşüt tipi tam korumalı emniyet kemerleri (EN 361) ve kuşanma Düşüş durdurucu şok emiciler (EN 355) ve düşme faktörü hesaplama Dikey ve yatay yaşam hatları kurulumu ve kullanımı (EN 353 / EN 795) Temel düğümler (Sekizli, Bulin, Yarım Kazık) ve istasyon noktaları Modül 03 Uygulama: 12 Saat Acil Durum Kurtarma ve Askıda Kalma Yönetimi Kurtarıcının öncelikli güvenliği prensibi Süspansiyon (askıda kalma) travması belirtileri ve acil müdahale teknikleri Otomatik kontrollü indirme cihazları ile kaçış ve tahliye Makaralı mekanik avantaj kaldırma ve indirme sistemleri Eğitici Kadrosu ve Uygulama Kulesi Standartları
 
