@@ -497,8 +497,8 @@ const WIZARD_DATA = {
       },
       {
         id: "ev-aletleri-servis",
-        label: "Elektrikli Ev Aletleri ve Büro Makineleri Teknik Servis",
-        courseName: "Elektrikli Ev Aletleri ve Büro Makineleri Teknik Servis Kursu",
+        label: "Elektrikli Ev Aletleri ve Büro Makineleri Bakım ve Onarım",
+        courseName: "Elektrikli Ev Aletleri ve Büro Makineleri Bakım ve Onarım Kursu",
         url: "kurslar/elektrikli-ev-aletleri-ve-buro-teknik-servis.html",
         hours: "40 Saat",
         law: "6331 SK. Madde 17 & Elektrik İç Tesisleri Yön.",

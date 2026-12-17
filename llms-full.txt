@@ -153,7 +153,7 @@ Kuruluş: 2009 | Yasal Dayanak: 6331 Sayılı İSG Kanunu Madde 17 | Belge Tür�
 - Kapsam & Ne İşe Yarar: Elektrik pano montörü; dağıtım, kompanzasyon ve kumanda panolarının mekanik montajını, bara ve kablo bağlantılarını projesine uygun olarak gerçekleştiren, elektriksel testleri ve devreye alma işlemlerini emniyetle yöneten meslek uzmanıdır.
 - Modül Başlıkları: Elektrikte İSG, Kuvvetli Akım ve 5 Altın Güvenlik Kuralı | Pano Mekanik Montajı, Karkas ve Proje Okuma | Bakır Bara İşleme ve Kablolama Teknikleri | Test, Ölçüm, Devreye Alma ve Belgelendirme
 
-## Elektrikli Ev Aletleri ve Büro Makineleri Teknik Servis Kursu
+## Elektrikli Ev Aletleri ve Büro Makineleri Bakım ve Onarım Kursu
 - URL: https://kurs.tc/kurslar/elektrikli-ev-aletleri-ve-buro-teknik-servis.html
 - Süre: 40 Saat Modüler (e-Devlet Barkodlu)
 - Kapsam & Ne İşe Yarar: Buzdolabı, çamaşır/bulaşık makinesi, fırın, elektrikli ev aletleri ile yazıcı, fotokopi ve ofis cihazlarının bakım-onarımını yapan teknik servis personelinin belgelendirilmesini sağlar.
