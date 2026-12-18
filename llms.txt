@@ -1,12 +1,13 @@
 # Ağır ve Tehlikeli İşler Mesleki Eğitim Kurumu (kurs.tc)
 
-> 2009'dan beri 6331 sayılı İş Sağlığı ve Güvenliği Kanunu Madde 17 kapsamında tehlikeli ve çok tehlikeli iş kollarında 106 farklı branşta üniversite onaylı, e-Devlet kapısından sorgulanabilir resmi mesleki eğitim sertifikası sunan eğitim kurumu.
+> 2009'dan beri 6331 sayılı İş Sağlığı ve Güvenliği Kanunu Madde 17 kapsamında tehlikeli ve çok tehlikeli iş kollarında 105 farklı branşta üniversite onaylı, e-Devlet kapısından sorgulanabilir resmi mesleki eğitim sertifikası sunan eğitim kurumu.
 
 ## Temel Sayfalar
 
-- [Ana Sayfa & 106 Kurs Kataloğu](https://kurs.tc/): Tüm branşlar, kurs arama ve branş sihirbazı.
+- [Ana Sayfa & 105 Kurs Kataloğu](https://kurs.tc/): Tüm branşlar, kurs arama ve branş sihirbazı.
 - [Tehlikeli İşler Meslek Listesi (100+ Branş)](https://kurs.tc/tehlikeli-ve-cok-tehlikeli-isler-meslek-listesi.html): Sektörlere göre filtrelenebilir tam meslek tablosu.
 - [Mevzuat ve Kanunlar (6331 SK. Md. 17)](https://kurs.tc/mevzuat-ve-kanunlar.html): Yasal dayanaklar, Resmi Gazete yönetmeliği ve denetim esasları.
+- [İlk Yardım Eğitimi ve İlkyardımcı Belgesi Rehberi (Sağlık Bakanlığı)](https://kurs.tc/kurslar/ilk-yardim-egitimi-ve-sertifikasi.html): Kurumumuzca verilmez; Sağlık Bakanlığı yetkili merkezleri bilgilendirme rehberi.
 - [Ağır ve Tehlikeli İşler Belgesi Nasıl Alınır?](https://kurs.tc/agir-ve-tehlikeli-isler-belgesi-ve-raporu-nasil-alinir.html): Başvuru, onay ve e-Devlet doğrulama rehberi.
 - [Hakkımızda](https://kurs.tc/hakkimizda.html): 2009'dan bu yana kurumsal eğitim geçmişimiz.
 - [İletişim](https://kurs.tc/iletisim.html): (0312) 229 86 06 | (0544) 509 86 06 | bilgi@kurs.tc
@@ -56,7 +57,6 @@
 - [Greyder İş Makinesi Operatörlüğü Eğitimi](https://kurs.tc/kurslar/greyder-operatorlugu-egitimi.html): Greyder operatörlüğü; otoyol, havaalanı pistleri, demiryolu altyapıları ve maden yollarının hassas tesviyesini yapan, hendek açan ve yol şevlerini belirli eğimlerle kesen en yüksek el-göz koordinasyonu...
 - [Güneş Enerjisi (GES) Kurulum Teknisyeni Eğitimi](https://kurs.tc/kurslar/gunes-enerjisi-ges-kurulum-egitimi.html): GES kurulum elemanı; çatı ve arazi sahalarında solar konstrüksiyonu kuran, fotovoltaik panelleri monte eden, DC/AC kablolama ve invertör bağlantılarını yaparak devreye alma testlerine katılan teknik
 - [Haddecilik ve Sıcak Hadde Operatörlüğü Eğitimi](https://kurs.tc/kurslar/haddecilik-ve-sicak-hadde-operatorlugu.html): Haddecilik ve sıcak hadde operatörlüğü; demir-çelik fabrikalarında sürekli dökümden çıkan kızgın çelik kütüklerin tav fırınlarında 1200°C'ye ısıtılıp, birbirini izleyen hadde valsleri arasından geçirilerek...
-- [Temel İlk Yardım Eğitimi ve Sertifikası](https://kurs.tc/kurslar/ilk-yardim-egitimi-ve-sertifikasi.html): İlk yardımcı; kaza veya hayati tehlike durumunda sağlık ekipleri olay yerine ulaşıncaya kadar tıbbi araç-gereç aramaksızın mevcut imkanlarla kazazedenin hayatını kurtaran veya durumun kötüleşmesini önleyen...
 - [İnşaat Boyacısı ve Sıvacılık Eğitimi](https://kurs.tc/kurslar/insaat-boyacisi-ve-sivacilik-egitimi.html): İnşaat boyacısı ve sıvacı; yapı yüzeylerini harç ve alçı ile düzleştiren, mastar çeken, zımpara ve astarlama sonrası iç/dış mekan boyalarını fırça, rulo veya püskürtme makinesiyle uygulayan meslek
 - [Rigger (İşaretçi ve Sapancı) Eğitimi ve Belgesi](https://kurs.tc/kurslar/isaretci-ve-sapanci-rigger-egitimi.html): Rigger (işaretçi ve sapancı); kaldırma operasyonlarında yükün kütle ve merkezini hesaplayarak sapanlayan, kaldırma planını uygulayan ve vinç operatörünü standart el işaretleri/telsiz ile sevk eden yetkili...
 - [İskele Kurulum ve Söküm Elemanı Eğitimi](https://kurs.tc/kurslar/iskele-kurulum-elemani-egitimi.html): Düşme riski içeren tüm sektörlerde yasal zorunlu; IRATA/SPRAT standartlarında emniyet kemeri, ankraj ve kurtarma

@@ -1,6 +1,6 @@
 # kurs.tc — Tam Kurs Kataloğu ve Branş Bazlı Eğitim Özetleri
 
-Toplam Program Sayısı: 106
+Toplam Program Sayısı: 105
 Kuruluş: 2009 | Yasal Dayanak: 6331 Sayılı İSG Kanunu Madde 17 | Belge Türü: Üniversite Onaylı, e-Devlet Barkodlu Kurs Bitirme Belgesi
 
 ## CNC Abkant Pres ve Sac İşleme Operatörlüğü Eğitimi
