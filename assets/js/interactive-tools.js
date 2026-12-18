@@ -157,10 +157,10 @@ function initPenaltyCalculator() {
 
   if (!slider) return;
 
-  // 2026 Mevzuat kişi başı idari para cezası oranları (6331 SK. Md 26/1-ç)
+  // 2026 Mevzuat çalışan başına idari para cezası (6331 SK. Md. 26/1-ğ; 26/5 gereği 26/3 artırımları uygulanmaz)
   const PENALTY_RATES = {
-    cok_tehlikeli: 24680,
-    tehlikeli: 18510
+    cok_tehlikeli: 8980,
+    tehlikeli: 8980
   };
 
   const COURSE_PRICE = 2500;
@@ -183,7 +183,7 @@ function initPenaltyCalculator() {
     const totalCost = paidCount * COURSE_PRICE;
 
     // Yasal Ceza Riski
-    const penaltyPerPerson = PENALTY_RATES[selectedRisk] || 24680;
+    const penaltyPerPerson = PENALTY_RATES[selectedRisk] || 8980;
     const totalPenalty = workerCount * penaltyPerPerson;
 
     // Net Tasarruf
