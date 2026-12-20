@@ -1,0 +1,37 @@
+name: Weekly Content Freshness Update
+
+on:
+  schedule:
+    # Her Pazartesi ve Perşembe sabah 06:00 UTC (09:00 TR) otomatik çalışır
+    - cron: '0 6 * * 1,4'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-freshness:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Update static dates, period labels, and sitemap
+        run: python .github/scripts/update_freshness.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "kurs-tc-automation"
+          git config user.email "automation@kurs.tc"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add -A
+            git commit -m "chore: weekly period and freshness update"
+            git push
+          else
+            echo "No changes to commit."
+          fi

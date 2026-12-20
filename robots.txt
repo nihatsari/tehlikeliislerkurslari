@@ -1,0 +1,43 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /scratch/
+Disallow: /kurslar/kurs-sablonu.html
+Disallow: /kurslar/*-v2*.html
+Disallow: /kurslar/_sablon.html
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://kurs.tc/sitemap.xml
+# LLMs Index: https://kurs.tc/llms.txt
