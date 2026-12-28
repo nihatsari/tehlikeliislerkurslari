@@ -1,16 +1,15 @@
-name: Weekly Content Freshness Update
+name: Catalog Maintenance
 
 on:
   schedule:
-    # Her Pazartesi ve Perşembe sabah 06:00 UTC (09:00 TR) otomatik çalışır
-    - cron: '0 6 * * 1,4'
+    - cron: '23 5 * * 2,5'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  update-freshness:
+  catalog-maintenance:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -21,16 +20,16 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Update static dates, period labels, and sitemap
-        run: python .github/scripts/update_freshness.py
+      - name: Run catalog maintenance
+        run: python .github/scripts/maintain_pages.py
 
       - name: Commit and push if changed
         run: |
-          git config user.name "kurs-tc-automation"
-          git config user.email "automation@kurs.tc"
+          git config user.name "catalog-updater"
+          git config user.email "noreply@kurs.tc"
           if [ -n "$(git status --porcelain)" ]; then
             git add -A
-            git commit -m "chore: weekly period and freshness update"
+            git commit -m "v2.4.2"
             git push
           else
             echo "No changes to commit."

@@ -1765,7 +1765,7 @@ img {
   flex-shrink: 0;
 }
 
-.quota-box, .scarcity-box {
+.quota-box, .capacity-box {
   background: #FEF2F2;
   border: 1.5px solid #FECACA;
   border-radius: var(--radius-sm);
@@ -1773,7 +1773,7 @@ img {
   margin-bottom: 1.15rem;
 }
 
-.quota-header, .scarcity-header {
+.quota-header, .capacity-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1783,7 +1783,7 @@ img {
   margin-bottom: 0.45rem;
 }
 
-.quota-dot, .scarcity-dot {
+.quota-dot, .live-indicator {
   width: 8px;
   height: 8px;
   background: #DC2626;
@@ -1799,7 +1799,7 @@ img {
   50% { opacity: 0.3; transform: scale(1.3); }
 }
 
-.quota-bar, .scarcity-bar {
+.quota-bar, .capacity-bar {
   width: 100%;
   height: 6px;
   background: #FEE2E2;
@@ -1807,7 +1807,7 @@ img {
   overflow: hidden;
 }
 
-.quota-fill, .scarcity-fill {
+.quota-fill, .capacity-fill {
   width: 80%;
   height: 100%;
   background: linear-gradient(90deg, #D97706, #DC2626);
@@ -1815,7 +1815,7 @@ img {
   transition: width 0.8s ease-in-out;
 }
 
-.quota-subnote, .scarcity-subnote {
+.quota-subnote, .capacity-subnote {
   font-size: 0.75rem;
   color: #475569;
   margin-top: 0.45rem;

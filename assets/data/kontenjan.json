@@ -6,6 +6,18 @@
       "quota": 3,
       "status": "open"
     },
+    "alci-siva-egitimi": {
+      "quota": 5,
+      "status": "open"
+    },
+    "seramik-karo-kaplamacisi-egitimi": {
+      "quota": 5,
+      "status": "open"
+    },
+    "tarim-makineleri-bakim-onarim-egitimi": {
+      "quota": 6,
+      "status": "open"
+    },
     "acik-ocak-maden-isletmeciligi-egitimi": {
       "quota": 8,
       "status": "open"

@@ -744,7 +744,7 @@ body .reg-card-subtitle {
 /* Kontenjan ve Mesai Kutuları */
 /* Kontenjan ve Mesai Kutuları */
 body .quota-box,
-body .scarcity-box {
+body .capacity-box {
   background: #FFFFFF !important;
   border: 1.5px solid #CBD5E1 !important;
   border-left: 4px solid var(--amber-primary) !important;
@@ -754,7 +754,7 @@ body .scarcity-box {
 }
 
 body .quota-header,
-body .scarcity-header {
+body .capacity-header {
   color: #0F172A !important;
   font-weight: 800 !important;
   font-size: 0.875rem !important; /* 14px */
@@ -782,7 +782,7 @@ body .kalan-kontenjan-val {
 }
 
 body .quota-bar,
-body .scarcity-bar {
+body .capacity-bar {
   background: #E2E8F0 !important;
   height: 8px !important;
   border-radius: 999px !important;
@@ -791,7 +791,7 @@ body .scarcity-bar {
 }
 
 body .quota-fill,
-body .scarcity-fill {
+body .capacity-fill {
   background: var(--amber-primary) !important;
   border-radius: 999px !important;
 }
@@ -2024,7 +2024,7 @@ body .site-footer .footer-bottom {
 
   /* Quota & Working Hours Mobile Layout */
   body .quota-header,
-  body .scarcity-header {
+  body .capacity-header {
     flex-direction: column !important;
     align-items: flex-start !important;
     gap: 0.35rem !important;

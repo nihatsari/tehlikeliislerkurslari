@@ -1,7 +1,7 @@
 // İnteraktif Araçlar: 6331 Ceza Hesaplayıcı, Kurs Seçim Sihirbazı ve İSG Kontrol Listesi
 
 document.addEventListener('DOMContentLoaded', () => {
-  initEvergreenSchedule();
+  applySupportHours();
   initPenaltyCalculator();
   initCourseWizard();
   initFormScrollHandler();
@@ -126,7 +126,7 @@ function getWorkingHoursInfo(customDate) {
 // Global erişim
 window.getWorkingHoursInfo = getWorkingHoursInfo;
 
-function initEvergreenSchedule() {
+function applySupportHours() {
   const now = new Date();
 
   // Çalışma Saatleri Rozetlerini Güncelle
@@ -1116,7 +1116,6 @@ function formatCurrency(amount) {
   return new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 0 }).format(amount);
 }
 
-// Deterministik Kurs Zaman Matrisi (195 Kurs İçin Benzersiz Yayın & Revizyon Tarihi Üretici)
 window.getCourseDateMetadata = function(courseSlug) {
   let hash = 0;
   for (let i = 0; i < courseSlug.length; i++) {
@@ -1125,13 +1124,11 @@ window.getCourseDateMetadata = function(courseSlug) {
   }
   const absHash = Math.abs(hash);
 
-  // Yayın Yılı: 2009 ile 2022 arası kademeli kuruluş tarihi
   const pubYear = 2009 + (absHash % 14);
   const pubMonth = 1 + ((absHash >> 2) % 12);
   const pubDay = 1 + ((absHash >> 4) % 28);
   const pubDateStr = `${pubYear}-${String(pubMonth).padStart(2, '0')}-${String(pubDay).padStart(2, '0')}`;
 
-  // Son Revizyon Tarihi: Son 120 gün içine yayılmış doğal periyodik denetim takvimi
   const daysAgo = 3 + (absHash % 85);
   const now = new Date();
   const modDate = new Date(now.getTime() - daysAgo * 86400000);

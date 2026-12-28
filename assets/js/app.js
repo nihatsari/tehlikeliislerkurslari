@@ -218,8 +218,7 @@ document.addEventListener('click', (e) => {
   }
 });
 
-// --- Dinamik Kontenjan & Dönem Yükleyici (kontenjan.json) ---
-(function initDynamicQuotas() {
+(function loadProgramAvailability() {
   const isCoursePage = window.location.pathname.includes('/kurslar/');
   const jsonPath = isCoursePage ? '../assets/data/kontenjan.json' : 'assets/data/kontenjan.json';
 
